@@ -1,7 +1,7 @@
 ---
 type: domain
 status: active
-updated: 2026-09-02
+updated: 2026-12-01
 tags:
   - domain/ssp
   - modern-programming-systems
@@ -27,6 +27,16 @@ tags:
 | **Лаб №6** | Исследование особенностей разработки и анализ программного кода Java (GUI AWT/Swing) | Выполнена | Отчет `report_lr6_ssp.txt`, `report_lr6_ssp.docx`, 2 Java программы (`HouseDrawing.java`, `PointsAndLineApp.java`), 3 скриншота высокого разрешения |
 | **Лаб №7** | Установка языка программирования Golang. Создание простейших программ работы с примитивными типами данных | Выполнена | Отчет `report_lr7_ssp.txt`, `report_lr7_ssp.docx`, 2 Go программы (`task1_types_and_ops.go`, `task2_product_range.go`), 4 скриншота высокого разрешения |
 | **Лаб №8** | Создание простейших программ работы со ссылочными типами данных Golang | Выполнена | Отчет `report_lr8_ssp.txt`, `report_lr8_ssp.docx`, 2 Go программы (`task1_stairs_and_square.go`, `task2_matrix5x5.go`), 3 скриншота высокого разрешения |
+| **Лаб №9.2** | Исследование особенностей разработки и анализ программного кода Golang | Выполнена | Отчет `report_lr9.2_ssp.txt`, `report_lr9.2_ssp.docx`, 2 Go программы (ввод в консоли и запись в файл, интерфейс `io.Writer`), 2 снимка вывода |
+
+## Материалы и результаты (Лаб №9.2)
+
+- Вариантов в методичке нет.
+- Задание 1: программа `task1_profile.go` (функция `saveProfile` принимает ФИО, возраст и любимое занятие и пишет их в `profile.txt`; ввод через `bufio.Reader` и `strconv.Atoi`).
+- Задание 2: программа `task2_reader_writer.go` (тип `consoleWriter` реализует `io.Writer`, `io.Copy` выводит `profile.txt` на экран; запускать после задания 1 в той же папке).
+- Снимки: `screen_task1_profile.png`, `screen_task2_reader_writer.png` (настоящий вывод терминала с учебными данными).
+- Папка работы: `ЛР9.2_ССП_Файлы/`.
+- Отчет: `report_lr9.2_ssp.txt`, `report_lr9.2_ssp.docx` (стандарт РС02-23, 3 контрольных вопроса из методички).
 
 ## Материалы и результаты (Лаб №8)
 

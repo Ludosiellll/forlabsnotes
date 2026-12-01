@@ -1,0 +1,152 @@
+Лабораторная работа № 9.2
+Номер учебной группы: РС02-23
+Дата выполнения работы: 01.12.2026
+Тема: Исследование особенностей разработки и анализ программного кода Golang
+Цель: Исследовать особенности разработки и провести анализ программного кода Golang
+Оснащение: Методические указания к выполнению, ОС Windows, VS Code
+Выполнение заданий
+
+Задание 1. Создать функцию, которая на вход будет принимать значения, ФИО, сколько лет, любимое занятие, в главной функции реализовать ввод данных через консоль и вывод данных в файл с форматов .txt
+
+В среде Visual Studio Code создан файл task1_profile.go. Функция saveProfile принимает ФИО, возраст и любимое занятие и записывает их в текстовый файл profile.txt, а функция main запрашивает эти значения в консоли.
+
+Использованные функции:
+
+- readLine выводит приглашение и читает строку из консоли через bufio.Reader;
+- strconv.Atoi переводит введенный возраст из строки в число;
+- os.Create создает файл profile.txt, а fmt.Fprintf записывает в него три строки;
+- defer file.Close() закрывает файл после записи.
+
+Исходный код функций saveProfile и readLine программы записи данных в файл представлен в листинге 1
+Листинг 1 – Исходный код функций saveProfile и readLine программы записи данных в файл
+package main
+
+import (
+    "bufio"
+    "fmt"
+    "os"
+    "strconv"
+    "strings"
+)
+
+// saveProfile записывает ФИО, возраст и любимое занятие
+// в текстовый файл (прежнее содержимое файла заменяется)
+func saveProfile(path, fullName string, age int,
+    hobby string) error {
+    file, err := os.Create(path)
+    if err != nil {
+        return err
+    }
+    defer file.Close()
+
+    _, err = fmt.Fprintf(file,
+        "ФИО: %s\nВозраст: %d\nЛюбимое занятие: %s\n",
+        fullName, age, hobby)
+    return err
+}
+
+// readLine выводит приглашение и читает строку из консоли
+func readLine(reader *bufio.Reader, prompt string) string {
+    fmt.Print(prompt)
+    line, _ := reader.ReadString('\n')
+    return strings.TrimSpace(line)
+}
+
+Главная функция запрашивает данные у пользователя, проверяет, что возраст является числом, и вызывает функцию saveProfile.
+
+Исходный код главной функции программы записи данных в файл представлен в листинге 2
+Листинг 2 – Исходный код главной функции программы записи данных в файл
+func main() {
+    reader := bufio.NewReader(os.Stdin)
+
+    fullName := readLine(reader, "Введите ФИО: ")
+    ageText := readLine(reader, "Введите возраст: ")
+    age, err := strconv.Atoi(ageText)
+    if err != nil || age < 0 {
+        fmt.Println("Ошибка: возраст должен быть числом")
+        return
+    }
+    hobby := readLine(reader, "Введите любимое занятие: ")
+
+    err = saveProfile("profile.txt", fullName, age, hobby)
+    if err != nil {
+        fmt.Println("Не удалось записать файл:", err)
+        return
+    }
+    fmt.Println("Данные записаны в файл profile.txt")
+}
+
+Результат ввода данных с клавиатуры и записи в файл profile.txt представлен на рисунке 1
+[Вставить скриншот screen_task1_profile.png]
+Рисунок 1 – Результат ввода данных с клавиатуры и записи в файл profile.txt
+
+Задание 2. По первому заданию, реализовать интерфейс io.Reader или io.Writer и вывести информацию на экран с текстового файла
+
+В файле task2_reader_writer.go определен тип consoleWriter, который реализует интерфейс io.Writer методом Write. Функция io.Copy читает файл profile.txt, созданный в первом задании, и передает его содержимое в consoleWriter, который выводит данные на экран.
+
+Использованные средства:
+
+- тип consoleWriter хранит в поле total количество выведенных байт;
+- метод Write выводит срез байт на экран и возвращает его длину;
+- os.Open открывает файл profile.txt для чтения, файл при этом является io.Reader;
+- io.Copy копирует содержимое файла в consoleWriter.
+
+Исходный код программы вывода содержимого файла на экран через интерфейс io.Writer представлен в листинге 3
+Листинг 3 – Исходный код программы вывода содержимого файла на экран через интерфейс io.Writer
+package main
+
+import (
+    "fmt"
+    "io"
+    "os"
+)
+
+// consoleWriter реализует интерфейс io.Writer: все байты,
+// которые в него записывают, выводятся на экран
+type consoleWriter struct {
+    total int // сколько байт уже выведено
+}
+
+// Write выводит срез байт на экран и возвращает его длину
+func (w *consoleWriter) Write(p []byte) (int, error) {
+    fmt.Print(string(p))
+    w.total += len(p)
+    return len(p), nil
+}
+
+func main() {
+    file, err := os.Open("profile.txt")
+    if err != nil {
+        fmt.Println("Не удалось открыть файл:", err)
+        fmt.Println("Сначала запустите task1_profile.go")
+        return
+    }
+    defer file.Close()
+
+    fmt.Println("Содержимое файла profile.txt:")
+    writer := &consoleWriter{}
+    // io.Copy читает данные из файла (io.Reader) и передает
+    // их в consoleWriter (io.Writer)
+    if _, err := io.Copy(writer, file); err != nil {
+        fmt.Println("Ошибка чтения файла:", err)
+        return
+    }
+    fmt.Println("Выведено байт:", writer.total)
+}
+
+Результат вывода содержимого файла profile.txt на экран представлен на рисунке 2
+[Вставить скриншот screen_task2_reader_writer.png]
+Рисунок 2 – Результат вывода содержимого файла profile.txt на экран
+
+Ответы на контрольные вопросы:
+
+1. С помощью чего, можно вводить с клавиатуры в консоль значения?
+Ответ: Функциями fmt.Scan, fmt.Scanln и fmt.Fscan с os.Stdin, а также чтением через bufio.Reader.
+
+2. Как прочитать содержимое файла?
+Ответ: Открыть файл через os.Open и прочитать методом Read в цикле до io.EOF.
+
+3. Как создать текстовый файл и записать туда данные?
+Ответ: Создать файл функцией os.Create и записать в него строку методом WriteString.
+
+Вывод: Исследовал особенности разработки и провел анализ программного кода Golang.
