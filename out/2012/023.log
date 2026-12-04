@@ -1,0 +1,34 @@
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [440, 345]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "ipetrov"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [307, 395]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Lab2026User!"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [577, 395]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Lab2026User!"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [700, 690]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "p04_forma_zapolnena"}
+  -> {"return": "shot"}
