@@ -1,0 +1,40 @@
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$e3 = Get-WinEvent -LogName System -MaxEvents 400 | ? { $_.TimeCreated -gt $t }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 6.0}
+  -> {"return": "waited"}
+{"type": "$e3 | ? { $_.ProviderName -match \"DHCP|Service Control\" } | select -Last 10 | ft TimeCreated,Id,ProviderName -auto"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 4.0}
+  -> {"return": "waited"}
+{"type": "$e3 | ? { $_.ProviderName -match \"DHCP\" } | select -First 4 | fl Id,Message"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 6.0}
+  -> {"return": "waited"}
+{"shot": "dbg12"}
+  -> {"return": "shot"}
