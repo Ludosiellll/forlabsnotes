@@ -1,0 +1,28 @@
+{"click": [351, 166]}
+  -> {"return": {}}
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "BGLK"}
+  -> {"return": "typed"}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [351, 218]}
+  -> {"return": {}}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"type": "BGLK"}
+  -> {"return": "typed"}
+{"click": [351, 346]}
+  -> {"return": {}}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"type": "WINSERVER16"}
+  -> {"return": "typed"}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e03_org"}
+  -> {"return": "shot"}
