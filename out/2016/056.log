@@ -1,0 +1,12 @@
+{"key": ["ctrl", "alt", "delete"]}
+  -> {"return": {}}
+{"wait": 4.0}
+  -> {"return": "waited"}
+{"type": "Lab2026Pass!"}
+  -> {"return": "typed"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 20.0}
+  -> {"return": "waited"}
+{"shot": "u1"}
+  -> {"return": "shot"}
