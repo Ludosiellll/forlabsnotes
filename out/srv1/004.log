@@ -1,0 +1,32 @@
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"type": "powershell\n"}
+  -> {"return": "typed"}
+{"wait": 7}
+  -> {"return": "waited"}
+{"type": "New-NetIPAddress -InterfaceAlias Ethernet -IPAddress 192.168.27.1 -PrefixLength 24 | Out-Null; Set-DnsClientServerAddress -InterfaceAlias Ethernet -ServerAddresses 192.168.27.1; Enable-NetFirewallRule -Name FPS-ICMP4-ERQ-In; ipconfig | Select-String IPv4\n"}
+  -> {"return": "typed"}
+{"wait": 15}
+  -> {"return": "waited"}
+{"shot": "ip1"}
+  -> {"return": "shot"}
+{"type": "exit\n"}
+  -> {"return": "typed"}
+{"wait": 3}
+  -> {"return": "waited"}
+{"click": [500, 119]}
+  -> {"return": {}}
+{"click": [648, 642]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "w3_server"}
+  -> {"return": "shot"}
+{"click": [648, 642]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "w4_roles"}
+  -> {"return": "shot"}
