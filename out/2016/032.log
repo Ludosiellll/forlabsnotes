@@ -1,0 +1,10 @@
+{"click": [832, 153]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"move": [1200, 1000]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "r02_lokalnyy_d"}
+  -> {"return": "shot"}
