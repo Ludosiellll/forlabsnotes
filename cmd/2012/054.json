@@ -1,0 +1,41 @@
+[
+ {
+  "click": [
+   728,
+   534
+  ]
+ },
+ {
+  "wait": 6.0
+ },
+ {
+  "type": "mode con cols=200"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "Select-String -Path C:\\Windows\\Logs\\CBS\\CBS.log -Pattern \"0x800f0922|Failed|rror\" | select -Last 25 | % { $_.Line.Substring(0,[Math]::Min(190,$_.Line.Length)) }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 25.0
+ },
+ {
+  "shot": "dbg05"
+ }
+]
