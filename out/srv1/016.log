@@ -1,0 +1,26 @@
+{"click": [742, 67]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [1000, 740]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "xml_max"}
+  -> {"return": "shot"}
+{"key": ["alt", "f4"]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [755, 642]}
+  -> {"return": {}}
+{"wait": 15}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "inst_progress"}
+  -> {"return": "shot"}
+{"stable": 1200, "every": 10, "count": 4}
+  -> {"return": "stable after 100 s"}
+{"shot": "inst_done"}
+  -> {"return": "shot"}
