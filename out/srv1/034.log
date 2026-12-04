@@ -1,0 +1,12 @@
+{"sh": "df -h /vm; ls -la /vm; qemu-img create -f qcow2 /vm/usb1.qcow2 64G"}
+  -> {"rc": 0, "out": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/root       145G   50G   95G  35% /\ntotal 25889388\ndrwxr-xr-x  4 runner root          4096 Dec  4 11:42 .\ndrwxr-xr-x 21 root   root          4096 Dec  4 11:26 ..\n-rw-r--r--  1 runner runner           0 Dec  4 11:42 qemu1.log\n-rw-r--r--  1 runner runner           5 Dec  4 11:42 qemu1.pid\n-rw-r--r--  1 runner runner           0 Dec  4 11:42 qemu2.log\n-rw-r--r--  1 runner runner           5 Dec  4 11:42 qemu2.pid\n-rw-r--r--  1 runner runner 10430382080 Dec  4 13:32 srv1.qcow2\n-rw-r--r--  1 runner runner 10439163904 Dec  4 13:32 srv2.qcow2\ndrwxr-xr-x  2 runner runner        4096 Dec  4 11:42 ua1\n-rw-r--r--  1 runner runner      376832 Dec  4 11:42 ua1.iso\ndrwxr-xr-x  2 runner runner        4096 Dec  4 11:42 ua2\n-rw-r--r--  1 runner runner      376832 Dec  4 11:42 ua2.iso\n-rw-r--r--  1 runner runner  5637828608 Dec  4 11:42 win.iso\nFormatting '/vm/usb1.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=68719476736 lazy_refcounts=off refcount_bits=16\n"}
+{"qmp": {"execute": "blockdev-add", "arguments": {"driver": "qcow2", "node-name": "usbdisk", "file": {"driver": "file", "filename": "/vm/usb1.qcow2"}}}}
+  -> {"return": {}}
+{"qmp": {"execute": "device_add", "arguments": {"driver": "usb-storage", "bus": "xhci.0", "drive": "usbdisk", "id": "usbd", "removable": true}}}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "usb"}
+  -> {"return": "shot"}
