@@ -1,0 +1,6 @@
+{"click": [407, 549]}
+  -> {"return": {}}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"shot": "w3"}
+  -> {"return": "shot"}
