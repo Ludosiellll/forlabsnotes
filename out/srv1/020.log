@@ -1,0 +1,40 @@
+{"click": [640, 363]}
+  -> {"return": {}}
+{"key": ["k"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["b"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["dot"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["o"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "p1_forest"}
+  -> {"return": "shot"}
+{"click": [623, 642]}
+  -> {"return": {}}
+{"wait": 12}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p2_dc"}
+  -> {"return": "shot"}
