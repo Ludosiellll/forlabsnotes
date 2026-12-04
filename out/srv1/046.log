@@ -1,0 +1,14 @@
+{"click": [115, 225]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"move": [600, 600]}
+  -> {"return": {}}
+{"shot": "newsite_sel"}
+  -> {"return": "shot"}
+{"click": [318, 363]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "site_info"}
+  -> {"return": "shot"}
