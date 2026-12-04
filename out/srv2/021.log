@@ -1,0 +1,12 @@
+{"click": [385, 407]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [643, 694]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "d3_opts"}
+  -> {"return": "shot"}
