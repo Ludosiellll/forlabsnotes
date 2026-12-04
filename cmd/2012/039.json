@@ -1,0 +1,116 @@
+[
+ {
+  "click": [
+   351,
+   502
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "click": [
+   586,
+   526
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "10.0.2.15"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "click": [
+   633,
+   552
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "type": "255.255.255.0"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "click": [
+   586,
+   578
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "10.0.2.2"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "move": [
+   1100,
+   900
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "n04_ipv4_static"
+ }
+]
