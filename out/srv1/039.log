@@ -1,0 +1,22 @@
+{"click": [57, 103]}
+  -> {"return": {}}
+{"key": "right"}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"key": "down"}
+  -> {"return": {}}
+{"key": "right"}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"key": "down"}
+  -> {"return": {}}
+{"key": "right"}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [600, 500]}
+  -> {"return": {}}
+{"shot": "tree1"}
+  -> {"return": "shot"}
