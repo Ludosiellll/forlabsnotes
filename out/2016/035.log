@@ -1,0 +1,34 @@
+{"click": [1043, 292]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [513, 475]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [513, 593]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"move": [1200, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "r03_ieesc_off2"}
+  -> {"return": "shot"}
+{"click": [715, 690]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"key": "f5"}
+  -> {"return": {}}
+{"wait": 15}
+  -> {"return": "waited"}
+{"stable": 90, "every": 4, "count": 3}
+  -> {"return": "stable after 24 s"}
+{"move": [1200, 900]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "r04_lokalnyy_posle"}
+  -> {"return": "shot"}
