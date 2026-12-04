@@ -1,0 +1,10 @@
+{"click": [330, 221]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "end"}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "w5_end"}
+  -> {"return": "shot"}
