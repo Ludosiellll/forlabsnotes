@@ -1,0 +1,14 @@
+{"move": [940, 200]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "e03_org"}
+  -> {"return": "shot"}
+{"click": [571, 590]}
+  -> {"return": {}}
+{"move": [940, 200]}
+  -> {"return": {}}
+{"stable": 90, "every": 2, "count": 3}
+  -> {"return": "stable after 42 s"}
+{"shot": "e04_uchetka_empty"}
+  -> {"return": "shot"}
