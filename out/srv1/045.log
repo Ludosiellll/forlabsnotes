@@ -1,0 +1,18 @@
+{"click": [131, 138]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"key": ["shift", "s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["i"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["t"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["e"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.13}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "newsite"}
+  -> {"return": "shot"}
