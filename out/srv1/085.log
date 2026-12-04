@@ -1,0 +1,6 @@
+{"key": ["shift", "delete"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "del_confirm"}
+  -> {"return": "shot"}
