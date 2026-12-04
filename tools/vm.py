@@ -11,6 +11,8 @@
   {"shot": "name"}                                    — снимок out/<vm>/NNN/name.png
   {"watch": [60, 1800]}                               — снимок каждые 60 с в течение 1800 с (с отправкой)
   {"sh": "команда"}                                   — команда на раннере (вывод в журнал)
+  {"qmp": {"execute": "...", "arguments": {...}}}     — команда QMP как есть (сброс, USB-диск и т. п.)
+Кириллица в "type" набирается теми же клавишами, что в раскладке ЙЦУКЕН (раскладку в Windows включить заранее).
   {"quit": true}                                      — выключить машину и завершить
 После каждого пакета делается снимок last.png и всё отправляется в ветку.
 """
@@ -38,6 +40,10 @@ US = {
     " ": "spc", "-": "minus", "=": "equal", "[": "bracket_left", "]": "bracket_right", ";": "semicolon",
     "'": "apostrophe", "`": "grave_accent", "\\": "backslash", ",": "comma", ".": "dot", "/": "slash",
 }
+RU_KEYS = dict(zip("йцукенгшщзхъфывапролджэячсмитьбюё",
+                   ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "bracket_left", "bracket_right",
+                    "a", "s", "d", "f", "g", "h", "j", "k", "l", "semicolon", "apostrophe",
+                    "z", "x", "c", "v", "b", "n", "m", "comma", "dot", "grave_accent"]))
 SHIFTED = {"!": "1", "@": "2", "#": "3", "$": "4", "%": "5", "^": "6", "&": "7", "*": "8", "(": "9", ")": "0",
            "_": "minus", "+": "equal", "{": "bracket_left", "}": "bracket_right", ":": "semicolon",
            '"': "apostrophe", "~": "grave_accent", "|": "backslash", "<": "comma", ">": "dot", "?": "slash"}
@@ -77,6 +83,10 @@ class Qmp:
                 self.keys(["shift", SHIFTED[ch]])
             elif ch == "\n":
                 self.keys(["ret"])
+            elif ch in RU_KEYS:
+                self.keys([RU_KEYS[ch]])
+            elif ch.lower() in RU_KEYS:
+                self.keys(["shift", RU_KEYS[ch.lower()]])
             else:
                 raise ValueError(f"нет клавиши для {ch!r}")
             time.sleep(0.03)
@@ -189,6 +199,10 @@ def run_batch(q: Qmp, n: str, steps, log):
         elif "sh" in st:
             p = subprocess.run(st["sh"], shell=True, capture_output=True, text=True, timeout=st.get("timeout", 600))
             r = {"rc": p.returncode, "out": (p.stdout + p.stderr)[-4000:]}
+        elif "qmp" in st:
+            c = st["qmp"]
+            r = q.cmd(c["execute"], **c.get("arguments", {}))
+            time.sleep(st.get("pause", 1))
         elif st.get("quit"):
             q.cmd("system_powerdown")
             return False
