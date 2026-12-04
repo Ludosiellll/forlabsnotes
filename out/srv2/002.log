@@ -1,0 +1,14 @@
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"type": "powershell\n"}
+  -> {"return": "typed"}
+{"wait": 6}
+  -> {"return": "waited"}
+{"type": "ipconfig; ping -n 2 192.168.27.1; hostname\n"}
+  -> {"return": "typed"}
+{"wait": 8}
+  -> {"return": "waited"}
+{"shot": "net"}
+  -> {"return": "shot"}
