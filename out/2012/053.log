@@ -1,0 +1,12 @@
+{"type": "Start-Process powershell -Verb RunAs"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"shot": "uac2"}
+  -> {"return": "shot"}
