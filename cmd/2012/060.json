@@ -1,0 +1,47 @@
+[
+ {
+  "type": "cls"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$e2 = Get-WinEvent -LogName Application -MaxEvents 300 | ? { $_.TimeCreated -gt $t }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 6.0
+ },
+ {
+  "type": "$e2 | ? { $_.TimeCreated.Minute -eq 33 } | select -First 8 | fl TimeCreated,Id,ProviderName,Message"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 8.0
+ },
+ {
+  "shot": "dbg11"
+ }
+]
