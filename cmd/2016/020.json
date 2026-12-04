@@ -1,0 +1,88 @@
+[
+ {
+  "click": [
+   351,
+   305
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": [
+   "ctrl",
+   "a"
+  ]
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "Lab2026Pass!"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "click": [
+   351,
+   357
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": [
+   "ctrl",
+   "a"
+  ]
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "Lab2026Pass!"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "move": [
+   1023,
+   767
+  ]
+ },
+ {
+  "wait": 2
+ },
+ {
+  "shot": "e04_uchetka_b"
+ },
+ {
+  "click": [
+   545,
+   564
+  ]
+ },
+ {
+  "move": [
+   1023,
+   767
+  ]
+ },
+ {
+  "stable": 90,
+  "every": 2,
+  "count": 3
+ },
+ {
+  "shot": "e05_obnovlenie"
+ }
+]
