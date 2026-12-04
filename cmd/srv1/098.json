@@ -1,0 +1,1274 @@
+[
+ {
+  "key": [
+   "shift",
+   "r"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "e"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "s"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "t"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "a"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "r"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "t"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "minus"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "shift",
+   "c"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "o"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "m"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "p"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "u"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "t"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "e"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "r"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "spc"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "minus"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "shift",
+   "f"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "o"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "r"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "c"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "e"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "ret"
+  ],
+  "pause": 1.0
+ },
+ {
+  "wait": 5
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_015"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_030"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_045"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_060"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_075"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_090"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_105"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_120"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_135"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_150"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_165"
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "spc"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "boot_180"
+ },
+ {
+  "wait": 10
+ },
+ {
+  "shot": "boot_end"
+ }
+]
