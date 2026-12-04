@@ -1,0 +1,44 @@
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$c=\"HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\""}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "Test-Path \"$c\\Component Based Servicing\\RebootPending\""}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "Test-Path \"$c\\WindowsUpdate\\Auto Update\\RebootRequired\""}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "Get-WindowsFeature DHCP* | ft Name,InstallState"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"shot": "dbg02"}
+  -> {"return": "shot"}
