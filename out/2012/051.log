@@ -1,0 +1,4 @@
+{"wait": 20.0}
+  -> {"return": "waited"}
+{"shot": "dbg04"}
+  -> {"return": "shot"}
