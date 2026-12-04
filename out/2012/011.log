@@ -1,0 +1,22 @@
+{"click": [511, 278]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "s13b"}
+  -> {"return": "shot"}
+{"type": "Bglk2026!"}
+  -> {"return": "typed"}
+{"key": "ret"}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 30}
+  -> {"return": "waited"}
+{"stable": 600, "every": 5, "count": 5}
+  -> {"return": "stable after 45 s"}
+{"shot": "s14"}
+  -> {"return": "shot"}
