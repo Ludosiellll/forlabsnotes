@@ -1,0 +1,66 @@
+{"click": [351, 502]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [586, 526]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "10.0.2.15"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [633, 552]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"type": "255.255.255.0"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [586, 578]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "10.0.2.2"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"move": [1100, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "n04_ipv4_static"}
+  -> {"return": "shot"}
