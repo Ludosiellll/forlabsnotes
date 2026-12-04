@@ -1,1 +1,4 @@
 {"watch": [150, 900]}
+  -> {"return": "6 shots"}
+{"shot": "s1"}
+  -> {"return": "shot"}
