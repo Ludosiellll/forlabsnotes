@@ -1,0 +1,59 @@
+[
+ {
+  "type": "cls"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$t = (Get-Date).AddMinutes(-35)"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$e = Get-WinEvent -LogName System -MaxEvents 400 | ? { $_.TimeCreated -gt $t }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 6.0
+ },
+ {
+  "type": "$e | ? { $_.Message -match \"DHCP\" } | select -First 8 | fl TimeCreated,Id,ProviderName,Message"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 8.0
+ },
+ {
+  "shot": "dbg10"
+ }
+]
