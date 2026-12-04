@@ -1,0 +1,20 @@
+{"shot": "w03b_proverka"}
+  -> {"return": "shot"}
+{"click": [638, 468]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "ncpa.cpl"}
+  -> {"return": "typed"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"move": [1100, 900]}
+  -> {"return": {}}
+{"shot": "n01_ncpa"}
+  -> {"return": "shot"}
