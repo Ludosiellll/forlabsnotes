@@ -1,0 +1,6 @@
+{"click": [188, 282]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "move_dlg"}
+  -> {"return": "shot"}
