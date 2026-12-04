@@ -1,0 +1,154 @@
+[
+ {
+  "click": [
+   500,
+   551
+  ]
+ },
+ {
+  "key": "end"
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": "backspace",
+  "pause": 0.15
+ },
+ {
+  "key": [
+   "1"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "9"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "2"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "dot"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "1"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "6"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "8"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "dot"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "2"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "7"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "dot"
+  ],
+  "pause": 0.13
+ },
+ {
+  "key": [
+   "1"
+  ],
+  "pause": 0.13
+ },
+ {
+  "wait": 1
+ },
+ {
+  "move": [
+   1000,
+   700
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "ipv4_fixed"
+ }
+]
