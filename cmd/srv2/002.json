@@ -1,0 +1,26 @@
+[
+ {
+  "key": [
+   "meta_l",
+   "r"
+  ]
+ },
+ {
+  "wait": 2
+ },
+ {
+  "type": "powershell\n"
+ },
+ {
+  "wait": 6
+ },
+ {
+  "type": "ipconfig; ping -n 2 192.168.27.1; hostname\n"
+ },
+ {
+  "wait": 8
+ },
+ {
+  "shot": "net"
+ }
+]
