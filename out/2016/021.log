@@ -1,0 +1,22 @@
+{"click": [254, 208]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e05_obnovlenie"}
+  -> {"return": "shot"}
+{"click": [652, 564]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 60}
+  -> {"return": "waited"}
+{"shot": "e06_nastroyka_1"}
+  -> {"return": "shot"}
+{"wait": 240}
+  -> {"return": "waited"}
+{"shot": "e06_nastroyka_2"}
+  -> {"return": "shot"}
