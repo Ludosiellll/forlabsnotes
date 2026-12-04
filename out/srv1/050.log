@@ -1,0 +1,26 @@
+{"click": [31, 247]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [50, 265]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [100, 265]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [600, 600]}
+  -> {"return": {}}
+{"shot": "site2_servers"}
+  -> {"return": "shot"}
+{"click": [88, 139]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"rclick": [255, 110]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "link_ctx"}
+  -> {"return": "shot"}
