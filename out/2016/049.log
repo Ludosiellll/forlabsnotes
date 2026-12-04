@@ -1,0 +1,16 @@
+{"click": [315, 1003]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"key": "f5"}
+  -> {"return": {}}
+{"wait": 20}
+  -> {"return": "waited"}
+{"stable": 120, "every": 4, "count": 3}
+  -> {"return": "stable after 20 s"}
+{"move": [1100, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "r05_lokalnyy_ip"}
+  -> {"return": "shot"}
