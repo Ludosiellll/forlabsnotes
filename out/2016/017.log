@@ -1,0 +1,26 @@
+{"click": [351, 229]}
+  -> {"return": {}}
+{"type": "student"}
+  -> {"return": "typed"}
+{"click": [351, 281]}
+  -> {"return": {}}
+{"type": "Bglk2026!"}
+  -> {"return": "typed"}
+{"click": [351, 333]}
+  -> {"return": {}}
+{"type": "Bglk2026!"}
+  -> {"return": "typed"}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e04_uchetka"}
+  -> {"return": "shot"}
+{"click": [545, 564]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"stable": 60, "every": 2, "count": 3}
+  -> {"return": "stable after 6 s"}
+{"shot": "e05_obnovlenie"}
+  -> {"return": "shot"}
