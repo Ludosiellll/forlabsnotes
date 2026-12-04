@@ -1,0 +1,1 @@
+34ae78b31ca684376ba6cf3196798a0ba72acf8524d172720c8de1bac9e7b51b  /vm/win.iso
