@@ -1,0 +1,12 @@
+{"click": [433, 562]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [570, 590]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1100, 900]}
+  -> {"return": {}}
+{"shot": "n03_ipv4"}
+  -> {"return": "shot"}
