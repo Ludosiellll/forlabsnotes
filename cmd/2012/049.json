@@ -1,0 +1,68 @@
+[
+ {
+  "type": "cls"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$c=\"HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\""
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "Test-Path \"$c\\Component Based Servicing\\RebootPending\""
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "Test-Path \"$c\\WindowsUpdate\\Auto Update\\RebootRequired\""
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "Get-WindowsFeature DHCP* | ft Name,InstallState"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 5.0
+ },
+ {
+  "shot": "dbg02"
+ }
+]
