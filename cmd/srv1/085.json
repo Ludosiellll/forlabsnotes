@@ -1,0 +1,14 @@
+[
+ {
+  "key": [
+   "shift",
+   "delete"
+  ]
+ },
+ {
+  "wait": 3
+ },
+ {
+  "shot": "del_confirm"
+ }
+]
