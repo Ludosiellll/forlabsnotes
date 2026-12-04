@@ -1,0 +1,12 @@
+{"click": [69, 247]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [135, 265]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"move": [600, 500]}
+  -> {"return": {}}
+{"shot": "ntds2"}
+  -> {"return": "shot"}
