@@ -1,0 +1,14 @@
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "s05b"}
+  -> {"return": "shot"}
+{"click": [771, 557]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 10}
+  -> {"return": "waited"}
+{"stable": 120, "every": 2, "count": 3}
+  -> {"return": "stable after 6 s"}
+{"shot": "s06"}
+  -> {"return": "shot"}
