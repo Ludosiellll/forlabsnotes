@@ -1,0 +1,38 @@
+{"click": [377, 255]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "student"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [377, 307]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Lab2026Pass!"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [377, 359]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Lab2026Pass!"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [700, 680]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e04_uchetka"}
+  -> {"return": "shot"}
+{"click": [571, 590]}
+  -> {"return": {}}
+{"move": [700, 680]}
+  -> {"return": {}}
+{"stable": 90, "every": 2, "count": 3}
+  -> {"return": "stable after 40 s"}
+{"shot": "e05_obnovlenie_empty"}
+  -> {"return": "shot"}
