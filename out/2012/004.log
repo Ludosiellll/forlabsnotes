@@ -1,0 +1,12 @@
+{"click": [360, 312]}
+  -> {"return": {}}
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "R9N79"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "k1"}
+  -> {"return": "shot"}
