@@ -1,0 +1,24 @@
+{"click": [569, 564]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "w2_type"}
+  -> {"return": "shot"}
+{"click": [569, 564]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "w3_srv"}
+  -> {"return": "shot"}
+{"click": [569, 564]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "w4_roles"}
+  -> {"return": "shot"}
+{"click": [569, 564]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"shot": "w5_feat"}
+  -> {"return": "shot"}
