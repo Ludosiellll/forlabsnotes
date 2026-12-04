@@ -1,0 +1,14 @@
+{"click": [354, 325]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"move": [600, 600]}
+  -> {"return": {}}
+{"shot": "move_sel"}
+  -> {"return": "shot"}
+{"click": [576, 496]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "after_move"}
+  -> {"return": "shot"}
