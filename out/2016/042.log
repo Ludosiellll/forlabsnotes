@@ -1,0 +1,12 @@
+{"click": [298, 307]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["alt", "ret"]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"move": [1100, 900]}
+  -> {"return": {}}
+{"shot": "n02_svoystva"}
+  -> {"return": "shot"}
