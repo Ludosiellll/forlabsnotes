@@ -1,0 +1,6 @@
+{"click": [353, 363]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "w4_popup"}
+  -> {"return": "shot"}
