@@ -1,0 +1,20 @@
+{"click": [1046, 55]}
+  -> {"return": {}}
+{"wait": 3.0}
+  -> {"return": "waited"}
+{"click": [1129, 102]}
+  -> {"return": {}}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"shot": "d0"}
+  -> {"return": "shot"}
+{"click": [699, 694]}
+  -> {"return": {}}
+{"wait": 4.0}
+  -> {"return": "waited"}
+{"click": [699, 694]}
+  -> {"return": {}}
+{"wait": 6.0}
+  -> {"return": "waited"}
+{"shot": "d1"}
+  -> {"return": "shot"}
