@@ -1,0 +1,10 @@
+{"click": [1043, 292]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1200, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "r03_ieesc"}
+  -> {"return": "shot"}
