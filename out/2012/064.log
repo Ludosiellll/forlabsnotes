@@ -1,0 +1,12 @@
+{"type": "exit"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 2.0}
+  -> {"return": "waited"}
+{"shot": "c1"}
+  -> {"return": "shot"}
