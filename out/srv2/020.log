@@ -1,0 +1,16 @@
+{"click": [385, 428]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "d1_last"}
+  -> {"return": "shot"}
+{"click": [643, 694]}
+  -> {"return": {}}
+{"wait": 10}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "d2_warn"}
+  -> {"return": "shot"}
