@@ -1,0 +1,8 @@
+{"shot": "bmr0_lang"}
+  -> {"return": "shot"}
+{"click": [770, 575]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"shot": "bmr1_install"}
+  -> {"return": "shot"}
