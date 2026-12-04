@@ -1,0 +1,12 @@
+{"click": [200, 271]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "f5"}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "aduc2"}
+  -> {"return": "shot"}
