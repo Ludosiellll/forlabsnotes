@@ -1,0 +1,8 @@
+{"click": [315, 174]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"move": [900, 650]}
+  -> {"return": {}}
+{"shot": "link_props"}
+  -> {"return": "shot"}
