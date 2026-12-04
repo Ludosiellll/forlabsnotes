@@ -1,0 +1,8 @@
+{"click": [317, 418]}
+  -> {"return": {}}
+{"wait": 12}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "d1_cred"}
+  -> {"return": "shot"}
