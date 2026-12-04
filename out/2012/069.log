@@ -1,0 +1,14 @@
+{"click": [699, 694]}
+  -> {"return": {}}
+{"wait": 3.0}
+  -> {"return": "waited"}
+{"click": [699, 694]}
+  -> {"return": {}}
+{"wait": 3.0}
+  -> {"return": "waited"}
+{"click": [699, 694]}
+  -> {"return": {}}
+{"wait": 6.0}
+  -> {"return": "waited"}
+{"shot": "w2"}
+  -> {"return": "shot"}
