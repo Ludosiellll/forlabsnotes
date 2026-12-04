@@ -1,0 +1,34 @@
+{"click": [561, 337]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["shift", "d"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["r"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["m"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["0"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["6"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["shift", "1"], "pause": 0.25}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p2_filled"}
+  -> {"return": "shot"}
