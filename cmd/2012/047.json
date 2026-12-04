@@ -1,0 +1,73 @@
+[
+ {
+  "click": [
+   725,
+   720
+  ]
+ },
+ {
+  "wait": 5
+ },
+ {
+  "shot": "w05_komponenty"
+ },
+ {
+  "click": [
+   725,
+   720
+  ]
+ },
+ {
+  "wait": 5
+ },
+ {
+  "shot": "w05_dhcp_info"
+ },
+ {
+  "click": [
+   725,
+   720
+  ]
+ },
+ {
+  "wait": 5
+ },
+ {
+  "move": [
+   1100,
+   900
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "w06_podtverzhdenie"
+ },
+ {
+  "click": [
+   833,
+   720
+  ]
+ },
+ {
+  "wait": 60
+ },
+ {
+  "stable": 400,
+  "every": 5,
+  "count": 6
+ },
+ {
+  "move": [
+   1100,
+   900
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "w07_rezultaty"
+ }
+]
