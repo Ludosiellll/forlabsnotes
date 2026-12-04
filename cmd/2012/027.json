@@ -1,0 +1,70 @@
+[
+ {
+  "click": [
+   704,
+   625
+  ]
+ },
+ {
+  "wait": 4
+ },
+ {
+  "key": [
+   "meta_l",
+   "r"
+  ]
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "powershell -command \"Set-DisplayResolution -Width 1280 -Height 1024 -Force\""
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 25
+ },
+ {
+  "key": [
+   "meta_l",
+   "r"
+  ]
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "servermanager"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 30
+ },
+ {
+  "stable": 240,
+  "every": 5,
+  "count": 3
+ },
+ {
+  "move": [
+   1000,
+   900
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "r01_dispetcher"
+ }
+]
