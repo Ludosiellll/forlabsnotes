@@ -1,0 +1,11 @@
+{"click": [543, 564]}
+  -> {"return": {}}
+{"wait": 45}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p7_prereq"}
+  -> {"return": "shot"}
+{"click": [651, 564]}
+  -> {"return": {}}
+{"watch": [20, 660]}
