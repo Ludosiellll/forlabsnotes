@@ -1,0 +1,12 @@
+{"click": [1134, 80]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"stable": 60, "every": 3, "count": 2}
+  -> {"return": "stable after 6 s"}
+{"move": [1250, 1000]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "w01_pered"}
+  -> {"return": "shot"}
