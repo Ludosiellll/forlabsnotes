@@ -1,0 +1,18 @@
+{"click": [103, 145]}
+  -> {"return": {}}
+{"wait": 15}
+  -> {"return": "waited"}
+{"stable": 120, "every": 4, "count": 3}
+  -> {"return": "stable after 12 s"}
+{"key": "f5"}
+  -> {"return": {}}
+{"wait": 15}
+  -> {"return": "waited"}
+{"stable": 90, "every": 4, "count": 3}
+  -> {"return": "stable after 12 s"}
+{"move": [1200, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "r02_lokalnyy"}
+  -> {"return": "shot"}
