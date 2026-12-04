@@ -175,9 +175,26 @@ GO
 [Вставить скриншот: d:\1с лабы\СУБД_ЛР24_Файлы\Рисунок_2.png]
 Рисунок 2 – Сообщения триггеров по примеру 2
 
-Триггеры таблицы Sale в обозревателе объектов представлены на рисунке 3
-[Вставить скриншот: В Object Explorer раскройте ComponentShop → Tables → dbo.Sale → Triggers (обновите список F5): в кадре триггер tr_Sale_Check]
-Рисунок 3 – Триггеры таблицы Sale в обозревателе объектов
+Список триггеров базы получен из системных представлений sys.triggers и sys.trigger_events.
+
+Запрос списка триггеров базы представлен в листинге 5
+Листинг 5 – Запрос списка триггеров базы
+-- Триггеры базы ComponentShop
+SELECT t.name AS [Триггер],
+       OBJECT_NAME(t.parent_id) AS [Таблица],
+       STRING_AGG(e.type_desc, N', ')
+           WITHIN GROUP (ORDER BY e.type) AS [События]
+FROM sys.triggers AS t
+JOIN sys.trigger_events AS e ON e.object_id = t.object_id
+GROUP BY t.name, t.parent_id
+ORDER BY [Таблица], [Триггер];
+GO
+
+В базе остались три триггера: tr_Component_Delete срабатывает при удалении комплектующих, tr_Customer_Name и tr_Sale_Check — при добавлении и изменении покупателей и чеков.
+
+Триггеры базы ComponentShop представлены на рисунке 3
+[Вставить скриншот: d:\1с лабы\СУБД_ЛР24_Файлы\Рисунок_3.png]
+Рисунок 3 – Триггеры базы ComponentShop
 
 Задание 2. Создать хранимые процедуры для выборки, обновления и удаления данных
 
@@ -188,8 +205,8 @@ GO
 - usp_ChangePrice меняет цены комплектующих производителя на заданный процент;
 - usp_DeleteSaleLine удаляет строку чека.
 
-Хранимые процедуры и функция расчета суммы чека представлены в листинге 5
-Листинг 5 – Хранимые процедуры и функция расчета суммы чека
+Хранимые процедуры и функция расчета суммы чека представлены в листинге 6
+Листинг 6 – Хранимые процедуры и функция расчета суммы чека
 -- Функция: сумма чека
 CREATE FUNCTION dbo.fn_ReceiptTotal (@ReceiptNumber int)
 RETURNS decimal(10,2)
@@ -255,8 +272,8 @@ GO
 
 Процедуры проверены на чеке № 3 в транзакции, которая затем отменена.
 
-Вызов хранимых процедур представлен в листинге 6
-Листинг 6 – Вызов хранимых процедур
+Вызов хранимых процедур представлен в листинге 7
+Листинг 7 – Вызов хранимых процедур
 -- Проверка процедур (изменения отменяются)
 BEGIN TRANSACTION;
 EXEC dbo.usp_SelectReceipt @ReceiptNumber = 3;
@@ -274,9 +291,27 @@ GO
 [Вставить скриншот: d:\1с лабы\СУБД_ЛР24_Файлы\Рисунок_4.png]
 Рисунок 4 – Результат вызова хранимых процедур
 
-Хранимые процедуры и функция в обозревателе объектов представлены на рисунке 5
-[Вставить скриншот: В Object Explorer раскройте ComponentShop → Programmability → Stored Procedures и Functions → Scalar-valued Functions: в кадре usp_ChangePrice, usp_DeleteSaleLine, usp_SelectReceipt и fn_ReceiptTotal]
-Рисунок 5 – Хранимые процедуры и функция в обозревателе объектов
+Функция и процедуры с их параметрами выведены из sys.objects и sys.parameters.
+
+Запрос списка функции и хранимых процедур представлен в листинге 8
+Листинг 8 – Запрос списка функции и хранимых процедур
+-- Функция и хранимые процедуры базы ComponentShop
+SELECT o.name AS [Объект],
+       o.type_desc AS [Тип],
+       STRING_AGG(p.name, N', ')
+           WITHIN GROUP (ORDER BY p.parameter_id) AS [Параметры]
+FROM sys.objects AS o
+LEFT JOIN sys.parameters AS p
+       ON p.object_id = o.object_id
+      AND p.parameter_id > 0
+WHERE o.type IN ('FN', 'P')
+GROUP BY o.name, o.type_desc
+ORDER BY o.type_desc, o.name;
+GO
+
+Хранимые процедуры и функция базы ComponentShop представлены на рисунке 5
+[Вставить скриншот: d:\1с лабы\СУБД_ЛР24_Файлы\Рисунок_5.png]
+Рисунок 5 – Хранимые процедуры и функция базы ComponentShop
 
 Ответы на контрольные вопросы:
 

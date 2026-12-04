@@ -144,6 +144,17 @@ SELECT (SELECT COUNT(*) FROM Customer) AS [Покупателей],
        (SELECT COUNT(*) FROM Sale) AS [Строк в чеках];
 GO
 
+-- Триггеры базы ComponentShop
+SELECT t.name AS [Триггер],
+       OBJECT_NAME(t.parent_id) AS [Таблица],
+       STRING_AGG(e.type_desc, N', ')
+           WITHIN GROUP (ORDER BY e.type) AS [События]
+FROM sys.triggers AS t
+JOIN sys.trigger_events AS e ON e.object_id = t.object_id
+GROUP BY t.name, t.parent_id
+ORDER BY [Таблица], [Триггер];
+GO
+
 -- Задание 2. Функция и хранимые процедуры
 -- Функция: сумма чека
 CREATE FUNCTION dbo.fn_ReceiptTotal (@ReceiptNumber int)
@@ -217,4 +228,18 @@ EXEC dbo.usp_DeleteSaleLine
      @ReceiptNumber = 3, @ComponentCode = 3;
 EXEC dbo.usp_SelectReceipt @ReceiptNumber = 3;
 ROLLBACK TRANSACTION;
+GO
+
+-- Функция и хранимые процедуры базы ComponentShop
+SELECT o.name AS [Объект],
+       o.type_desc AS [Тип],
+       STRING_AGG(p.name, N', ')
+           WITHIN GROUP (ORDER BY p.parameter_id) AS [Параметры]
+FROM sys.objects AS o
+LEFT JOIN sys.parameters AS p
+       ON p.object_id = o.object_id
+      AND p.parameter_id > 0
+WHERE o.type IN ('FN', 'P')
+GROUP BY o.name, o.type_desc
+ORDER BY o.type_desc, o.name;
 GO
