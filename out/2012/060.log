@@ -1,0 +1,30 @@
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$e2 = Get-WinEvent -LogName Application -MaxEvents 300 | ? { $_.TimeCreated -gt $t }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 6.0}
+  -> {"return": "waited"}
+{"type": "$e2 | ? { $_.TimeCreated.Minute -eq 33 } | select -First 8 | fl TimeCreated,Id,ProviderName,Message"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"shot": "dbg11"}
+  -> {"return": "shot"}
