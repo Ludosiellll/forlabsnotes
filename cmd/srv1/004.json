@@ -1,0 +1,62 @@
+[
+ {
+  "key": [
+   "meta_l",
+   "r"
+  ]
+ },
+ {
+  "wait": 2
+ },
+ {
+  "type": "powershell\n"
+ },
+ {
+  "wait": 7
+ },
+ {
+  "type": "New-NetIPAddress -InterfaceAlias Ethernet -IPAddress 192.168.27.1 -PrefixLength 24 | Out-Null; Set-DnsClientServerAddress -InterfaceAlias Ethernet -ServerAddresses 192.168.27.1; Enable-NetFirewallRule -Name FPS-ICMP4-ERQ-In; ipconfig | Select-String IPv4\n"
+ },
+ {
+  "wait": 15
+ },
+ {
+  "shot": "ip1"
+ },
+ {
+  "type": "exit\n"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "click": [
+   500,
+   119
+  ]
+ },
+ {
+  "click": [
+   648,
+   642
+  ]
+ },
+ {
+  "wait": 4
+ },
+ {
+  "shot": "w3_server"
+ },
+ {
+  "click": [
+   648,
+   642
+  ]
+ },
+ {
+  "wait": 5
+ },
+ {
+  "shot": "w4_roles"
+ }
+]
