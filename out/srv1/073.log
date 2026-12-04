@@ -1,0 +1,8 @@
+{"click": [278, 286]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"move": [500, 450]}
+  -> {"return": {}}
+{"shot": "ob4_checked"}
+  -> {"return": "shot"}
