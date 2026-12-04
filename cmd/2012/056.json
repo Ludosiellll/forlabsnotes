@@ -1,0 +1,47 @@
+[
+ {
+  "type": "cls"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$a = Get-Content C:\\Windows\\Logs\\CBS\\CBS.log; $i = 0..($a.Count-1) | ? { $a[$_] -match \"^2026-12-04 12:3\" -and $a[$_] -match \"(?i)fail|error|hr ?= ?0x8|0x80070|\\[HRESULT = 0x8\" -and $a[$_] -notmatch \"perf trace|SQM|WER|DisableWer|winsxs\" } | select -First 40"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 15.0
+ },
+ {
+  "type": "$i | % { $a[$_].Substring(0,[Math]::Min(195,$a[$_].Length)) }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 10.0
+ },
+ {
+  "shot": "dbg07"
+ }
+]
