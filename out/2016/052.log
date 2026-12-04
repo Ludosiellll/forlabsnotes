@@ -1,0 +1,34 @@
+{"click": [699, 694]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "w05_komponenty"}
+  -> {"return": "shot"}
+{"click": [699, 694]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "w05_dhcp_info"}
+  -> {"return": "shot"}
+{"click": [699, 694]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"move": [1100, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "w06_podtverzhdenie"}
+  -> {"return": "shot"}
+{"click": [807, 694]}
+  -> {"return": {}}
+{"wait": 60}
+  -> {"return": "waited"}
+{"stable": 400, "every": 5, "count": 6}
+  -> {"return": "stable after 30 s"}
+{"move": [1100, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "w07_rezultaty"}
+  -> {"return": "shot"}
