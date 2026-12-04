@@ -1,0 +1,22 @@
+{"move": [700, 680]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e07_gotovo"}
+  -> {"return": "shot"}
+{"click": [703, 616]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"dclick": [39, 141]}
+  -> {"return": {}}
+{"wait": 20}
+  -> {"return": "waited"}
+{"stable": 180, "every": 5, "count": 3}
+  -> {"return": "stable after 15 s"}
+{"move": [700, 680]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "p01_panel"}
+  -> {"return": "shot"}
