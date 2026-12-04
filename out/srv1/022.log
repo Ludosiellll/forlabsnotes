@@ -1,0 +1,10 @@
+{"click": [776, 554]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"move": [1000, 740]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "p6_script"}
+  -> {"return": "shot"}
