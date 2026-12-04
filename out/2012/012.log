@@ -1,0 +1,18 @@
+{"click": [828, 392]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"stable": 60, "every": 2, "count": 3}
+  -> {"return": "stable after 6 s"}
+{"shot": "e01_master"}
+  -> {"return": "shot"}
+{"click": [571, 590]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"stable": 90, "every": 2, "count": 3}
+  -> {"return": "stable after 90 s"}
+{"shot": "e02_data_vremya"}
+  -> {"return": "shot"}
