@@ -1,0 +1,42 @@
+[
+ {
+  "sh": "df -h /vm; ls -la /vm; qemu-img create -f qcow2 /vm/usb1.qcow2 64G"
+ },
+ {
+  "qmp": {
+   "execute": "blockdev-add",
+   "arguments": {
+    "driver": "qcow2",
+    "node-name": "usbdisk",
+    "file": {
+     "driver": "file",
+     "filename": "/vm/usb1.qcow2"
+    }
+   }
+  }
+ },
+ {
+  "qmp": {
+   "execute": "device_add",
+   "arguments": {
+    "driver": "usb-storage",
+    "bus": "xhci.0",
+    "drive": "usbdisk",
+    "id": "usbd",
+    "removable": true
+   }
+  }
+ },
+ {
+  "wait": 8
+ },
+ {
+  "move": [
+   1000,
+   700
+  ]
+ },
+ {
+  "shot": "usb"
+ }
+]
