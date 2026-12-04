@@ -1,0 +1,16 @@
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "ob8_confirm"}
+  -> {"return": "shot"}
+{"click": [667, 607]}
+  -> {"return": {}}
+{"wait": 40}
+  -> {"return": "waited"}
+{"shot": "ob9_prog1"}
+  -> {"return": "shot"}
+{"wait": 120}
+  -> {"return": "waited"}
+{"shot": "ob9_prog2"}
+  -> {"return": "shot"}
