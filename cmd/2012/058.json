@@ -1,0 +1,71 @@
+[
+ {
+  "type": "cls"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$p = \"\\(F\\)|gle=|STATUS_|[Gg]eneric command|rror|Failed\""
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$r = $a | ? { $_ -match \"12:3[23]:\" -and $_ -match $p -and $_ -notmatch $x }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 8.0
+ },
+ {
+  "type": "$r.Count"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$r | select -Last 30 | % { $_.Substring(0,[Math]::Min(195,$_.Length)) }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 8.0
+ },
+ {
+  "shot": "dbg09"
+ }
+]
