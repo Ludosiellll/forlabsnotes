@@ -1,0 +1,6 @@
+{"click": [400, 577]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "save_dlg"}
+  -> {"return": "shot"}
