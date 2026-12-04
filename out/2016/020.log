@@ -1,0 +1,42 @@
+{"click": [351, 305]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Lab2026Pass!"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [351, 357]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Lab2026Pass!"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e04_uchetka_b"}
+  -> {"return": "shot"}
+{"click": [545, 564]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"stable": 90, "every": 2, "count": 3}
+  -> {"return": "stable after 42 s"}
+{"shot": "e05_obnovlenie"}
+  -> {"return": "shot"}
