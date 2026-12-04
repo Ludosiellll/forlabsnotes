@@ -1,0 +1,14 @@
+{"click": [790, 55]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "esc"}
+  -> {"return": {}}
+{"click": [862, 55]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "tools"}
+  -> {"return": "shot"}
