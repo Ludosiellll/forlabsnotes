@@ -1,0 +1,7 @@
+{"click": [578, 468]}
+  -> {"return": {}}
+{"wait": 20}
+  -> {"return": "waited"}
+{"shot": "bmr9_prog1"}
+  -> {"return": "shot"}
+{"watch": [30, 900]}
