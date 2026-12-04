@@ -1,0 +1,20 @@
+{"click": [570, 563]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [570, 563]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [570, 563]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"stable": 60, "every": 3, "count": 2}
+  -> {"return": "stable after 6 s"}
+{"move": [1100, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "w02_roli"}
+  -> {"return": "shot"}
