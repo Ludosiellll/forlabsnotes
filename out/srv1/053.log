@@ -1,0 +1,28 @@
+{"click": [309, 287]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [622, 354]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [541, 287]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [622, 383]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [550, 287]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [622, 383]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"move": [1000, 720]}
+  -> {"return": {}}
+{"shot": "sched_set"}
+  -> {"return": "shot"}
