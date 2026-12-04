@@ -1,0 +1,32 @@
+{"click": [461, 667]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [389, 604]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"rclick": [240, 200]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [306, 215]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"rclick": [240, 200]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "ctx2"}
+  -> {"return": "shot"}
+{"click": [306, 215]}
+  -> {"return": {}}
+{"wait": 25}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "ncpa2"}
+  -> {"return": "shot"}
