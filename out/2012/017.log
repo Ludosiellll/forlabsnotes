@@ -1,0 +1,18 @@
+{"click": [280, 283]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [700, 680]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e05_obnovlenie"}
+  -> {"return": "shot"}
+{"click": [678, 590]}
+  -> {"return": {}}
+{"move": [700, 680]}
+  -> {"return": {}}
+{"wait": 60}
+  -> {"return": "waited"}
+{"shot": "e06_nastroyka_1"}
+  -> {"return": "shot"}
