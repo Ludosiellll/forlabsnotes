@@ -1,0 +1,8 @@
+{"move": [500, 400]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "s10"}
+  -> {"return": "shot"}
