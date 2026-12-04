@@ -1,0 +1,80 @@
+{"click": [640, 455]}
+  -> {"return": {}}
+{"key": ["shift", "d"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["m"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["0"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["6"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "1"], "pause": 0.13}
+  -> {"return": {}}
+{"click": [640, 481]}
+  -> {"return": {}}
+{"key": ["shift", "d"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["m"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["0"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["6"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "1"], "pause": 0.13}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "p2_filled"}
+  -> {"return": "shot"}
+{"click": [623, 642]}
+  -> {"return": {}}
+{"wait": 10}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p3_dns"}
+  -> {"return": "shot"}
+{"click": [623, 642]}
+  -> {"return": {}}
+{"wait": 15}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p4_netbios"}
+  -> {"return": "shot"}
+{"click": [623, 642]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p5_paths"}
+  -> {"return": "shot"}
+{"click": [623, 642]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p6_review"}
+  -> {"return": "shot"}
