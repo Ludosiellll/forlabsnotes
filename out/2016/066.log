@@ -1,0 +1,10 @@
+{"click": [781, 667]}
+  -> {"return": {}}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"shot": "r_hod"}
+  -> {"return": "shot"}
+{"stable": 900, "every": 10, "count": 4}
+  -> {"return": "stable after 80 s"}
+{"shot": "r_rezult"}
+  -> {"return": "shot"}
