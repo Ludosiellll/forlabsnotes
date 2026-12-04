@@ -1,0 +1,68 @@
+[
+ {
+  "click": [
+   400,
+   218
+  ]
+ },
+ {
+  "key": "end"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "B"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "G"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "L"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "K"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "move": [
+   1023,
+   767
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "e03_org"
+ }
+]
