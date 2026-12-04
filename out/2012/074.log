@@ -1,0 +1,10 @@
+{"click": [805, 694]}
+  -> {"return": {}}
+{"wait": 4.0}
+  -> {"return": "waited"}
+{"click": [96, 327]}
+  -> {"return": {}}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"shot": "r_v_disp"}
+  -> {"return": "shot"}
