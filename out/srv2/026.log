@@ -1,0 +1,6 @@
+{"key": ["ctrl", "alt", "delete"]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "login"}
+  -> {"return": "shot"}
