@@ -1,0 +1,8 @@
+{"wait": 420}
+  -> {"return": "waited"}
+{"move": [700, 680]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e06_nastroyka_4"}
+  -> {"return": "shot"}
