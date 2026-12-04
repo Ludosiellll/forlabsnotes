@@ -1,0 +1,16 @@
+{"dclick": [600, 12]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"key": "f5"}
+  -> {"return": {}}
+{"wait": 15}
+  -> {"return": "waited"}
+{"stable": 90, "every": 4, "count": 3}
+  -> {"return": "stable after 12 s"}
+{"move": [1200, 1000]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "r02_lokalnyy_c"}
+  -> {"return": "shot"}
