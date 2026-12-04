@@ -1,0 +1,304 @@
+Лабораторная работа №24
+Номер учебной группы: РС02-23
+Дата выполнения работы: 04.12.2026
+Тема: Исследование основ встроенного языка Transact-SQL
+Цель: Сформировать навыки создания триггеров, хранимых процедур и функций на Transact-SQL
+Оснащение: Методические указания к выполнению, ПК, ОС Windows, текстовый процессор MS Word 2010, MS SQL Server
+Выполнение заданий
+
+Задание 1. Создать триггеры по примерам 1 и 2
+
+По примеру 1 для базы ComponentShop созданы три триггера:
+
+- tr_Sale_Count выводит число строк в таблицах inserted и deleted при любом изменении чеков;
+- tr_Customer_Insert сообщает о добавлении покупателя;
+- tr_Component_Delete запрещает удалять комплектующее, гарантия на которое еще действует.
+
+Триггеры по примеру 1 представлены в листинге 1
+Листинг 1 – Триггеры по примеру 1
+-- Триггер считает строки в таблицах inserted и deleted
+CREATE TRIGGER tr_Sale_Count ON Sale
+AFTER INSERT, UPDATE, DELETE
+AS
+BEGIN
+    SET NOCOUNT ON;
+    DECLARE @Ins int = (SELECT COUNT(*) FROM inserted);
+    DECLARE @Del int = (SELECT COUNT(*) FROM deleted);
+    PRINT N'inserted: ' + CAST(@Ins AS nvarchar(10))
+        + N', deleted: ' + CAST(@Del AS nvarchar(10));
+END;
+GO
+
+-- Триггер сообщает о добавлении покупателя
+CREATE TRIGGER tr_Customer_Insert ON Customer
+AFTER INSERT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    PRINT N'Покупатель добавлен!';
+END;
+GO
+
+-- Триггер запрещает удалять комплектующее на гарантии
+CREATE TRIGGER tr_Component_Delete ON Component
+AFTER DELETE
+AS
+BEGIN
+    SET NOCOUNT ON;
+    IF EXISTS (SELECT 1 FROM deleted
+               WHERE DATEADD(MONTH, WarrantyMonths,
+                             ManufactureDate)
+                     >= CAST(GETDATE() AS date))
+        THROW 50001,
+            N'Нельзя удалить комплектующее на гарантии.', 1;
+END;
+GO
+
+Для проверки в транзакции добавлены две строки чека, изменено количество, строки удалены и добавлен покупатель, затем транзакция отменена. Отдельно добавлено и удалено комплектующее с гарантией до 2028 года.
+
+Проверка триггеров по примеру 1 представлена в листинге 2
+Листинг 2 – Проверка триггеров по примеру 1
+-- Проверка триггеров примера 1 (изменения отменяются)
+BEGIN TRANSACTION;
+INSERT INTO Sale
+    (ReceiptNumber, ComponentCode, SaleDate, Quantity)
+VALUES (5, 1, '20231110', 1), (5, 4, '20231110', 1);
+UPDATE Sale SET Quantity = Quantity + 1
+WHERE ReceiptNumber = 5;
+DELETE FROM Sale WHERE ReceiptNumber = 5;
+INSERT INTO Customer (CustomerName, Address)
+VALUES (N'Орлов Сергей Михайлович', NULL);
+ROLLBACK TRANSACTION;
+GO
+
+BEGIN TRY
+    BEGIN TRANSACTION;
+    INSERT INTO Component (ComponentName, Manufacturer,
+        ManufactureDate, WarrantyMonths, Price)
+    VALUES (N'Кулер для процессора', N'DeepCool',
+            '20261001', 24, 45.00);
+    DELETE FROM Component
+    WHERE ComponentName = N'Кулер для процессора';
+    COMMIT TRANSACTION;
+END TRY
+BEGIN CATCH
+    IF @@TRANCOUNT > 0 ROLLBACK TRANSACTION;
+    PRINT CONCAT(N'Ошибка ', ERROR_NUMBER(), N': ',
+                 ERROR_MESSAGE());
+END CATCH;
+GO
+
+DROP TRIGGER tr_Sale_Count, tr_Customer_Insert;
+GO
+
+При добавлении триггер вывел 2 и 0 строк, при изменении 3 и 3, при удалении 0 и 3. Удаление нового комплектующего отменено с ошибкой 50001. После проверки триггеры tr_Sale_Count и tr_Customer_Insert удалены командой DROP TRIGGER.
+
+Сообщения триггеров по примеру 1 представлены на рисунке 1
+[Вставить скриншот: d:\1с лабы\СУБД_ЛР24_Файлы\Рисунок_1.png]
+Рисунок 1 – Сообщения триггеров по примеру 1
+
+По примеру 2 созданы триггеры проверки данных: tr_Customer_Name не дает сохранить покупателя без ФИО, tr_Sale_Check допускает в чеке от 1 до 10 штук и не дает продать комплектующее раньше даты изготовления.
+
+Триггеры по примеру 2 представлены в листинге 3
+Листинг 3 – Триггеры по примеру 2
+-- ФИО покупателя не может быть пустым
+CREATE TRIGGER tr_Customer_Name ON Customer
+AFTER INSERT, UPDATE
+AS
+BEGIN
+    SET NOCOUNT ON;
+    IF EXISTS (SELECT 1 FROM inserted
+               WHERE TRIM(CustomerName) = N'')
+        THROW 50002, N'Укажите ФИО покупателя.', 1;
+END;
+GO
+
+-- Количество от 1 до 10, продажа не раньше изготовления
+CREATE TRIGGER tr_Sale_Check ON Sale
+AFTER INSERT, UPDATE
+AS
+BEGIN
+    SET NOCOUNT ON;
+    IF EXISTS (SELECT 1 FROM inserted
+               WHERE Quantity NOT BETWEEN 1 AND 10)
+        THROW 50003,
+            N'Количество в чеке должно быть от 1 до 10.', 1;
+    IF EXISTS (SELECT 1
+               FROM inserted AS i
+               JOIN Component AS k
+                 ON k.ComponentCode = i.ComponentCode
+               WHERE i.SaleDate < k.ManufactureDate)
+        THROW 50004,
+            N'Дата продажи раньше даты изготовления.', 1;
+END;
+GO
+
+Проверка триггеров по примеру 2 представлена в листинге 4
+Листинг 4 – Проверка триггеров по примеру 2
+-- Проверка триггеров примера 2
+BEGIN TRY
+    INSERT INTO Customer (CustomerName, Address)
+    VALUES (N'   ', NULL);
+END TRY
+BEGIN CATCH
+    PRINT CONCAT(N'Ошибка ', ERROR_NUMBER(), N': ',
+                 ERROR_MESSAGE());
+END CATCH;
+
+BEGIN TRY
+    INSERT INTO Sale
+        (ReceiptNumber, ComponentCode, SaleDate, Quantity)
+    VALUES (5, 1, '20231110', 1), (5, 2, '20231110', 15);
+END TRY
+BEGIN CATCH
+    PRINT CONCAT(N'Ошибка ', ERROR_NUMBER(), N': ',
+                 ERROR_MESSAGE());
+END CATCH;
+
+BEGIN TRY
+    INSERT INTO Sale
+        (ReceiptNumber, ComponentCode, SaleDate, Quantity)
+    VALUES (5, 1, '20220101', 1);
+END TRY
+BEGIN CATCH
+    PRINT CONCAT(N'Ошибка ', ERROR_NUMBER(), N': ',
+                 ERROR_MESSAGE());
+END CATCH;
+
+SELECT (SELECT COUNT(*) FROM Customer) AS [Покупателей],
+       (SELECT COUNT(*) FROM Sale) AS [Строк в чеках];
+GO
+
+Все три неверные вставки отклонены с ошибками 50002–50004. Во второй вставке первая строка была верной, но тоже не сохранилась: триггер отменяет всю команду. Число покупателей и строк в чеках не изменилось.
+
+Сообщения триггеров по примеру 2 представлены на рисунке 2
+[Вставить скриншот: d:\1с лабы\СУБД_ЛР24_Файлы\Рисунок_2.png]
+Рисунок 2 – Сообщения триггеров по примеру 2
+
+Триггеры таблицы Sale в обозревателе объектов представлены на рисунке 3
+[Вставить скриншот: В Object Explorer раскройте ComponentShop → Tables → dbo.Sale → Triggers (обновите список F5): в кадре триггер tr_Sale_Check]
+Рисунок 3 – Триггеры таблицы Sale в обозревателе объектов
+
+Задание 2. Создать хранимые процедуры для выборки, обновления и удаления данных
+
+Созданы функция и три хранимые процедуры:
+
+- fn_ReceiptTotal возвращает сумму чека;
+- usp_SelectReceipt выводит строки чека и его сумму;
+- usp_ChangePrice меняет цены комплектующих производителя на заданный процент;
+- usp_DeleteSaleLine удаляет строку чека.
+
+Хранимые процедуры и функция расчета суммы чека представлены в листинге 5
+Листинг 5 – Хранимые процедуры и функция расчета суммы чека
+-- Функция: сумма чека
+CREATE FUNCTION dbo.fn_ReceiptTotal (@ReceiptNumber int)
+RETURNS decimal(10,2)
+AS
+BEGIN
+    RETURN (SELECT COALESCE(SUM(s.Quantity * k.Price), 0)
+            FROM Sale AS s
+            JOIN Component AS k
+              ON k.ComponentCode = s.ComponentCode
+            WHERE s.ReceiptNumber = @ReceiptNumber);
+END;
+GO
+
+-- Выборка: строки чека и его сумма
+CREATE PROCEDURE dbo.usp_SelectReceipt
+    @ReceiptNumber int
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SELECT c.CustomerName  AS [Покупатель],
+           k.ComponentName AS [Комплектующее],
+           s.Quantity      AS [Количество],
+           k.Price         AS [Цена]
+    FROM Sale AS s
+    JOIN Customer  AS c ON c.ReceiptNumber = s.ReceiptNumber
+    JOIN Component AS k ON k.ComponentCode = s.ComponentCode
+    WHERE s.ReceiptNumber = @ReceiptNumber;
+    SELECT dbo.fn_ReceiptTotal(@ReceiptNumber)
+        AS [Сумма чека];
+END;
+GO
+
+-- Обновление: цены производителя на заданный процент
+CREATE PROCEDURE dbo.usp_ChangePrice
+    @Manufacturer nvarchar(100),
+    @Percent decimal(5,2)
+AS
+BEGIN
+    SET NOCOUNT ON;
+    UPDATE Component
+    SET Price = Price * (100 + @Percent) / 100
+    WHERE Manufacturer = @Manufacturer;
+    IF @@ROWCOUNT = 0
+        THROW 50005,
+            N'Комплектующих этого производителя нет.', 1;
+END;
+GO
+
+-- Удаление: строка чека
+CREATE PROCEDURE dbo.usp_DeleteSaleLine
+    @ReceiptNumber int,
+    @ComponentCode int
+AS
+BEGIN
+    SET NOCOUNT ON;
+    DELETE FROM Sale
+    WHERE ReceiptNumber = @ReceiptNumber
+      AND ComponentCode = @ComponentCode;
+    IF @@ROWCOUNT = 0
+        THROW 50006, N'Такой строки в чеке нет.', 1;
+END;
+GO
+
+Процедуры проверены на чеке № 3 в транзакции, которая затем отменена.
+
+Вызов хранимых процедур представлен в листинге 6
+Листинг 6 – Вызов хранимых процедур
+-- Проверка процедур (изменения отменяются)
+BEGIN TRANSACTION;
+EXEC dbo.usp_SelectReceipt @ReceiptNumber = 3;
+EXEC dbo.usp_ChangePrice
+     @Manufacturer = N'Samsung', @Percent = 10;
+EXEC dbo.usp_DeleteSaleLine
+     @ReceiptNumber = 3, @ComponentCode = 3;
+EXEC dbo.usp_SelectReceipt @ReceiptNumber = 3;
+ROLLBACK TRANSACTION;
+GO
+
+До изменений сумма чека составляла 300,00. После повышения цен Samsung на 10 % и удаления строки с оперативной памятью в чеке осталась одна позиция на 121,00.
+
+Результат вызова хранимых процедур представлен на рисунке 4
+[Вставить скриншот: d:\1с лабы\СУБД_ЛР24_Файлы\Рисунок_4.png]
+Рисунок 4 – Результат вызова хранимых процедур
+
+Хранимые процедуры и функция в обозревателе объектов представлены на рисунке 5
+[Вставить скриншот: В Object Explorer раскройте ComponentShop → Programmability → Stored Procedures и Functions → Scalar-valued Functions: в кадре usp_ChangePrice, usp_DeleteSaleLine, usp_SelectReceipt и fn_ReceiptTotal]
+Рисунок 5 – Хранимые процедуры и функция в обозревателе объектов
+
+Ответы на контрольные вопросы:
+
+1. Что понимается под триггером?
+Ответ: Особая хранимая процедура, которую сервер запускает сам при изменении данных таблицы (INSERT, UPDATE, DELETE) или при других событиях.
+
+2. Для каких целей используются триггеры?
+Ответ: Для проверки данных и правил предметной области, запрета нежелательных изменений, ведения журнала изменений и согласования связанных таблиц.
+
+3. Какие типы триггеров используются?
+Ответ: DML-триггеры AFTER и INSTEAD OF на INSERT, UPDATE, DELETE; DDL-триггеры на изменение структуры базы; триггеры входа LOGON.
+
+4. Какой командой создаётся триггер?
+Ответ: CREATE TRIGGER имя ON таблица AFTER (или INSTEAD OF) INSERT, UPDATE, DELETE AS тело.
+
+5. Какой командой изменяется триггер?
+Ответ: ALTER TRIGGER с новым текстом триггера.
+
+6. Какой командой удаляется триггер?
+Ответ: DROP TRIGGER имя.
+
+7. Как создать, изменить, выполнить и удалить хранимую процедуру?
+Ответ: CREATE PROCEDURE создает, ALTER PROCEDURE изменяет, EXEC (EXECUTE) выполняет, DROP PROCEDURE удаляет.
+
+Вывод: Сформировал навыки создания триггеров, хранимых процедур и функций на Transact-SQL.
