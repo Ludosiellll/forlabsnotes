@@ -1,0 +1,10 @@
+{"click": [278, 208]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"move": [1100, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "w03_komponenty_popup"}
+  -> {"return": "shot"}
