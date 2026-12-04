@@ -1,0 +1,6 @@
+{"click": [426, 352]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"shot": "rc4_data"}
+  -> {"return": "shot"}
