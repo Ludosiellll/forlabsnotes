@@ -1,0 +1,10 @@
+{"click": [211, 272]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "aduc_dc"}
+  -> {"return": "shot"}
