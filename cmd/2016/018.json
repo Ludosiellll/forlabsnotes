@@ -1,0 +1,95 @@
+[
+ {
+  "click": [
+   351,
+   229
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": [
+   "ctrl",
+   "a"
+  ]
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "student"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "click": [
+   351,
+   281
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": [
+   "ctrl",
+   "a"
+  ]
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "Bglk2026!"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "click": [
+   351,
+   333
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": [
+   "ctrl",
+   "a"
+  ]
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "Bglk2026!"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "move": [
+   1023,
+   767
+  ]
+ },
+ {
+  "wait": 2
+ },
+ {
+  "shot": "e04_uchetka"
+ }
+]
