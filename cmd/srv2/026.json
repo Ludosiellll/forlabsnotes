@@ -1,0 +1,15 @@
+[
+ {
+  "key": [
+   "ctrl",
+   "alt",
+   "delete"
+  ]
+ },
+ {
+  "wait": 4
+ },
+ {
+  "shot": "login"
+ }
+]
