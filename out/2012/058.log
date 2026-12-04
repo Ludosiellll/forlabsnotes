@@ -1,0 +1,46 @@
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$p = \"\\(F\\)|gle=|STATUS_|[Gg]eneric command|rror|Failed\""}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$r = $a | ? { $_ -match \"12:3[23]:\" -and $_ -match $p -and $_ -notmatch $x }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"type": "$r.Count"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$r | select -Last 30 | % { $_.Substring(0,[Math]::Min(195,$_.Length)) }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"shot": "dbg09"}
+  -> {"return": "shot"}
