@@ -1,0 +1,80 @@
+[
+ {
+  "click": [
+   676,
+   564
+  ]
+ },
+ {
+  "wait": 3
+ },
+ {
+  "key": "meta_l"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "key": [
+   "alt",
+   "shift"
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": [
+   "f"
+  ],
+  "pause": 0.25
+ },
+ {
+  "key": [
+   "h"
+  ],
+  "pause": 0.25
+ },
+ {
+  "key": [
+   "bracket_left"
+  ],
+  "pause": 0.25
+ },
+ {
+  "key": [
+   "b"
+  ],
+  "pause": 0.25
+ },
+ {
+  "key": [
+   "d"
+  ],
+  "pause": 0.25
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": [
+   "alt",
+   "shift"
+  ]
+ },
+ {
+  "wait": 4
+ },
+ {
+  "shot": "start_search"
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 12
+ },
+ {
+  "shot": "wsb_main"
+ }
+]
