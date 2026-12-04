@@ -1,0 +1,34 @@
+[
+ {
+  "key": [
+   "meta_l",
+   "r"
+  ]
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "powershell -command \"Set-DisplayResolution -Width 1280 -Height 1024 -Force\""
+ },
+ {
+  "wait": 1
+ },
+ {
+  "shot": "run_res"
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 25
+ },
+ {
+  "stable": 60,
+  "every": 3,
+  "count": 2
+ },
+ {
+  "shot": "res_after"
+ }
+]
