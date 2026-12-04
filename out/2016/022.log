@@ -1,0 +1,6 @@
+{"move": [700, 690]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e06_nastroyka_3"}
+  -> {"return": "shot"}
