@@ -1,0 +1,16 @@
+{"click": [276, 218]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [400, 218]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "w5_checked"}
+  -> {"return": "shot"}
+{"click": [569, 564]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "w6_confirm"}
+  -> {"return": "shot"}
