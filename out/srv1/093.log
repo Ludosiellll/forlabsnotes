@@ -1,0 +1,12 @@
+{"click": [610, 304]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "rc4_sel"}
+  -> {"return": "shot"}
+{"click": [605, 618]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"shot": "rc5_opts"}
+  -> {"return": "shot"}
