@@ -49,3 +49,4 @@
 {"key": "ret"}
   -> {"return": {}}
 {"watch": [5, 480]}
+  -> {"return": "90 shots"}
