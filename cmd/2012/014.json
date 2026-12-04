@@ -1,0 +1,146 @@
+[
+ {
+  "click": [
+   377,
+   192
+  ]
+ },
+ {
+  "key": [
+   "alt",
+   "shift"
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "BGLK"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "click": [
+   377,
+   244
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "end"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "BGLK"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "click": [
+   377,
+   372
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "end"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "key": "backspace"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "WINSERVER12"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "move": [
+   1023,
+   767
+  ]
+ },
+ {
+  "wait": 2
+ },
+ {
+  "shot": "e03_org"
+ }
+]
