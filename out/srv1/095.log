@@ -1,0 +1,6 @@
+{"click": [703, 618]}
+  -> {"return": {}}
+{"wait": 30}
+  -> {"return": "waited"}
+{"shot": "rc7_done"}
+  -> {"return": "shot"}
