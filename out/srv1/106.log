@@ -1,0 +1,6 @@
+{"click": [627, 561]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "bmr8_warn"}
+  -> {"return": "shot"}
