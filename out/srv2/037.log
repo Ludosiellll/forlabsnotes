@@ -9,3 +9,4 @@
 {"click": [651, 564]}
   -> {"return": {}}
 {"watch": [20, 660]}
+  -> {"return": "33 shots"}
