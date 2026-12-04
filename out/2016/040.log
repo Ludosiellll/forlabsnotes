@@ -1,0 +1,30 @@
+{"click": [459, 492]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1100, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "w04_roli_dhcp"}
+  -> {"return": "shot"}
+{"click": [569, 564]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"click": [569, 564]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "w05_dhcp_info"}
+  -> {"return": "shot"}
+{"click": [569, 564]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"move": [1100, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "w06_podtverzhdenie"}
+  -> {"return": "shot"}
