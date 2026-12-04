@@ -1,0 +1,11 @@
+{"click": [643, 694]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "d5_review"}
+  -> {"return": "shot"}
+{"click": [767, 694]}
+  -> {"return": {}}
+{"watch": [15, 480]}
