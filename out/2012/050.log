@@ -1,0 +1,32 @@
+{"wait": 15.0}
+  -> {"return": "waited"}
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "Get-WindowsFeature DHCP* | ft Name,InstallState -auto"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 10.0}
+  -> {"return": "waited"}
+{"type": "Select-String -Path C:\\Windows\\Logs\\CBS\\CBS.log -Pattern \"0x800f0922|Failed|failure\" | select -Last 14 | % { $_.Line.Substring(0,[Math]::Min(150,$_.Line.Length)) }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 15.0}
+  -> {"return": "waited"}
+{"shot": "dbg03"}
+  -> {"return": "shot"}
