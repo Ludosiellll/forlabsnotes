@@ -1,0 +1,8 @@
+{"click": [590, 557]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"stable": 120, "every": 2, "count": 3}
+  -> {"return": "stable after 10 s"}
+{"shot": "s04"}
+  -> {"return": "shot"}
