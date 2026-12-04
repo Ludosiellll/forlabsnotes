@@ -1,0 +1,28 @@
+{"click": [376, 327]}
+  -> {"return": {}}
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Bglk2026!"}
+  -> {"return": "typed"}
+{"key": "tab"}
+  -> {"return": {}}
+{"type": "Bglk2026!"}
+  -> {"return": "typed"}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "s11"}
+  -> {"return": "shot"}
+{"click": [899, 670]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 20}
+  -> {"return": "waited"}
+{"stable": 600, "every": 5, "count": 4}
+  -> {"return": "stable after 35 s"}
+{"shot": "s12"}
+  -> {"return": "shot"}
