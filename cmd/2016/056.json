@@ -1,0 +1,24 @@
+[
+ {
+  "key": [
+   "ctrl",
+   "alt",
+   "delete"
+  ]
+ },
+ {
+  "wait": 4.0
+ },
+ {
+  "type": "Lab2026Pass!"
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 20.0
+ },
+ {
+  "shot": "u1"
+ }
+]
