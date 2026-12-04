@@ -1,0 +1,6 @@
+{"type": "cls; New-NetIPAddress -InterfaceAlias Ethernet -IPAddress 192.168.27.2 -PrefixLength 24 | Out-Null; Set-DnsClientServerAddress -InterfaceAlias Ethernet -ServerAddresses 192.168.27.2; Enable-NetFirewallRule -Name FPS-ICMP4-ERQ-In; ipconfig /all | Select-String IPv4,DNS\n"}
+  -> {"return": "typed"}
+{"wait": 15}
+  -> {"return": "waited"}
+{"shot": "ip"}
+  -> {"return": "shot"}
