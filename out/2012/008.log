@@ -1,0 +1,20 @@
+{"click": [771, 557]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 40}
+  -> {"return": "waited"}
+{"shot": "s09"}
+  -> {"return": "shot"}
+{"wait": 30}
+  -> {"return": "waited"}
+{"stable": 1200, "every": 5, "count": 6}
+  -> {"return": "stable after 722 s"}
+{"move": [500, 400]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "s10"}
+  -> {"return": "shot"}
