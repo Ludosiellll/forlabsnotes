@@ -1,0 +1,22 @@
+[
+ {
+  "click": [
+   781,
+   667
+  ]
+ },
+ {
+  "wait": 5.0
+ },
+ {
+  "shot": "r_hod"
+ },
+ {
+  "stable": 900,
+  "every": 10,
+  "count": 4
+ },
+ {
+  "shot": "r_rezult"
+ }
+]
