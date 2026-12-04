@@ -1,0 +1,36 @@
+{"click": [562, 285]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["k"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["b"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["dot"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["o"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"click": [716, 351]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p1_cred"}
+  -> {"return": "shot"}
