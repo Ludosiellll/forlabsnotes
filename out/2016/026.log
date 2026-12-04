@@ -1,0 +1,34 @@
+{"move": [600, 650]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "p01_panel_b"}
+  -> {"return": "shot"}
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "run_empty"}
+  -> {"return": "shot"}
+{"type": "\\\\winserver16"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "run_typed"}
+  -> {"return": "shot"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 10}
+  -> {"return": "waited"}
+{"stable": 60, "every": 3, "count": 2}
+  -> {"return": "stable after 9 s"}
+{"move": [600, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "p02_papki"}
+  -> {"return": "shot"}
