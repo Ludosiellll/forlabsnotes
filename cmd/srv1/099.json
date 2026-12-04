@@ -1,0 +1,17 @@
+[
+ {
+  "shot": "bmr0_lang"
+ },
+ {
+  "click": [
+   770,
+   575
+  ]
+ },
+ {
+  "wait": 6
+ },
+ {
+  "shot": "bmr1_install"
+ }
+]
