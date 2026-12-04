@@ -1,0 +1,6 @@
+{"rclick": [280, 110]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "ctx"}
+  -> {"return": "shot"}
