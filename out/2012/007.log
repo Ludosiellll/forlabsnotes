@@ -1,0 +1,18 @@
+{"click": [246, 510]}
+  -> {"return": {}}
+{"click": [771, 557]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"stable": 60, "every": 2, "count": 3}
+  -> {"return": "stable after 6 s"}
+{"shot": "s07"}
+  -> {"return": "shot"}
+{"click": [475, 330]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"stable": 60, "every": 2, "count": 3}
+  -> {"return": "stable after 6 s"}
+{"shot": "s08"}
+  -> {"return": "shot"}
