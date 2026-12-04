@@ -1,0 +1,32 @@
+{"click": [543, 564]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p3_dns"}
+  -> {"return": "shot"}
+{"click": [543, 564]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p4_adv"}
+  -> {"return": "shot"}
+{"click": [543, 564]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p5_paths"}
+  -> {"return": "shot"}
+{"click": [543, 564]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p6_review"}
+  -> {"return": "shot"}
