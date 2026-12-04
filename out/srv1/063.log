@@ -1,0 +1,8 @@
+{"move": [400, 350]}
+  -> {"return": {}}
+{"scroll": [400, 350, -10]}
+  -> {"error": "unknown step"}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "w5_scroll"}
+  -> {"return": "shot"}
