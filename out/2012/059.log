@@ -1,0 +1,38 @@
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$t = (Get-Date).AddMinutes(-35)"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$e = Get-WinEvent -LogName System -MaxEvents 400 | ? { $_.TimeCreated -gt $t }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 6.0}
+  -> {"return": "waited"}
+{"type": "$e | ? { $_.Message -match \"DHCP\" } | select -First 8 | fl TimeCreated,Id,ProviderName,Message"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"shot": "dbg10"}
+  -> {"return": "shot"}
