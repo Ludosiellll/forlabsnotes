@@ -1,0 +1,12 @@
+{"click": [790, 55]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "m_menu"}
+  -> {"return": "shot"}
+{"click": [865, 80]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"shot": "w1"}
+  -> {"return": "shot"}
