@@ -1,0 +1,20 @@
+{"click": [589, 774]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"shot": "n05_after_ok"}
+  -> {"return": "shot"}
+{"click": [517, 710]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"key": ["alt", "f4"]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1100, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "n06_wizard_back"}
+  -> {"return": "shot"}
