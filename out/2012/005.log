@@ -1,0 +1,14 @@
+{"type": "23MWDMBP9BKHF8QC36WX"}
+  -> {"return": "typed"}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "s04"}
+  -> {"return": "shot"}
+{"click": [771, 557]}
+  -> {"return": {}}
+{"stable": 120, "every": 2, "count": 3}
+  -> {"return": "stable after 6 s"}
+{"shot": "s05"}
+  -> {"return": "shot"}
