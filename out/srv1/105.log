@@ -1,0 +1,8 @@
+{"click": [627, 561]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"move": [900, 700]}
+  -> {"return": {}}
+{"shot": "bmr7_summary"}
+  -> {"return": "shot"}
