@@ -1,0 +1,20 @@
+{"click": [673, 668]}
+  -> {"return": {}}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"click": [673, 668]}
+  -> {"return": {}}
+{"wait": 4.0}
+  -> {"return": "waited"}
+{"click": [673, 668]}
+  -> {"return": {}}
+{"wait": 4.0}
+  -> {"return": "waited"}
+{"shot": "r_sluzhby"}
+  -> {"return": "shot"}
+{"click": [673, 668]}
+  -> {"return": {}}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"shot": "r_podtv"}
+  -> {"return": "shot"}
