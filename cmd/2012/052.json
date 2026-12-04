@@ -1,0 +1,27 @@
+[
+ {
+  "key": [
+   "meta_l",
+   "r"
+  ]
+ },
+ {
+  "wait": 3.0
+ },
+ {
+  "type": "powershell"
+ },
+ {
+  "key": [
+   "ctrl",
+   "shift",
+   "ret"
+  ]
+ },
+ {
+  "wait": 6.0
+ },
+ {
+  "shot": "uac"
+ }
+]
