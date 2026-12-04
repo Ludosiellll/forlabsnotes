@@ -1,0 +1,8 @@
+{"click": [275, 286]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "r3_popup"}
+  -> {"return": "shot"}
