@@ -1,0 +1,16 @@
+{"click": [31, 193]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [50, 211]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [95, 211]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [600, 500]}
+  -> {"return": {}}
+{"shot": "servers"}
+  -> {"return": "shot"}
