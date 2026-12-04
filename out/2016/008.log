@@ -1,0 +1,4 @@
+{"stable": 900, "every": 5, "count": 5}
+  -> {"return": "stable after 541 s"}
+{"shot": "s09"}
+  -> {"return": "shot"}
