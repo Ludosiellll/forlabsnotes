@@ -1,0 +1,61 @@
+name: probe
+on:
+  push:
+    branches: [ks-lr25-26]
+    paths: ['probe.trigger']
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hardware
+        run: |
+          mkdir -p results
+          { uname -a; nproc; free -g; df -h / /mnt; ls -l /dev/kvm || true; lscpu | grep -Ei 'model name|virtualization|flags' | cut -c1-300;
+            grep -cE 'vmx|svm' /proc/cpuinfo || true; lsmod | grep kvm || true; } > results/probe_hw.txt 2>&1
+      - name: Microsoft eval links
+        run: |
+          for p in download-windows-server-2016-essentials download-windows-server-2012-r2-essentials download-windows-server-2016 download-windows-server-2012-r2 download-windows-server-2019 download-windows-server-2022; do
+            for loc in en-us ru-ru; do
+              echo "== $loc/$p"
+              curl -sL -A "Mozilla/5.0" "https://www.microsoft.com/$loc/evalcenter/$p" | grep -oE 'https://(go\.microsoft\.com/fwlink/[^"&]*(&amp;[^"]*)?|software-static\.download\.prss\.microsoft\.com[^"]*|download\.microsoft\.com[^"]*)' | sed 's/&amp;/\&/g' | sort -u | head -40
+            done
+          done > results/probe_links.txt 2>&1 || true
+          grep -oE 'https://[^ ]+' results/probe_links.txt | sort -u | head -60 | while read u; do
+            echo "== $u"; curl -sIL -A "Mozilla/5.0" "$u" | grep -iE '^(HTTP|location|content-length|content-type)' | tail -6
+          done > results/probe_heads.txt 2>&1 || true
+      - name: VirtualBox test
+        continue-on-error: true
+        run: |
+          {
+          sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq virtualbox virtualbox-dkms linux-headers-$(uname -r) >/dev/null 2>&1; echo "install rc=$?"
+          sudo modprobe -r kvm_amd kvm_intel kvm 2>&1; lsmod | grep -E 'kvm|vbox'
+          sudo modprobe vboxdrv 2>&1; lsmod | grep vbox
+          VBoxManage --version
+          VBoxManage createvm --name t --ostype Windows2016_64 --register
+          VBoxManage modifyvm t --memory 512 --nested-hw-virt on
+          timeout 120 VBoxManage startvm t --type headless; sleep 20
+          VBoxManage showvminfo t | grep -iE 'state|error'
+          VBoxManage controlvm t screenshotpng $PWD/results/probe_vbox.png || true
+          VBoxManage controlvm t poweroff || true
+          cat ~/"VirtualBox VMs"/t/Logs/VBox.log 2>/dev/null | grep -iE 'error|VERR|AMD-V|VT-x|HM:' | head -40
+          } > results/probe_vbox.txt 2>&1
+      - name: QEMU KVM test
+        continue-on-error: true
+        run: |
+          {
+          sudo modprobe kvm_amd 2>&1 || sudo modprobe kvm_intel 2>&1; ls -l /dev/kvm
+          sudo apt-get install -y -qq qemu-system-x86 qemu-utils >/dev/null 2>&1; qemu-system-x86_64 --version
+          sudo chmod 666 /dev/kvm
+          timeout 30 qemu-system-x86_64 -enable-kvm -m 256 -display none -monitor none -serial none -nographic -no-reboot -kernel /dev/null 2>&1 | head -5
+          echo "kvm test done"
+          } > results/probe_qemu.txt 2>&1
+      - name: Push results
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results; git commit -qm "probe results" || true
+          for i in 1 2 3; do git pull -q --rebase origin ks-lr25-26 && git push -q origin HEAD:ks-lr25-26 && break; sleep 5; done
