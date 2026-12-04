@@ -1,0 +1,44 @@
+{"click": [450, 146]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"key": ["shift", "c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "semicolon"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["backslash"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "d"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["t"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["ret"], "pause": 1.0}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [380, 206]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "data_before"}
+  -> {"return": "shot"}
+{"key": ["shift", "delete"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "del_confirm"}
+  -> {"return": "shot"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"move": [600, 600]}
+  -> {"return": {}}
+{"shot": "data_after"}
+  -> {"return": "shot"}
