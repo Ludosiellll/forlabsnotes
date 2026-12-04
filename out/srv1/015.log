@@ -1,0 +1,10 @@
+{"dclick": [453, 405]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "xml"}
+  -> {"return": "shot"}
