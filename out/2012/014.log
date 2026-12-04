@@ -1,0 +1,86 @@
+{"click": [377, 192]}
+  -> {"return": {}}
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "BGLK"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [377, 244]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "end"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "BGLK"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [377, 372]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "end"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "WINSERVER12"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e03_org"}
+  -> {"return": "shot"}
