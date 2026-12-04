@@ -1,0 +1,12 @@
+{"click": [100, 145]}
+  -> {"return": {}}
+{"wait": 10}
+  -> {"return": "waited"}
+{"stable": 120, "every": 4, "count": 3}
+  -> {"return": "stable after 12 s"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "r02_lokalnyy"}
+  -> {"return": "shot"}
