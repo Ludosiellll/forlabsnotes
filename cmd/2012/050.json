@@ -1,0 +1,50 @@
+[
+ {
+  "wait": 15.0
+ },
+ {
+  "type": "cls"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "Get-WindowsFeature DHCP* | ft Name,InstallState -auto"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 10.0
+ },
+ {
+  "type": "Select-String -Path C:\\Windows\\Logs\\CBS\\CBS.log -Pattern \"0x800f0922|Failed|failure\" | select -Last 14 | % { $_.Line.Substring(0,[Math]::Min(150,$_.Line.Length)) }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 15.0
+ },
+ {
+  "shot": "dbg03"
+ }
+]
