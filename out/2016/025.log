@@ -1,0 +1,12 @@
+{"click": [408, 501]}
+  -> {"return": {}}
+{"wait": 15}
+  -> {"return": "waited"}
+{"stable": 180, "every": 5, "count": 3}
+  -> {"return": "stable after 30 s"}
+{"move": [1000, 740]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "p01_panel"}
+  -> {"return": "shot"}
