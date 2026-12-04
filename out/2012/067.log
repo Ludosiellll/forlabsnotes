@@ -1,0 +1,14 @@
+{"key": "esc"}
+  -> {"return": {}}
+{"wait": 1.0}
+  -> {"return": "waited"}
+{"click": [80, 1004]}
+  -> {"return": {}}
+{"wait": 4.0}
+  -> {"return": "waited"}
+{"click": [1046, 55]}
+  -> {"return": {}}
+{"wait": 3.0}
+  -> {"return": "waited"}
+{"shot": "m3"}
+  -> {"return": "shot"}
