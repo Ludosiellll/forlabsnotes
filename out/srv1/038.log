@@ -1,0 +1,6 @@
+{"dclick": [500, 147]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "max"}
+  -> {"return": "shot"}
