@@ -1,0 +1,107 @@
+[
+ {
+  "key": [
+   "ctrl",
+   "c"
+  ]
+ },
+ {
+  "wait": 2.0
+ },
+ {
+  "type": "cls"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$a = Get-Content C:\\Windows\\Logs\\CBS\\CBS.log"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 8.0
+ },
+ {
+  "type": "$p = \"(?i)fail|error|0x8007\""
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$x = \"perf trace|SQM|WER|winsxs\""
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$r = $a | ? { $_ -match \"12:3[23]:\" -and $_ -match $p -and $_ -notmatch $x }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 8.0
+ },
+ {
+  "type": "$r.Count"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$r | select -First 30 | % { $_.Substring(0,[Math]::Min(195,$_.Length)) }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 8.0
+ },
+ {
+  "shot": "dbg08"
+ }
+]
