@@ -1,0 +1,12 @@
+{"click": [473, 241]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"stable": 60, "every": 3, "count": 2}
+  -> {"return": "stable after 6 s"}
+{"move": [700, 680]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "p02_dobavlenie"}
+  -> {"return": "shot"}
