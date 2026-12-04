@@ -1,0 +1,26 @@
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"key": ["n"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["p"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["dot"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["p"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["ret"], "pause": 1.0}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "ncpa"}
+  -> {"return": "shot"}
