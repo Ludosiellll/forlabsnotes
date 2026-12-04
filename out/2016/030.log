@@ -1,0 +1,18 @@
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "powershell -command \"Set-DisplayResolution -Width 1280 -Height 1024 -Force\""}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "run_res"}
+  -> {"return": "shot"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 25}
+  -> {"return": "waited"}
+{"stable": 60, "every": 3, "count": 2}
+  -> {"return": "stable after 6 s"}
+{"shot": "res_after"}
+  -> {"return": "shot"}
