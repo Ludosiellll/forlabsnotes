@@ -1,0 +1,12 @@
+{"click": [771, 557]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 45}
+  -> {"return": "waited"}
+{"shot": "s07"}
+  -> {"return": "shot"}
+{"wait": 120}
+  -> {"return": "waited"}
+{"shot": "s08"}
+  -> {"return": "shot"}
