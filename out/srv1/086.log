@@ -1,0 +1,18 @@
+{"click": [590, 454]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"move": [600, 600]}
+  -> {"return": {}}
+{"shot": "data_after"}
+  -> {"return": "shot"}
+{"click": [890, 89]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"click": [918, 184]}
+  -> {"return": {}}
+{"wait": 12}
+  -> {"return": "waited"}
+{"shot": "rc1_start"}
+  -> {"return": "shot"}
