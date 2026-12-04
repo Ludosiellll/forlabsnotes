@@ -1,0 +1,12 @@
+== en-us/download-windows-server-2016-essentials
+== ru-ru/download-windows-server-2016-essentials
+== en-us/download-windows-server-2012-r2-essentials
+== ru-ru/download-windows-server-2012-r2-essentials
+== en-us/download-windows-server-2016
+== ru-ru/download-windows-server-2016
+== en-us/download-windows-server-2012-r2
+== ru-ru/download-windows-server-2012-r2
+== en-us/download-windows-server-2019
+== ru-ru/download-windows-server-2019
+== en-us/download-windows-server-2022
+== ru-ru/download-windows-server-2022

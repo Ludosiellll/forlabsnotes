@@ -1,0 +1,17 @@
+Linux ip-10-0-137-16 7.0.0-1018-aws #19-Ubuntu SMP PREEMPT Tue Nov 10 20:30:58 UTC 2026 x86_64 GNU/Linux
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           0          14           0           0          14
+Swap:              0           0           0
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/cow-root  145G   55G   91G  38% /
+/dev/mapper/cow-root  145G   55G   91G  38% /
+crw-rw---- 1 root kvm 10, 232 Dec  4 07:24 /dev/kvm
+Model name:                              Intel(R) Xeon(R) 6975P-C
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq monitor vmx ssse3 
+Virtualization:                          VT-x
+Virtualization type:                     full
+8
+kvm_intel             552960  0
+kvm                  1536000  1 kvm_intel
+irqbypass              12288  1 kvm

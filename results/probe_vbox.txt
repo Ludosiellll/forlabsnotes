@@ -1,0 +1,2 @@
+install rc=0
+modprobe: FATAL: Module kvm_intel is in use.
