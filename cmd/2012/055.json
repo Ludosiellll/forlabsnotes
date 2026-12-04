@@ -1,0 +1,47 @@
+[
+ {
+  "type": "cls"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "$l = Get-Content C:\\Windows\\Logs\\CBS\\CBS.log | ? { $_ -match \"^2026-12-04 12:3[23]\" -and $_ -match \"CSI\" -and $_ -match \"rror|ail|HRESULT|Installer|AI:|0x8\" }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 15.0
+ },
+ {
+  "type": "$l.Count; $l | select -Last 30 | % { $_.Substring(0,[Math]::Min(190,$_.Length)) }"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 15.0
+ },
+ {
+  "shot": "dbg06"
+ }
+]
