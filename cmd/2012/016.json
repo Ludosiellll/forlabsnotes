@@ -1,0 +1,79 @@
+[
+ {
+  "click": [
+   377,
+   255
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "student"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "click": [
+   377,
+   307
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "Lab2026Pass!"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "click": [
+   377,
+   359
+  ]
+ },
+ {
+  "wait": 1
+ },
+ {
+  "type": "Lab2026Pass!"
+ },
+ {
+  "wait": 4
+ },
+ {
+  "move": [
+   700,
+   680
+  ]
+ },
+ {
+  "wait": 2
+ },
+ {
+  "shot": "e04_uchetka"
+ },
+ {
+  "click": [
+   571,
+   590
+  ]
+ },
+ {
+  "move": [
+   700,
+   680
+  ]
+ },
+ {
+  "stable": 90,
+  "every": 2,
+  "count": 3
+ },
+ {
+  "shot": "e05_obnovlenie_empty"
+ }
+]
