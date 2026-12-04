@@ -1,0 +1,30 @@
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$h = @{LogName=\"System\"; ProviderName=\"DHCPServer\"}"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "Get-WinEvent -FilterHashtable $h -MaxEvents 4 | fl Id,TimeCreated,Message"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 6.0}
+  -> {"return": "waited"}
+{"shot": "dbg13"}
+  -> {"return": "shot"}
