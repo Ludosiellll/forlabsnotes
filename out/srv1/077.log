@@ -1,0 +1,70 @@
+{"click": [670, 607]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"move": [600, 650]}
+  -> {"return": {}}
+{"shot": "wsb_success"}
+  -> {"return": "shot"}
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"key": ["shift", "f"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "semicolon"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["backslash"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "w"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["i"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["n"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["d"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["o"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["w"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "i"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["m"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["g"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["e"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "b"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["k"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["u"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["p"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["backslash"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "v"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["1"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["ret"], "pause": 1.0}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"shot": "exp_wib"}
+  -> {"return": "shot"}
