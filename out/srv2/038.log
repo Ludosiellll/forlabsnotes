@@ -1,0 +1,32 @@
+{"key": ["ctrl", "alt", "delete"]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "login"}
+  -> {"return": "shot"}
+{"key": ["shift", "b"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["g"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["k"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["0"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["2"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["6"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "1"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["ret"], "pause": 1.0}
+  -> {"return": {}}
+{"wait": 90}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "sm"}
+  -> {"return": "shot"}
