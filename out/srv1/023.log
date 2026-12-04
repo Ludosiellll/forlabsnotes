@@ -1,0 +1,16 @@
+{"key": ["alt", "f4"]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"click": [623, 642]}
+  -> {"return": {}}
+{"wait": 20}
+  -> {"return": "waited"}
+{"stable": 600, "every": 8, "count": 3}
+  -> {"return": "stable after 24 s"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "p7_prereq"}
+  -> {"return": "shot"}
