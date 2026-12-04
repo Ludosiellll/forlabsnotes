@@ -1,0 +1,48 @@
+{"click": [351, 229]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "student"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [351, 281]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Bglk2026!"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [351, 333]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["ctrl", "a"]}
+  -> {"return": {}}
+{"key": "backspace"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Bglk2026!"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "e04_uchetka"}
+  -> {"return": "shot"}
