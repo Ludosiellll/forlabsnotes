@@ -1,0 +1,43 @@
+name: probe2
+on:
+  push:
+    branches: [ks-lr25-26]
+    paths: ['probe2.trigger']
+permissions:
+  contents: write
+jobs:
+  probe2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ks-lr25-26
+      - name: Eval pages raw
+        run: |
+          mkdir -p results/pages
+          for p in download-windows-server-2016-essentials download-windows-server-2012-r2-essentials download-windows-server-2016; do
+            for loc in en-us ru-ru; do
+              curl -sL --max-time 60 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" -o "results/pages/${loc}_$p.html" -w "$loc $p %{http_code} %{size_download} %{url_effective}\n" "https://www.microsoft.com/$loc/evalcenter/$p" || true
+            done
+          done > results/pages/index.txt 2>&1
+      - name: fwlink scan
+        run: |
+          for id in $(seq 2195150 2195300); do
+            for c in 0x409 0x419; do
+              loc=$(curl -s -o /dev/null --max-time 15 -w '%{redirect_url}' -A "Mozilla/5.0" "https://go.microsoft.com/fwlink/p/?LinkID=$id&clcid=$c&culture=en-us&country=US")
+              case "${loc,,}" in *.iso*|*.img*|*.vhd*) echo "$id $c $loc";; esac
+            done
+          done > results/fwlinks.txt 2>&1 || true
+          wc -l results/fwlinks.txt
+      - name: Candidate HEADs
+        run: |
+          for u in \
+            "https://download.microsoft.com/download/8/F/4/8F4AE0F1-8E26-4D85-BE8D-BB8B2D7D1C1B/9600.16384.WINBLUE_RTM.130821-1623_X64FRE_SERVER_SOLUTION_EN-US-IRM_SSSO_X64FRE_EN-US_DV5.ISO" \
+            ; do echo "== $u"; curl -sIL --max-time 30 -A "Mozilla/5.0" "$u" | grep -iE '^(HTTP|location|content-length)' | tail -4; done > results/cand_heads.txt 2>&1 || true
+      - name: Push results
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results; git commit -qm "probe2 results" || true
+          for i in 1 2 3; do git pull -q --rebase origin ks-lr25-26 && git push -q origin HEAD:ks-lr25-26 && break; sleep 5; done
