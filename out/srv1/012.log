@@ -1,0 +1,10 @@
+{"click": [642, 455]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"key": ["ctrl", "o"]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "open_dlg"}
+  -> {"return": "shot"}
