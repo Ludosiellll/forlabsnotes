@@ -1,0 +1,22 @@
+{"click": [307, 295]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Bdfy"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"click": [577, 295]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"type": "Gtnhjd"}
+  -> {"return": "typed"}
+{"wait": 4}
+  -> {"return": "waited"}
+{"move": [700, 690]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "p03_forma_fio"}
+  -> {"return": "shot"}
