@@ -1,0 +1,6 @@
+{"click": [307, 552]}
+  -> {"return": {}}
+{"wait": 20}
+  -> {"return": "waited"}
+{"shot": "bmr2_choose"}
+  -> {"return": "shot"}
