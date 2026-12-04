@@ -1,0 +1,41 @@
+[
+ {
+  "shot": "w03b_proverka"
+ },
+ {
+  "click": [
+   638,
+   468
+  ]
+ },
+ {
+  "wait": 3
+ },
+ {
+  "key": [
+   "meta_l",
+   "r"
+  ]
+ },
+ {
+  "wait": 3
+ },
+ {
+  "type": "ncpa.cpl"
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 6
+ },
+ {
+  "move": [
+   1100,
+   900
+  ]
+ },
+ {
+  "shot": "n01_ncpa"
+ }
+]
