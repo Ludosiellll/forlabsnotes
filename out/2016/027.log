@@ -1,0 +1,24 @@
+{"key": ["alt", "f4"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "servermanager"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 30}
+  -> {"return": "waited"}
+{"stable": 240, "every": 5, "count": 3}
+  -> {"return": "stable after 15 s"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "r01_dispetcher"}
+  -> {"return": "shot"}
