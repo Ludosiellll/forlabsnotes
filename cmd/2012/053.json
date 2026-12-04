@@ -1,0 +1,20 @@
+[
+ {
+  "type": "Start-Process powershell -Verb RunAs"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "wait": 3
+ },
+ {
+  "wait": 5.0
+ },
+ {
+  "shot": "uac2"
+ }
+]
