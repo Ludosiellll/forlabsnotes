@@ -1,0 +1,6 @@
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"shot": "ob7_dest"}
+  -> {"return": "shot"}
