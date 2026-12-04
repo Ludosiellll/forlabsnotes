@@ -1,0 +1,47 @@
+[
+ {
+  "key": [
+   "ctrl",
+   "alt",
+   "delete"
+  ]
+ },
+ {
+  "wait": 6
+ },
+ {
+  "key": [
+   "alt",
+   "shift"
+  ]
+ },
+ {
+  "wait": 2
+ },
+ {
+  "shot": "s13"
+ },
+ {
+  "type": "Bglk2026!"
+ },
+ {
+  "key": "ret"
+ },
+ {
+  "move": [
+   1023,
+   767
+  ]
+ },
+ {
+  "wait": 30
+ },
+ {
+  "stable": 600,
+  "every": 5,
+  "count": 5
+ },
+ {
+  "shot": "s14"
+ }
+]
