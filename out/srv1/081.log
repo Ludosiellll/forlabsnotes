@@ -1,0 +1,114 @@
+{"key": ["e"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["x"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["i"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["t"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["ret"], "pause": 1.0}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"key": "meta_l"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["f"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["h"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["bracket_left"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["b"], "pause": 0.25}
+  -> {"return": {}}
+{"key": ["d"], "pause": 0.25}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "start_search"}
+  -> {"return": "shot"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 12}
+  -> {"return": "waited"}
+{"shot": "wsb_main"}
+  -> {"return": "shot"}
+{"click": [100, 103]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"move": [600, 600]}
+  -> {"return": {}}
+{"shot": "wsb_local"}
+  -> {"return": "shot"}
+{"click": [932, 159]}
+  -> {"return": {}}
+{"wait": 10}
+  -> {"return": "waited"}
+{"shot": "ob1_opts"}
+  -> {"return": "shot"}
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "ob2_conf"}
+  -> {"return": "shot"}
+{"click": [373, 320]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "ob2_custom"}
+  -> {"return": "shot"}
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "ob3_items"}
+  -> {"return": "shot"}
+{"click": [612, 504]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"shot": "ob4_add"}
+  -> {"return": "shot"}
+{"click": [278, 286]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"move": [500, 450]}
+  -> {"return": {}}
+{"shot": "ob4_checked"}
+  -> {"return": "shot"}
+{"click": [645, 525]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "ob5_list"}
+  -> {"return": "shot"}
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "ob6_desttype"}
+  -> {"return": "shot"}
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"shot": "ob7_dest"}
+  -> {"return": "shot"}
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "ob8_confirm"}
+  -> {"return": "shot"}
