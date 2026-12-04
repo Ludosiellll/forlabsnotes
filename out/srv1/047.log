@@ -1,0 +1,10 @@
+{"click": [580, 513]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"rclick": [114, 247]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "srv2_ctx"}
+  -> {"return": "shot"}
