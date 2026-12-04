@@ -76,6 +76,10 @@ def prune(parent):
                 parent.remove(ch); continue
         prune(ch)
 prune(root.find("PHYSICALWORKSPACE"))
+# надписи на логической схеме остались от ЛР 24 (адреса маршрутизаторов, описание ЛР 24) - убрать
+notes = root.find("PHYSICALWORKSPACE/NOTES")
+for n in list(notes):
+    notes.remove(n)
 
 def put(parent, tag, text):
     el = parent.find(tag)
@@ -101,6 +105,11 @@ for nm, ip in HOSTS.items():
     put(e.find("DNS_CLIENT"), "SERVER_IP", DNS)
     for dh in e.iter("DHCP_SERVER"):
         put(dh, "ENABLED", "0")
+        for pool in dh.iter("POOL"):  # пул остался от ЛР 24 (192.168.x) - служба выключена, адреса варианта 2
+            for t, v in (("NETWORK", "185.48.0.0"), ("MASK", MASK), ("DEFAULT_ROUTER", "0.0.0.0"),
+                         ("START_IP", "185.48.0.100"), ("END_IP", "185.48.0.199"), ("DNS_SERVER", DNS),
+                         ("MAX_USERS", "100")):
+                put(pool, t, v)
 
 def email_client(nm, user, domain):
     ec = byname[nm].find("ENGINE/EMAIL_CLIENT")
