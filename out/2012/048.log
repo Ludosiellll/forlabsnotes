@@ -1,0 +1,14 @@
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "powershell -NoExit -Command \"Test-Path HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Component Based Servicing\\RebootPending; Test-Path HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WindowsUpdate\\Auto Update\\RebootRequired; Get-ItemProperty HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Session Manager -Name PendingFileRenameOperations -EA 0 | fl; Get-WindowsFeature DHCP* | ft -auto; Get-WinEvent -LogName Setup -MaxEvents 4 | fl TimeCreated,Id,Message\""}
+  -> {"return": "typed"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 25}
+  -> {"return": "waited"}
+{"stable": 60, "every": 3, "count": 3}
+  -> {"return": "stable after 9 s"}
+{"shot": "dbg01"}
+  -> {"return": "shot"}
