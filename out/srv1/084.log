@@ -1,0 +1,6 @@
+{"click": [400, 204]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "data_sel"}
+  -> {"return": "shot"}
