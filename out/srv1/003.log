@@ -1,0 +1,12 @@
+{"click": [865, 80]}
+  -> {"return": {}}
+{"wait": 6}
+  -> {"return": "waited"}
+{"shot": "w1_before"}
+  -> {"return": "shot"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "w2_type"}
+  -> {"return": "shot"}
