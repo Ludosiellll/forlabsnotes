@@ -1,0 +1,16 @@
+{"click": [310, 421]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p1_filled"}
+  -> {"return": "shot"}
+{"click": [543, 564]}
+  -> {"return": {}}
+{"wait": 15}
+  -> {"return": "waited"}
+{"move": [1000, 700]}
+  -> {"return": {}}
+{"shot": "p2"}
+  -> {"return": "shot"}
