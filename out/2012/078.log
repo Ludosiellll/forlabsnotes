@@ -1,0 +1,26 @@
+{"click": [671, 692]}
+  -> {"return": {}}
+{"wait": 4.0}
+  -> {"return": "waited"}
+{"shot": "d_roli"}
+  -> {"return": "shot"}
+{"click": [778, 772]}
+  -> {"return": {}}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"click": [778, 772]}
+  -> {"return": {}}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"shot": "d_podtv"}
+  -> {"return": "shot"}
+{"click": [885, 772]}
+  -> {"return": {}}
+{"wait": 5.0}
+  -> {"return": "waited"}
+{"shot": "d_hod"}
+  -> {"return": "shot"}
+{"stable": 900, "every": 10, "count": 4}
+  -> {"return": "stable after 70 s"}
+{"shot": "d_rezult"}
+  -> {"return": "shot"}
