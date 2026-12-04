@@ -1,0 +1,10 @@
+{"click": [676, 564]}
+  -> {"return": {}}
+{"wait": 60}
+  -> {"return": "waited"}
+{"shot": "w7_progress"}
+  -> {"return": "shot"}
+{"wait": 60}
+  -> {"return": "waited"}
+{"shot": "w7_done"}
+  -> {"return": "shot"}
