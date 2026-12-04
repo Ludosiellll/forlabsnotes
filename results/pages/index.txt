@@ -1,0 +1,6 @@
+en-us download-windows-server-2016-essentials 200 129363 https://www.microsoft.com/en-us/evalcenter/download-windows-server-2016-essentials
+ru-ru download-windows-server-2016-essentials 200 131748 https://www.microsoft.com/ru-ru/evalcenter/download-windows-server-2016-essentials
+en-us download-windows-server-2012-r2-essentials 200 133483 https://www.microsoft.com/en-us/evalcenter/download-windows-server-2012-r2-essentials
+ru-ru download-windows-server-2012-r2-essentials 200 136518 https://www.microsoft.com/ru-ru/evalcenter/download-windows-server-2012-r2-essentials
+en-us download-windows-server-2016 200 130538 https://www.microsoft.com/en-us/evalcenter/download-windows-server-2016
+ru-ru download-windows-server-2016 200 133590 https://www.microsoft.com/ru-ru/evalcenter/download-windows-server-2016
