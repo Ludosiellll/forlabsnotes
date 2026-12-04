@@ -1,0 +1,30 @@
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$l = Get-Content C:\\Windows\\Logs\\CBS\\CBS.log | ? { $_ -match \"^2026-12-04 12:3[23]\" -and $_ -match \"CSI\" -and $_ -match \"rror|ail|HRESULT|Installer|AI:|0x8\" }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 15.0}
+  -> {"return": "waited"}
+{"type": "$l.Count; $l | select -Last 30 | % { $_.Substring(0,[Math]::Min(190,$_.Length)) }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 15.0}
+  -> {"return": "waited"}
+{"shot": "dbg06"}
+  -> {"return": "shot"}
