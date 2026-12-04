@@ -1,0 +1,20 @@
+{"click": [513, 475]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"move": [1200, 900]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "r03_ieesc_off"}
+  -> {"return": "shot"}
+{"click": [715, 690]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"move": [1200, 900]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "r04_lokalnyy_posle"}
+  -> {"return": "shot"}
