@@ -1,0 +1,12 @@
+{"click": [645, 525]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "ob5_list"}
+  -> {"return": "shot"}
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "ob6_desttype"}
+  -> {"return": "shot"}
