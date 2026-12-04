@@ -1,0 +1,68 @@
+{"key": ["ctrl", "c"]}
+  -> {"return": {}}
+{"wait": 2.0}
+  -> {"return": "waited"}
+{"type": "cls"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$a = Get-Content C:\\Windows\\Logs\\CBS\\CBS.log"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"type": "$p = \"(?i)fail|error|0x8007\""}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$x = \"perf trace|SQM|WER|winsxs\""}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$r = $a | ? { $_ -match \"12:3[23]:\" -and $_ -match $p -and $_ -notmatch $x }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"type": "$r.Count"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"type": "$r | select -First 30 | % { $_.Substring(0,[Math]::Min(195,$_.Length)) }"}
+  -> {"return": "typed"}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"wait": 8.0}
+  -> {"return": "waited"}
+{"shot": "dbg08"}
+  -> {"return": "shot"}
