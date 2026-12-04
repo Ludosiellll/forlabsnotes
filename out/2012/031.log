@@ -1,0 +1,6 @@
+{"click": [1047, 55]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "menu"}
+  -> {"return": "shot"}
