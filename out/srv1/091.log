@@ -1,0 +1,6 @@
+{"click": [363, 316]}
+  -> {"return": {}}
+{"wait": 10}
+  -> {"return": "waited"}
+{"shot": "rc4_tree2"}
+  -> {"return": "shot"}
