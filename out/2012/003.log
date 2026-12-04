@@ -1,0 +1,10 @@
+{"click": [510, 363]}
+  -> {"return": {}}
+{"move": [1023, 767]}
+  -> {"return": {}}
+{"wait": 8}
+  -> {"return": "waited"}
+{"stable": 180, "every": 3, "count": 3}
+  -> {"return": "stable after 45 s"}
+{"shot": "s03"}
+  -> {"return": "shot"}
