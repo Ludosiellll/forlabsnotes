@@ -1,0 +1,12 @@
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 3.0}
+  -> {"return": "waited"}
+{"type": "powershell"}
+  -> {"return": "typed"}
+{"key": ["ctrl", "shift", "ret"]}
+  -> {"return": {}}
+{"wait": 6.0}
+  -> {"return": "waited"}
+{"shot": "uac"}
+  -> {"return": "shot"}
