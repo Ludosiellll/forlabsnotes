@@ -1,0 +1,12 @@
+{"move": [600, 500]}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "bmr4_os2"}
+  -> {"return": "shot"}
+{"click": [234, 152]}
+  -> {"return": {}}
+{"wait": 40}
+  -> {"return": "waited"}
+{"shot": "bmr5_wiz"}
+  -> {"return": "shot"}
