@@ -1,0 +1,3 @@
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/cow-root  145G   21G  124G  15% /
+/dev/mapper/cow-root  145G   21G  124G  15% /
