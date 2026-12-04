@@ -1,0 +1,28 @@
+{"key": ["alt", "f4"]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"key": ["meta_l", "r"]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"key": ["d"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["dot"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["m"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["ret"], "pause": 1.0}
+  -> {"return": {}}
+{"wait": 10}
+  -> {"return": "waited"}
+{"shot": "aduc"}
+  -> {"return": "shot"}
