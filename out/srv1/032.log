@@ -1,0 +1,6 @@
+{"click": [108, 218]}
+  -> {"return": {}}
+{"wait": 3}
+  -> {"return": "waited"}
+{"shot": "aduc_exp"}
+  -> {"return": "shot"}
