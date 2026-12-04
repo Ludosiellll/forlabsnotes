@@ -1,0 +1,41 @@
+[
+ {
+  "click": [
+   57,
+   103
+  ]
+ },
+ {
+  "key": "right"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "key": "down"
+ },
+ {
+  "key": "right"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "key": "down"
+ },
+ {
+  "key": "right"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "move": [
+   600,
+   500
+  ]
+ },
+ {
+  "shot": "tree1"
+ }
+]
