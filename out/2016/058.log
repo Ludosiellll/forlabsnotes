@@ -1,0 +1,14 @@
+{"key": ["alt", "shift"]}
+  -> {"return": {}}
+{"wait": 2.0}
+  -> {"return": "waited"}
+{"click": [620, 596]}
+  -> {"return": {}}
+{"type": "Lab2026Pass!"}
+  -> {"return": "typed"}
+{"key": "ret"}
+  -> {"return": {}}
+{"wait": 25.0}
+  -> {"return": "waited"}
+{"shot": "u3"}
+  -> {"return": "shot"}
