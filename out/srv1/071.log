@@ -1,0 +1,12 @@
+{"click": [373, 320]}
+  -> {"return": {}}
+{"wait": 2}
+  -> {"return": "waited"}
+{"shot": "ob2_custom"}
+  -> {"return": "shot"}
+{"click": [568, 607]}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"shot": "ob3_items"}
+  -> {"return": "shot"}
