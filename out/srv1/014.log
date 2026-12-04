@@ -1,0 +1,44 @@
+{"key": ["shift", "5"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "u"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "e"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "p"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "o"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "f"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "i"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "l"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "e"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "5"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["backslash"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "8"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["dot"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["x"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["m"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["l"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["ret"], "pause": 1.0}
+  -> {"return": {}}
+{"wait": 4}
+  -> {"return": "waited"}
+{"shot": "open_dlg2"}
+  -> {"return": "shot"}
