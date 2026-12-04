@@ -1,0 +1,798 @@
+{"key": ["shift", "r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["e"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["s"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["t"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["a"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["t"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["minus"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["o"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["m"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["p"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["u"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["t"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["e"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["spc"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["minus"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["shift", "f"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["o"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["r"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["c"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["e"], "pause": 0.13}
+  -> {"return": {}}
+{"key": ["ret"], "pause": 1.0}
+  -> {"return": {}}
+{"wait": 5}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_015"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_030"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_045"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_060"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_075"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_090"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_105"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_120"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_135"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_150"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_165"}
+  -> {"return": "shot"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"key": "spc"}
+  -> {"return": {}}
+{"wait": 1}
+  -> {"return": "waited"}
+{"shot": "boot_180"}
+  -> {"return": "shot"}
+{"wait": 10}
+  -> {"return": "waited"}
+{"shot": "boot_end"}
+  -> {"return": "shot"}
