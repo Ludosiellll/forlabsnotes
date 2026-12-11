@@ -1,4 +1,4 @@
--- ЛР 23. Манипулирование данными (база ComponentShop)
+﻿-- ЛР 23. Манипулирование данными (база ComponentShop)
 USE ComponentShop;
 GO
 

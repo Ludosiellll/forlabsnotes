@@ -1,4 +1,4 @@
--- ЛР 26. Проверка прав: подключиться как Labyntsev_Login
+﻿-- ЛР 26. Проверка прав: подключиться как Labyntsev_Login
 -- (Connect -> SQL Server Authentication -> Labyntsev_Login)
 USE ComponentShop;
 GO
