@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=1440">
-<title>Лектория — урок 3.4 в эфире</title>
+<title>Проходной — пробный тест по математике</title>
 <link rel="stylesheet" href="../fonts/fonts.css">
 <style>
 :root{
   --main:#1E2F5A;     /* основной: тёмно-синий */
   --bg:#F4F5F8;       /* дополнительный 1: фон */
-  --teal:#0E8C8C;     /* дополнительный 2: прогресс и ссылки */
-  --accent:#FF5B45;   /* акцент: эфир и главное действие */
+  --teal:#0E8C8C;     /* дополнительный 2: прогресс, верные ответы */
+  --accent:#FF5B45;   /* акцент: главное действие */
   --ink:#1A2133;
   --muted:#5D6578;
   --line:#E3E6EE;
@@ -18,11 +18,11 @@
   --proc:#1F5FBF; --proc-bg:#E4EDFB;
   --err:#C0362C; --err-bg:#FCE7E4;
   --lock:#7A8194; --lock-bg:#EEF0F4;
+  --flag:#B26A00; --flag-bg:#FFF1D6;
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg)}
 body{color:var(--ink);font:400 14px/21px "Onest",sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
-::selection{background:#CDE8E8}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 h1,h2,h3,p{margin:0}
@@ -42,8 +42,8 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .rail nav{margin-top:20px;display:grid;gap:2px}
 .rail nav a{display:flex;align-items:center;gap:12px;height:40px;padding:0 10px;border-radius:9px;font-weight:500}
 .rail nav a.on{background:rgba(255,255,255,.12);color:#fff}
-.rail nav a .live{margin-left:auto;font-size:11px;font-weight:700;color:#fff;background:var(--accent);border-radius:5px;padding:0 6px;line-height:18px}
 .rail nav a .n{margin-left:auto;font-size:12px;color:#9FAACB}
+.rail nav a .go{margin-left:auto;font-size:11px;font-weight:700;color:var(--main);background:#9AD3D3;border-radius:5px;padding:0 6px;line-height:18px}
 .rail .lbl{font-size:12px;color:#8793B5;margin:20px 10px 6px}
 .rail .bottom{margin-top:auto;display:grid;gap:10px}
 .help{display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:10px;background:rgba(255,255,255,.07);color:#fff;font-weight:500}
@@ -61,6 +61,7 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .dot{position:absolute;top:8px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px #fff}
 .btn{height:38px;padding:0 14px;border-radius:9px;border:0;display:inline-flex;align-items:center;gap:8px;font:600 14px/1 "Onest";white-space:nowrap}
 .btn-main{background:var(--main);color:#fff}
+.btn-acc{background:var(--accent);color:#2A0E09}
 .btn-line{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 
 .content{padding:24px 32px 40px;position:relative}
@@ -70,68 +71,87 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .ch h2{font:600 16px/22px "Onest"}
 .ch a{font-size:13px;color:var(--teal);font-weight:600}
 
-/* трансляция */
-.live-wrap{grid-column:1/9}
-.lhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.lhead h1{font:600 22px/28px "Onest";letter-spacing:-.01em}
-.lhead .meta{color:var(--muted);font-size:13px}
-.onair{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:6px;background:var(--accent);color:#fff;font-weight:700;font-size:12px}
-.onair i{width:7px;height:7px;border-radius:50%;background:#fff}
-.player{position:relative;border-radius:14px;overflow:hidden;background:#0F1626;aspect-ratio:16/9}
-.slide{position:absolute;inset:0;background:#162038;color:#DDE3F3;padding:68px 48px 40px}
-.slide .st{font:600 26px/32px "Onest";color:#fff}
-.slide .ss{margin-top:6px;color:#93A0C4;font-size:15px}
-.code{margin-top:24px;width:560px;background:#0F1626;border-radius:10px;padding:18px 20px;font:400 14px/23px "JetBrains Mono";color:#C9D3EC}
-.code .k{color:#FF8E7A}.code .s{color:#7FD6C2}.code .c{color:#6B7799}.code .f{color:#9DB8FF}
-.slide .num{position:absolute;left:48px;bottom:84px;font-size:13px;color:#6B7799}
-.pip{position:absolute;right:20px;bottom:76px;width:260px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;box-shadow:0 12px 28px -10px rgba(0,0,0,.6),0 0 0 2px rgba(255,255,255,.15)}
-.pip img{width:100%;height:100%;object-fit:cover;display:block}
-.pip span{position:absolute;left:8px;bottom:6px;font-size:12px;color:#fff;background:rgba(15,22,38,.7);padding:1px 7px;border-radius:5px}
-.ptop{position:absolute;top:14px;left:16px;right:16px;display:flex;justify-content:space-between}
-.ptop span{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:7px;background:rgba(15,22,38,.72);color:#fff;font-size:13px;font-weight:500}
-.ctrl{position:absolute;left:0;right:0;bottom:0;height:60px;display:flex;align-items:center;gap:6px;padding:0 14px;background:linear-gradient(transparent,rgba(10,14,25,.9) 55%)}
-.ctrl .cb{width:36px;height:36px;border-radius:8px;display:grid;place-items:center;color:#fff}
-.ctrl .tl{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.2);margin:0 10px;position:relative}
-.ctrl .tl i{position:absolute;left:0;top:0;bottom:0;width:100%;background:var(--accent);border-radius:2px}
-.ctrl .t{color:#fff;font-size:13px}
-.ctrl .q{color:#fff;font-size:13px;font-weight:600;padding:4px 8px;border-radius:6px;background:rgba(255,255,255,.12)}
-.ctrl .hand{display:flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:8px;background:#fff;color:var(--ink);font-weight:600;font-size:13px;margin-left:6px}
-.mats{margin-top:12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.mat{background:#fff;border-radius:12px;box-shadow:0 0 0 1px var(--line);padding:12px;display:flex;gap:10px;align-items:center}
-.mat .ic{width:36px;height:36px;border-radius:8px;display:grid;place-items:center;flex:none}
-.mat b{display:block;font-weight:600;font-size:13px;line-height:18px}
-.mat small{display:block;font-size:12px;line-height:16px;color:var(--muted)}
-.mat>div{min-width:0}
+/* тест */
+.test{grid-column:1/9;display:flex;flex-direction:column}
+.thead{display:flex;align-items:center;gap:20px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.thead h1{font:600 21px/28px "Onest";letter-spacing:-.01em}
+.thead .meta{color:var(--muted);font-size:13px;margin-top:2px}
+.timer{margin-left:auto;display:flex;align-items:center;gap:14px;background:var(--bg);border-radius:12px;padding:10px 16px}
+.timer svg.i{width:26px;height:26px;color:var(--main)}
+.timer b{display:block;font:600 28px/30px "Onest";letter-spacing:.01em}
+.timer small{display:block;font-size:12px;line-height:16px;color:var(--muted)}
+.tbar{width:150px;height:6px;border-radius:3px;background:#DCE0EA;margin-top:6px;overflow:hidden}
+.tbar i{display:block;height:100%;width:61%;background:var(--teal);margin-left:39%}
+.q{padding:22px 22px 0;flex:1}
+.qtag{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.qtag b{font:600 13px/24px "Onest";color:#fff;background:var(--main);border-radius:6px;padding:0 9px}
+.qtag .lv{display:inline-flex;gap:3px;margin-left:2px}
+.qtag .lv i{width:8px;height:8px;border-radius:2px;background:#C9CFDC}
+.qtag .lv i.on{background:var(--main)}
+.qtext{margin-top:16px;font-size:19px;line-height:30px;max-width:640px}
+.qtext .f{font-weight:500;background:var(--bg);border-radius:6px;padding:2px 8px;white-space:nowrap}
+.ans{margin-top:20px;display:grid;gap:10px;max-width:640px}
+.opt{display:flex;align-items:center;gap:14px;height:50px;padding:0 16px;border-radius:11px;box-shadow:inset 0 0 0 1px var(--line);font-size:16px}
+.opt .n{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:13px;background:var(--bg);color:var(--muted)}
+.opt.sel{box-shadow:inset 0 0 0 2px var(--main);background:#F2F4FA}
+.opt.sel .n{background:var(--main);color:#fff}
+.opt .chk{margin-left:auto;font-size:12.5px;color:var(--main);font-weight:600;display:flex;align-items:center;gap:6px}
+.opt .chk svg.i{width:16px;height:16px;stroke-width:2.2}
+.tfoot{display:flex;align-items:center;gap:10px;padding:18px 22px;margin-top:22px;border-top:1px solid var(--line)}
+.tfoot .sys{margin-right:auto}
+.sys{font-size:12.5px;line-height:18px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.sys svg.i{width:16px;height:16px;color:var(--teal)}
 
-/* чат */
-.side{grid-column:9/13;display:flex;flex-direction:column}
-.tabs{display:flex;gap:2px;padding:6px;border-bottom:1px solid var(--line)}
-.tabs a{flex:1;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:500;font-size:13px;color:var(--muted)}
-.tabs a.on{background:var(--bg);color:var(--ink);font-weight:600}
-.tabs a em{font-style:normal;font-size:11px;font-weight:600;background:var(--line);border-radius:9px;padding:0 6px;line-height:17px}
-.pinq{margin:12px 14px 0;padding:10px 12px;border-radius:10px;background:#FFF5E3;font-size:13px;line-height:19px;display:flex;gap:8px}
-.pinq svg.i{width:16px;height:16px;color:#A86A00;margin-top:2px}
-.msgs{padding:6px 14px;display:grid;gap:14px;flex:1;align-content:start;margin-top:8px}
-.m{display:flex;gap:10px}
-.m .who{font-weight:600;font-size:13px}
-.m .who time{font-weight:400;color:var(--muted);font-size:12px;margin-left:6px}
-.m .who .role{font-size:11px;font-weight:600;color:var(--teal);background:#DDF1F1;border-radius:4px;padding:0 5px;margin-left:4px}
-.m p{font-size:13.5px;line-height:20px;margin-top:2px}
-.sys{font-size:12.5px;line-height:18px;color:var(--muted);background:var(--bg);border-radius:8px;padding:8px 10px;display:flex;gap:8px}
-.sys svg.i{width:16px;height:16px;color:var(--teal);margin-top:1px}
-.inp{margin:10px 14px 14px;border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;padding:0 6px 0 12px;height:44px;gap:6px;color:var(--muted)}
-.inp>span:first-child{flex:1}
-.inp .sb{width:32px;height:32px;border-radius:8px;background:var(--main);color:#fff;display:grid;place-items:center}
-.inp .sb svg.i{width:16px;height:16px}
+/* навигация */
+.nav{grid-column:9/13;padding-bottom:18px}
+.part{padding:14px 20px 0}
+.part h3{font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:8px}
+.cells{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.cell{height:40px;border-radius:9px;display:grid;place-items:center;font-weight:600;font-size:13px;position:relative;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted)}
+.cell.a{background:#DDF1F1;color:#0B5F5F;box-shadow:none}
+.cell.f{background:var(--flag-bg);color:var(--flag);box-shadow:none}
+.cell.f:after{content:"";position:absolute;top:5px;right:5px;width:6px;height:6px;border-radius:50%;background:var(--flag)}
+.cell.cur{background:var(--main);color:#fff;box-shadow:0 0 0 3px #C9D2EA}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;padding:16px 20px 0;font-size:13px}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend i{width:14px;height:14px;border-radius:4px;flex:none}
+.legend b{margin-left:auto;font-weight:600}
+.warn{margin:16px 20px 0;padding:10px 12px;border-radius:10px;background:var(--flag-bg);color:#6E4300;font-size:12.5px;line-height:18px;display:flex;gap:8px}
+.warn svg.i{width:16px;height:16px;margin-top:1px;flex:none}
+.nav .btn{margin:14px 20px 0;width:calc(100% - 40px);justify-content:center}
+
+/* статистика */
+.stat{grid-column:1/8;padding-bottom:18px}
+.seg{display:flex;gap:2px;background:var(--bg);border-radius:8px;padding:3px}
+.seg span{font-size:12.5px;font-weight:500;color:var(--muted);padding:3px 10px;border-radius:6px}
+.seg span.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(20,30,60,.12)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:14px 20px 0}
+.kpi div{background:var(--bg);border-radius:10px;padding:10px 14px}
+.kpi b{display:block;font:600 24px/30px "Onest"}
+.kpi small{display:block;font-size:12.5px;line-height:17px;color:var(--muted)}
+.bars{padding:18px 20px 0;display:grid;gap:14px}
+.blg{display:flex;gap:18px;padding:16px 20px 0;font-size:12.5px;color:var(--muted)}
+.blg span{display:flex;align-items:center;gap:6px}
+.blg i{width:10px;height:10px;border-radius:3px}
+.br{display:grid;grid-template-columns:190px minmax(0,1fr) 44px 74px;gap:12px;align-items:center;font-size:13px}
+.br .tr{height:10px;border-radius:5px;background:#E9ECF2;overflow:hidden}
+.br .tr i{display:block;height:100%;border-radius:5px}
+.br .pc{font-weight:600;text-align:right}
+.br small{color:var(--muted);font-size:12px;text-align:right}
+.hi i{background:var(--teal)} .md i{background:#E0A63A} .lo i{background:#D9533F}
+
+.trend{grid-column:8/13;padding-bottom:16px}
+.trend svg.ch2{display:block;margin:10px 20px 0}
+.trend .cap{padding:8px 20px 0;font-size:12.5px;line-height:18px;color:var(--muted)}
+.trend .cap b{color:var(--ink);font-weight:600}
 
 /* прогресс и модули */
 .course{grid-column:1/8;padding-bottom:8px}
 .prog{padding:14px 20px 4px}
 .prog .row{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--muted)}
-.prog .row b{font:600 26px/1 "Onest";color:var(--ink)}
+.prog .row b{font:600 26px/1 "Onest";color:var(--ink);margin-right:8px}
 .bar{height:10px;border-radius:5px;background:#E6EAF1;margin-top:10px;overflow:hidden;display:flex}
-.bar i{background:var(--teal);width:64%}
-.bar u{background:#9AD3D3;width:4%}
+.bar i{background:var(--teal);width:58%}
 .mods{margin-top:12px}
 .mod{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 20px;border-top:1px solid var(--line)}
 .mod .ic{width:32px;height:32px;border-radius:8px;display:grid;place-items:center}
@@ -158,8 +178,8 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .ev .d{text-align:center;border-radius:9px;background:var(--bg);padding:6px 0}
 .ev .d b{display:block;font:700 18px/20px "Onest"}
 .ev .d small{font-size:11px;color:var(--muted);line-height:14px}
-.ev.now .d{background:var(--accent);color:#fff}
-.ev.now .d small{color:#FFE3DE}
+.ev.today .d{background:var(--main);color:#fff}
+.ev.today .d small{color:#C8D0E4}
 .ev .t b{font-weight:600}
 .ev .t small{display:block;font-size:12.5px;line-height:18px;color:var(--muted)}
 .list-pad{padding-top:6px}
@@ -172,6 +192,13 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .tbl tr:last-child td{border-bottom:0}
 .tbl td b{font-weight:600}
 .tbl td small{display:block;font-size:12.5px;color:var(--muted)}
+.tbl td.dt,.tbl td .grade{white-space:nowrap}
+.weak{padding:14px 20px 0;display:grid;gap:10px}
+.weak h3{font-size:12.5px;font-weight:600;color:var(--muted)}
+.wk{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;background:var(--bg)}
+.wk b{display:block;font-weight:600;font-size:13.5px}
+.wk small{display:block;font-size:12px;color:var(--muted)}
+.wk .btn{margin-left:auto;height:32px;font-size:13px}
 .grade{font:600 16px/1 "Onest"}
 .tbl td .grade small{display:inline;font-size:12px;font-weight:400;color:var(--muted)}
 .tbl .act{text-align:right}
@@ -195,30 +222,21 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
 <body>
 <svg width="0" height="0" style="position:absolute">
   <symbol id="home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8.5a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19.5z"/></symbol>
-  <symbol id="cast" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="11" r="2.2"/></symbol>
+  <symbol id="bank" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 9h8M8 13h8M8 17h5"/></symbol>
+  <symbol id="test" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5M9 11l2 2 4-4M9 17h6"/></symbol>
   <symbol id="book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></symbol>
-  <symbol id="cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
-  <symbol id="task" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5M9 11l2 2 4-4M9 17h6"/></symbol>
-  <symbol id="folder" viewBox="0 0 24 24"><path d="M3.5 7A2 2 0 0 1 5.5 5H10l2 2.5h6.5a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></symbol>
-  <symbol id="msg" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3.5V17A2.5 2.5 0 0 1 4 14.5z"/></symbol>
+  <symbol id="cast" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="11" r="2.2"/></symbol>
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+  <symbol id="redo" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v4.5h4.5"/></symbol>
   <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.5v.4M12 17h.01"/></symbol>
   <symbol id="updown" viewBox="0 0 24 24"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"/></symbol>
   <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
   <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
   <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
-  <symbol id="eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
-  <symbol id="pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
-  <symbol id="vol" viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10zM16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
-  <symbol id="cc" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 10a2.5 2.5 0 1 0 0 4M17 10a2.5 2.5 0 1 0 0 4"/></symbol>
-  <symbol id="full" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
-  <symbol id="hand" viewBox="0 0 24 24"><path d="M8 13V6a1.5 1.5 0 0 1 3 0v5M11 11V4.5a1.5 1.5 0 0 1 3 0V11M14 11V6a1.5 1.5 0 0 1 3 0v7c0 4-2.5 7-6.5 7-2.5 0-4-1.2-5.5-3.5L3.5 13a1.5 1.5 0 0 1 2.4-1.8L8 13.5"/></symbol>
-  <symbol id="pdf" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h4"/></symbol>
-  <symbol id="zip" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M11 3v2M11 7v2M11 11v2M10 15h2v3h-2z"/></symbol>
-  <symbol id="doc" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></symbol>
-  <symbol id="play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></symbol>
-  <symbol id="dl" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 20h14"/></symbol>
-  <symbol id="pin" viewBox="0 0 24 24"><path d="M9 4h6l-1 6 3 3H7l3-3zM12 13v7"/></symbol>
-  <symbol id="send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
   <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
   <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
   <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
@@ -226,119 +244,155 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
   <symbol id="alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/></symbol>
   <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   <symbol id="playc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.8v6.4l5-3.2z"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
 </svg>
 
 <div class="app">
   <aside class="rail">
-    <a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="8" fill="#FF5B45"/><path d="M9 8v14h12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="19" cy="12" r="3" fill="#fff"/></svg>Лектория</a>
-    <div class="ws"><span class="sq">ВР</span><span><b>Веб-разработка</b><small>поток осень-2026</small></span><svg class="i"><use href="#updown"/></svg></div>
+    <a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="8" fill="#FF5B45"/><path d="M8 16.5l4.5 4.5L22 10" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Проходной</a>
+    <div class="ws"><span class="sq">М</span><span><b>Математика</b><small>ЦТ-2027</small></span><svg class="i"><use href="#updown"/></svg></div>
     <nav>
-      <a href="#" class="on"><svg class="i"><use href="#home"/></svg>Обучение</a>
-      <a href="#"><svg class="i"><use href="#cast"/></svg>Трансляции<span class="live">LIVE</span></a>
-      <a href="#"><svg class="i"><use href="#book"/></svg>Курсы<span class="n">3</span></a>
-      <a href="#"><svg class="i"><use href="#cal"/></svg>Расписание</a>
-      <a href="#"><svg class="i"><use href="#task"/></svg>Задания и оценки<span class="n">2</span></a>
-      <a href="#"><svg class="i"><use href="#folder"/></svg>Материалы</a>
-      <a href="#"><svg class="i"><use href="#msg"/></svg>Сообщения</a>
+      <a href="#"><svg class="i"><use href="#home"/></svg>Главная</a>
+      <a href="#" class="on"><svg class="i"><use href="#test"/></svg>Пробные тесты<span class="go">идёт</span></a>
+      <a href="#"><svg class="i"><use href="#bank"/></svg>Банк заданий<span class="n">2 480</span></a>
+      <a href="#"><svg class="i"><use href="#book"/></svg>Курс подготовки</a>
+      <a href="#"><svg class="i"><use href="#cast"/></svg>Вебинары</a>
+      <a href="#"><svg class="i"><use href="#chart"/></svg>Статистика</a>
+      <a href="#"><svg class="i"><use href="#redo"/></svg>Разбор ошибок<span class="n">37</span></a>
     </nav>
-    <div class="lbl">Другие пространства</div>
+    <div class="lbl">Другие предметы</div>
     <nav style="margin-top:0">
-      <a href="#"><span class="sq" style="width:22px;height:22px;border-radius:6px;background:#6B5BD6;display:grid;place-items:center;color:#fff;font-size:10px;font-weight:700">UX</span>Интерфейсы, интенсив</a>
-      <a href="#"><span class="sq" style="width:22px;height:22px;border-radius:6px;background:#C77A1B;display:grid;place-items:center;color:#fff;font-size:10px;font-weight:700">EN</span>Английский для IT</a>
+      <a href="#"><span style="width:22px;height:22px;border-radius:6px;background:#6B5BD6;display:grid;place-items:center;color:#fff;font-size:10px;font-weight:700">Ф</span>Физика</a>
+      <a href="#"><span style="width:22px;height:22px;border-radius:6px;background:#C77A1B;display:grid;place-items:center;color:#fff;font-size:10px;font-weight:700">Р</span>Русский язык</a>
     </nav>
     <div class="bottom">
       <a class="help" href="#"><svg class="i"><use href="#help"/></svg>Помощь и поддержка</a>
-      <div class="prof"><span class="av" style="background:#0E8C8C">АН</span><span><b>Алина Новик</b><small>студент</small></span></div>
+      <div class="prof"><span class="av" style="background:#0E8C8C">АН</span><span><b>Алина Новик</b><small>11 класс, Минск</small></span></div>
     </div>
   </aside>
 
   <div>
     <div class="topbar">
-      <div class="crumbs">Веб-разработка<svg class="i"><use href="#chev"/></svg>Модуль 3<svg class="i"><use href="#chev"/></svg><b>Урок 3.4</b></div>
-      <div class="search"><svg class="i" style="width:18px;height:18px"><use href="#search"/></svg>Поиск по урокам и материалам</div>
+      <div class="crumbs">Математика<svg class="i"><use href="#chev"/></svg>Пробные тесты<svg class="i"><use href="#chev"/></svg><b>Тест 7</b></div>
+      <div class="search"><svg class="i" style="width:18px;height:18px"><use href="#search"/></svg>Поиск по заданиям и темам</div>
       <a class="ib" href="#" aria-label="Уведомления"><svg class="i"><use href="#bell"/></svg><span class="dot"></span></a>
       <a class="btn btn-line" href="#"><svg class="i" style="width:18px;height:18px"><use href="#help"/></svg>Написать в поддержку</a>
     </div>
 
     <div class="content">
-      <div class="note" role="status"><span class="ic"><svg class="i" style="width:16px;height:16px;stroke-width:2.4"><use href="#check"/></svg></span><span><b>ДЗ 3.2 проверено.</b> <span class="tx">Ольга Сергеевна поставила 9 из 10 и оставила 2 комментария к коду.</span></span><span class="sp"><a class="lnk" href="#">Открыть комментарии</a><span class="x"><svg class="i"><use href="#x"/></svg></span></span></div>
+      <div class="note" role="status"><span class="ic"><svg class="i" style="width:16px;height:16px;stroke-width:2.4"><use href="#check"/></svg></span><span><b>Пробный тест 6 проверен: 71 балл.</b> <span class="tx">Это на 7 баллов больше, чем в тесте 5. Разбор 9 ошибок готов.</span></span><span class="sp"><a class="lnk" href="#">Открыть разбор</a><span class="x"><svg class="i"><use href="#x"/></svg></span></span></div>
 
       <div class="g">
-        <section class="live-wrap">
-          <div class="lhead"><span class="onair"><i></i>В эфире</span><h1>Урок 3.4. Промисы и async/await</h1><span class="meta">Ольга Сергеевна Белова · начало в 19:00</span></div>
-          <div class="player">
-            <div class="slide">
-              <div class="st">fetch возвращает промис</div>
-              <div class="ss">Ждём ответ сервера и не блокируем страницу</div>
-              <div class="code"><span class="k">async function</span> <span class="f">loadTasks</span>() {<br>&nbsp;&nbsp;<span class="k">const</span> res = <span class="k">await</span> <span class="f">fetch</span>(<span class="s">'/api/tasks'</span>)<br>&nbsp;&nbsp;<span class="k">if</span> (!res.ok) <span class="k">throw new</span> <span class="f">Error</span>(res.status)<br>&nbsp;&nbsp;<span class="k">return</span> res.<span class="f">json</span>()<br>}<br><span class="c">// по умолчанию метод GET</span></div>
-              <div class="num">Слайд 14 из 31</div>
-            </div>
-            <div class="ptop"><span><svg class="i" style="width:16px;height:16px"><use href="#eye"/></svg>128 зрителей</span><span>Запись идёт · 00:47:12</span></div>
-            <div class="pip"><img src="../img/speaker.jpg" alt="Лектор Ольга Белова"><span>Ольга Белова</span></div>
-            <div class="ctrl">
-              <span class="cb"><svg class="i"><use href="#pause"/></svg></span>
-              <span class="cb"><svg class="i"><use href="#vol"/></svg></span>
-              <span class="t">00:47:12</span>
-              <span class="tl"><i></i></span>
-              <span class="q">1080p</span>
-              <span class="cb"><svg class="i"><use href="#cc"/></svg></span>
-              <span class="cb"><svg class="i"><use href="#full"/></svg></span>
-              <span class="hand"><svg class="i" style="width:17px;height:17px"><use href="#hand"/></svg>Поднять руку</span>
+        <section class="card test">
+          <div class="thead">
+            <div><h1>Пробный тест 7 по математике</h1><div class="meta">30 заданий: часть A — 18, часть B — 12 · начат в 18:55</div></div>
+            <div class="timer"><svg class="i"><use href="#clock"/></svg><div><b>01:12:48</b><small>осталось из 2:00:00</small><div class="tbar"><i></i></div></div></div>
+          </div>
+          <div class="q">
+            <div class="qtag"><b>A14</b>Логарифмы<span>·</span>сложность<span class="lv"><i class="on"></i><i class="on"></i><i></i></span></div>
+            <p class="qtext">Найдите сумму корней уравнения <span class="f">log₂(x − 1) + log₂(x + 1) = 3</span>.</p>
+            <div class="ans">
+              <div class="opt"><span class="n">1</span>−3</div>
+              <div class="opt sel"><span class="n">2</span>3<span class="chk"><svg class="i"><use href="#check"/></svg>ответ сохранён</span></div>
+              <div class="opt"><span class="n">3</span>0</div>
+              <div class="opt"><span class="n">4</span>9</div>
+              <div class="opt"><span class="n">5</span>уравнение не имеет корней</div>
             </div>
           </div>
-          <div class="mats">
-            <a class="mat" href="#"><span class="ic" style="background:#FCE7E4;color:#C0362C"><svg class="i"><use href="#pdf"/></svg></span><div><b>Слайды урока 3.4</b><small>PDF · 2,4 МБ</small></div></a>
-            <a class="mat" href="#"><span class="ic" style="background:#E4EDFB;color:#1F5FBF"><svg class="i"><use href="#zip"/></svg></span><div><b>Код примеров</b><small>ZIP · 180 КБ</small></div></a>
-            <a class="mat" href="#"><span class="ic" style="background:#DDF1F1;color:#0B6F6F"><svg class="i"><use href="#doc"/></svg></span><div><b>Конспект урока</b><small>обновлён сегодня</small></div></a>
-            <a class="mat" href="#"><span class="ic" style="background:#EEF0F4;color:#4B5368"><svg class="i"><use href="#play"/></svg></span><div><b>Запись урока 3.3</b><small>видео · 1:32:10</small></div></a>
+          <div class="tfoot">
+            <span class="sys"><svg class="i"><use href="#info"/></svg>Ответ сохраняется сразу после выбора, последнее сохранение в 19:42</span>
+            <a class="btn btn-line" href="#"><svg class="i" style="width:18px;height:18px"><use href="#left"/></svg>A13</a>
+            <a class="btn btn-line" href="#"><svg class="i" style="width:18px;height:18px"><use href="#flag"/></svg>Пометить</a>
+            <a class="btn btn-acc" href="#">Следующее задание<svg class="i" style="width:18px;height:18px"><use href="#chev"/></svg></a>
           </div>
         </section>
 
-        <aside class="card side">
-          <div class="tabs"><a href="#" class="on">Чат</a><a href="#">Вопросы<em>7</em></a><a href="#">Участники<em>128</em></a><a href="#">Материалы<em>4</em></a></div>
-          <div class="pinq"><svg class="i"><use href="#pin"/></svg><span><b>Закреплено:</b> вопросы лектору пишите во вкладку «Вопросы», ответы будут в конце урока.</span></div>
-          <div class="msgs">
-            <div class="m"><span class="av" style="background:#6B5BD6">МК</span><div><div class="who">Марина Ковалёк<time>19:44</time></div><p>А если в fetch не указать method, какой будет по умолчанию?</p></div></div>
-            <div class="m"><span class="av" style="background:#0E8C8C">ОБ</span><div><div class="who">Ольга Белова<span class="role">лектор</span><time>19:45</time></div><p>GET. Как раз внизу слайда.</p></div></div>
-            <div class="m"><span class="av" style="background:#C77A1B">ИП</span><div><div class="who">Илья Пашкевич<time>19:46</time></div><p>У меня звук отстаёт секунды на две, у всех так?</p></div></div>
-            <div class="sys"><svg class="i"><use href="#info"/></svg><span>Если звук отстаёт, переключите качество на 720p или обновите страницу. Запись появится в «Материалах» через 30 минут после эфира.</span></div>
-            <div class="m"><span class="av" style="background:#B03A6A">АЛ</span><div><div class="who">Артём Лис<time>19:47</time></div><p>Можно ссылку на репозиторий с примерами?</p></div></div>
-            <div class="m"><span class="av" style="background:#4B5368">МД</span><div><div class="who">Максим Д.<span class="role" style="background:#EEF0F4;color:#4B5368">куратор</span><time>19:47</time></div><p>Архив уже лежит под плеером, examples-3-4.zip</p></div></div>
+        <aside class="card nav">
+          <div class="ch"><h2>Навигация по заданиям</h2></div>
+          <div class="part"><h3>Часть A · выбор ответа</h3><div class="cells" id="pa"></div></div>
+          <div class="part"><h3>Часть B · краткий ответ</h3><div class="cells" id="pb"></div></div>
+          <div class="legend">
+            <span><i style="background:#DDF1F1"></i>Отвечено<b id="nA">15</b></span>
+            <span><i style="background:var(--flag-bg);box-shadow:inset 0 0 0 2px #E7B65C"></i>Помечено<b id="nF">2</b></span>
+            <span><i style="box-shadow:inset 0 0 0 1px #C9CFDC"></i>Без ответа<b id="nE">13</b></span>
+            <span><i style="background:var(--main)"></i>Текущее<b>A14</b></span>
           </div>
-          <div class="inp"><span>Написать в чат</span><span class="sb"><svg class="i"><use href="#send"/></svg></span></div>
+          <div class="warn"><svg class="i"><use href="#alert"/></svg><span>13 заданий без ответа. Если завершить тест сейчас, они засчитаются как неверные.</span></div>
+          <a class="btn btn-main" href="#">Завершить тест</a>
         </aside>
 
+        <section class="card stat">
+          <div class="ch"><h2>Статистика правильных ответов</h2><div class="seg"><span class="on">За месяц</span><span>За всё время</span></div></div>
+          <div class="kpi">
+            <div><b>66%</b><small>верных ответов из 1 148 решённых заданий</small></div>
+            <div><b>46%</b><small>банка пройдено, это 1 148 из 2 480 заданий</small></div>
+            <div><b>62</b><small>средний балл за 6 пробных тестов</small></div>
+          </div>
+          <div class="bars">
+            <div class="br hi"><span>Вероятность и статистика</span><span class="tr"><i style="width:88%"></i></span><span class="pc">88%</span><small>96 задач</small></div>
+            <div class="br hi"><span>Выражения и проценты</span><span class="tr"><i style="width:81%"></i></span><span class="pc">81%</span><small>214 задач</small></div>
+            <div class="br hi"><span>Уравнения и неравенства</span><span class="tr"><i style="width:72%"></i></span><span class="pc">72%</span><small>268 задач</small></div>
+            <div class="br md"><span>Функции и логарифмы</span><span class="tr"><i style="width:63%"></i></span><span class="pc">63%</span><small>187 задач</small></div>
+            <div class="br md"><span>Тригонометрия</span><span class="tr"><i style="width:54%"></i></span><span class="pc">54%</span><small>143 задачи</small></div>
+            <div class="br lo"><span>Планиметрия</span><span class="tr"><i style="width:49%"></i></span><span class="pc">49%</span><small>158 задач</small></div>
+            <div class="br lo"><span>Стереометрия</span><span class="tr"><i style="width:38%"></i></span><span class="pc">38%</span><small>82 задачи</small></div>
+          </div>
+          <div class="blg"><span><i style="background:var(--teal)"></i>от 70% верных</span><span><i style="background:#E0A63A"></i>50–69%</span><span><i style="background:#D9533F"></i>ниже 50%, тема в «Разборе ошибок»</span></div>
+        </section>
+
+        <section class="card trend">
+          <div class="ch"><h2>Баллы пробных тестов</h2><a href="#">Все тесты</a></div>
+          <svg class="ch2" width="372" height="196" viewBox="0 0 372 196" font-family="Onest" font-size="11">
+            <g stroke="#E9ECF2"><line x1="30" y1="20" x2="364" y2="20"/><line x1="30" y1="60" x2="364" y2="60"/><line x1="30" y1="100" x2="364" y2="100"/><line x1="30" y1="140" x2="364" y2="140"/></g>
+            <g fill="#5D6578" text-anchor="end"><text x="24" y="24">80</text><text x="24" y="64">70</text><text x="24" y="104">60</text><text x="24" y="144">50</text></g>
+            <line x1="30" y1="20" x2="364" y2="20" stroke="#FF5B45" stroke-dasharray="4 4"/>
+            <text x="364" y="14" fill="#C0362C" text-anchor="end" font-weight="600">цель 80</text>
+            <polyline fill="none" stroke="#0E8C8C" stroke-width="2.5" stroke-linejoin="round" points="46,132 110,108 174,96 238,76 302,84 356,56"/>
+            <g fill="#fff" stroke="#0E8C8C" stroke-width="2"><circle cx="46" cy="132" r="4"/><circle cx="110" cy="108" r="4"/><circle cx="174" cy="96" r="4"/><circle cx="238" cy="76" r="4"/><circle cx="302" cy="84" r="4"/></g>
+            <circle cx="356" cy="56" r="5" fill="#0E8C8C"/>
+            <g fill="#1A2133" text-anchor="middle" font-weight="600"><text x="46" y="122">52</text><text x="110" y="98">58</text><text x="174" y="86">61</text><text x="238" y="66">66</text><text x="302" y="102">64</text><text x="342" y="46">71</text></g>
+            <g fill="#5D6578" text-anchor="middle"><text x="46" y="170">Т1</text><text x="110" y="170">Т2</text><text x="174" y="170">Т3</text><text x="238" y="170">Т4</text><text x="302" y="170">Т5</text><text x="356" y="170">Т6</text></g>
+            <text x="30" y="192" fill="#5D6578">сентябрь</text><text x="364" y="192" fill="#5D6578" text-anchor="end">декабрь</text>
+          </svg>
+          <p class="cap">За четыре месяца <b>+19 баллов</b>. До цели не хватает 9: больше всего баллов теряется на геометрии в части B.</p>
+          <div class="weak"><h3>Что потренировать</h3>
+            <div class="wk"><div><b>Стереометрия · 38%</b><small>20 заданий из банка, около 50 минут</small></div><a class="btn btn-line" href="#">Начать</a></div>
+            <div class="wk"><div><b>Планиметрия · 49%</b><small>20 заданий из банка, около 45 минут</small></div><a class="btn btn-line" href="#">Начать</a></div>
+          </div>
+        </section>
+
         <section class="card course">
-          <div class="ch"><h2>Курс «Веб-разработка на JavaScript»</h2><a href="#">Все уроки</a></div>
-          <div class="prog"><div class="row"><span><b>64%</b>&nbsp;&nbsp;пройдено 18 из 28 уроков</span><span>до конца курса 6 недель</span></div><div class="bar"><i></i><u></u></div></div>
+          <div class="ch"><h2>Курс «Математика: подготовка к ЦТ»</h2><a href="#">Все занятия</a></div>
+          <div class="prog"><div class="row"><span><b>58%</b>пройдено 21 из 36 занятий</span><span>до ЦТ 26 недель</span></div><div class="bar"><i></i></div></div>
           <div class="mods">
-            <div class="mod"><span class="ic" style="background:var(--ok-bg);color:var(--ok)"><svg class="i"><use href="#check"/></svg></span><div><b>Модуль 1. HTML и CSS</b><small>6 уроков · средний балл 9,2</small></div><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Пройдено</span></div>
-            <div class="mod"><span class="ic" style="background:var(--ok-bg);color:var(--ok)"><svg class="i"><use href="#check"/></svg></span><div><b>Модуль 2. Основы JavaScript</b><small>7 уроков · средний балл 8,4</small></div><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Пройдено</span></div>
-            <div class="mod"><span class="ic" style="background:#DDF1F1;color:#0B6F6F"><svg class="i"><use href="#playc"/></svg></span><div><b>Модуль 3. DOM, события и сеть</b><small>урок 4 из 6 идёт сейчас</small><div class="mini"><i style="width:58%"></i></div></div><span class="pill p-run">В процессе</span></div>
-            <div class="mod locked"><span class="ic" style="background:var(--lock-bg);color:var(--lock)"><svg class="i"><use href="#lock"/></svg></span><div><b>Модуль 4. Хранение данных и API</b><small>5 уроков · старт 12 января</small></div><span class="hint"><span class="tip">Откроется, когда ДЗ 3.3 пройдёт автотесты и куратор его примет</span><span class="pill p-lock"><svg class="i"><use href="#lock"/></svg>Заблокировано</span></span></div>
-            <div class="mod locked"><span class="ic" style="background:var(--lock-bg);color:var(--lock)"><svg class="i"><use href="#lock"/></svg></span><div><b>Модуль 5. React и итоговый проект</b><small>4 урока · защита проекта 20 февраля</small></div><span class="pill p-lock"><svg class="i"><use href="#lock"/></svg>Заблокировано</span></div>
+            <div class="mod"><span class="ic" style="background:var(--ok-bg);color:var(--ok)"><svg class="i"><use href="#check"/></svg></span><div><b>Модуль 1. Выражения, проценты, прогрессии</b><small>8 занятий · итоговый тест 86%</small></div><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Пройдено</span></div>
+            <div class="mod"><span class="ic" style="background:var(--ok-bg);color:var(--ok)"><svg class="i"><use href="#check"/></svg></span><div><b>Модуль 2. Уравнения и неравенства</b><small>9 занятий · итоговый тест 74%</small></div><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Пройдено</span></div>
+            <div class="mod"><span class="ic" style="background:#DDF1F1;color:#0B6F6F"><svg class="i"><use href="#playc"/></svg></span><div><b>Модуль 3. Функции, степени и логарифмы</b><small>занятие 4 из 7</small><div class="mini"><i style="width:57%"></i></div></div><span class="pill p-run">В процессе</span></div>
+            <div class="mod locked"><span class="ic" style="background:var(--lock-bg);color:var(--lock)"><svg class="i"><use href="#lock"/></svg></span><div><b>Модуль 4. Тригонометрия</b><small>6 занятий · старт 12 января</small></div><span class="hint"><span class="tip">Откроется после пробного теста 7, если по логарифмам будет от 60% верных</span><span class="pill p-lock"><svg class="i"><use href="#lock"/></svg>Заблокировано</span></span></div>
+            <div class="mod locked"><span class="ic" style="background:var(--lock-bg);color:var(--lock)"><svg class="i"><use href="#lock"/></svg></span><div><b>Модуль 5. Планиметрия и стереометрия</b><small>6 занятий · старт 9 февраля</small></div><span class="pill p-lock"><svg class="i"><use href="#lock"/></svg>Заблокировано</span></div>
           </div>
         </section>
 
         <section class="card sched">
           <div class="ch"><h2>Ближайшие вебинары</h2><a href="#">Календарь</a></div>
           <div class="list-pad">
-            <div class="ev now"><div class="d"><b>18</b><small>дек</small></div><div class="t"><b>Промисы и async/await</b><small>19:00–20:30 · Ольга Белова</small></div><span class="pill" style="background:#FFE6E2;color:#C0362C">Идёт сейчас</span></div>
-            <div class="ev"><div class="d"><b>20</b><small>дек</small></div><div class="t"><b>Разбор ДЗ 3.3 с куратором</b><small>12:00–13:00 · Максим Дорошенко</small></div><a class="btn btn-line" href="#" style="height:32px;font-size:13px">Напомнить</a></div>
-            <div class="ev"><div class="d"><b>23</b><small>дек</small></div><div class="t"><b>Урок 3.5. Формы и валидация</b><small>19:00–20:30 · Ольга Белова</small></div><a class="btn btn-line" href="#" style="height:32px;font-size:13px">Напомнить</a></div>
-            <div class="ev"><div class="d"><b>27</b><small>дек</small></div><div class="t"><b>Открытая встреча: как искать первую работу</b><small>18:00–19:00 · приглашённый тимлид</small></div><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Вы записаны</span></div>
+            <div class="ev today"><div class="d"><b>18</b><small>дек</small></div><div class="t"><b>Разбор пробного теста 6</b><small>сегодня, 21:00–22:00 · Ирина Савчук</small></div><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Вы записаны</span></div>
+            <div class="ev"><div class="d"><b>20</b><small>дек</small></div><div class="t"><b>Логарифмические неравенства</b><small>12:00–13:30 · Ирина Савчук</small></div><a class="btn btn-line" href="#" style="height:32px;font-size:13px">Напомнить</a></div>
+            <div class="ev"><div class="d"><b>23</b><small>дек</small></div><div class="t"><b>Задачи части B на проценты</b><small>18:00–19:30 · Павел Жук</small></div><a class="btn btn-line" href="#" style="height:32px;font-size:13px">Напомнить</a></div>
+            <div class="ev"><div class="d"><b>27</b><small>дек</small></div><div class="t"><b>Как распределить время на тесте</b><small>17:00–18:00 · Павел Жук</small></div><a class="btn btn-line" href="#" style="height:32px;font-size:13px">Напомнить</a></div>
+            <div class="ev"><div class="d"><b>30</b><small>дек</small></div><div class="t"><b>Пробный тест 8 с наблюдателем</b><small>10:00–12:00 · по всей программе</small></div><a class="btn btn-line" href="#" style="height:32px;font-size:13px">Записаться</a></div>
           </div>
         </section>
 
         <section class="card hw">
-          <div class="ch"><h2>Домашние задания и оценки</h2><div class="avg">Средний балл<b>8,6</b><span>Сдано<b>14 / 17</b></span></div></div>
+          <div class="ch"><h2>Домашние задания и пробные тесты</h2><div class="avg">Средний результат<b>74%</b><span>Сдано<b>19 / 22</b></span></div></div>
           <table class="tbl">
-            <thead><tr><th style="width:38%">Задание</th><th>Срок</th><th>Статус</th><th>Оценка</th><th class="act"></th></tr></thead>
+            <thead><tr><th style="width:38%">Работа</th><th>Срок</th><th>Статус</th><th>Результат</th><th class="act"></th></tr></thead>
             <tbody>
-              <tr><td><b>ДЗ 3.2. Список задач на DOM</b><small>модуль 3, урок 2</small></td><td>15 дек, 23:59</td><td><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Успешно</span></td><td><span class="grade">9 <small>из 10</small></span></td><td class="act"><a class="lnk" href="#">2 комментария</a></td></tr>
-              <tr><td><b>ДЗ 3.3. Загрузка задач с сервера</b><small>модуль 3, урок 3 · отправлено 19:31</small></td><td>21 дек, 23:59</td><td><span class="pill p-proc"><svg class="i"><use href="#loader"/></svg>В обработке</span><small style="margin-top:4px">автотесты, обычно до 10 минут</small></td><td><span class="grade" style="color:var(--muted)">—</span></td><td class="act"><a class="lnk" href="#">Посмотреть отправку</a></td></tr>
-              <tr class="err-row"><td><b>ДЗ 2.7. Калькулятор расходов</b><small>модуль 2, урок 7 · пересдача</small><div class="errnote"><svg class="i"><use href="#alert"/></svg><span>Не прошли 3 из 12 тестов: деление на ноль и пустой ввод. Исправьте и отправьте снова до 22 декабря.</span></div></td><td>22 дек, 23:59</td><td><span class="pill p-err"><svg class="i"><use href="#alert"/></svg>Ошибка</span></td><td><span class="grade" style="color:var(--muted)">—</span></td><td class="act"><a class="btn btn-main" href="#" style="height:34px;font-size:13px">Отправить заново</a></td></tr>
-              <tr><td><b>ДЗ 2.6. Работа с массивами</b><small>модуль 2, урок 6</small></td><td>1 дек, 23:59</td><td><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Успешно</span></td><td><span class="grade">8 <small>из 10</small></span></td><td class="act"><a class="lnk" href="#">Открыть</a></td></tr>
+              <tr><td><b>Пробный тест 6</b><small>30 заданий, 2 часа · 14 декабря</small></td><td class="dt">14 дек, 21:00</td><td><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Успешно</span></td><td><span class="grade">71 <small>из 100</small></span></td><td class="act"><a class="lnk" href="#">Разбор ошибок</a></td></tr>
+              <tr><td><b>ДЗ 3.3. Логарифмические уравнения</b><small>20 задач, решения части B фото · отправлено 17:10</small></td><td class="dt">19 дек, 23:59</td><td><span class="pill p-proc"><svg class="i"><use href="#loader"/></svg>В обработке</span><small style="margin-top:4px">часть B проверяет преподаватель, обычно до суток</small></td><td><span class="grade" style="color:var(--muted)">—</span></td><td class="act"><a class="lnk" href="#">Посмотреть отправку</a></td></tr>
+              <tr class="err-row"><td><b>ДЗ 3.2. Показательные уравнения</b><small>15 задач · решение B9 фото</small><div class="errnote"><svg class="i"><use href="#alert"/></svg><span>Фото решения B9 не загрузилось: файл больше 10 МБ. Сожмите снимок и загрузите снова до 20 декабря.</span></div></td><td class="dt">20 дек, 23:59</td><td><span class="pill p-err"><svg class="i"><use href="#alert"/></svg>Ошибка</span></td><td><span class="grade" style="color:var(--muted)">—</span></td><td class="act"><a class="btn btn-main" href="#" style="height:34px;font-size:13px">Загрузить снова</a></td></tr>
+              <tr><td><b>Пробный тест 5</b><small>30 заданий, 2 часа · 30 ноября</small></td><td class="dt">30 ноя, 21:00</td><td><span class="pill p-ok"><svg class="i"><use href="#check"/></svg>Успешно</span></td><td><span class="grade">64 <small>из 100</small></span></td><td class="act"><a class="lnk" href="#">Разбор ошибок</a></td></tr>
             </tbody>
           </table>
         </section>
@@ -346,5 +400,35 @@ svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-widt
     </div>
   </div>
 </div>
+<script>
+// Состояния: a — отвечено, f — помечено,
+// e — без ответа, c — текущее задание
+const partA = 'aaafaaaafaaaaceeee';
+const partB = 'aaaeeeeeeeee';
+const kinds = { a: ' a', f: ' f', c: ' cur', e: '' };
+
+function cells(id, prefix, states) {
+    const box = document.getElementById(id);
+    [...states].forEach((s, i) => {
+        const el = document.createElement('a');
+        el.href = '#';
+        el.className = 'cell' + kinds[s];
+        el.textContent = prefix + (i + 1);
+        box.append(el);
+    });
+}
+
+cells('pa', 'A', partA);
+cells('pb', 'B', partB);
+
+// счётчики в легенде
+const all = partA + partB;
+const cnt = s => all.split(s).length - 1;
+const put = (id, n) =>
+    document.getElementById(id).textContent = n;
+put('nA', cnt('a') + cnt('c'));
+put('nF', cnt('f'));
+put('nE', cnt('e'));
+</script>
 </body>
 </html>
