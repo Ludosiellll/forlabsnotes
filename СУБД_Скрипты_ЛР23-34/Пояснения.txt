@@ -39,3 +39,18 @@
 ЛР 31 (lr31_crud.js) — CRUD: find (поиск), $gt/$lt (больше/меньше),
   updateOne + $set (изменить одно поле), deleteOne (удалить один документ).
   Без $set updateOne выдаёт ошибку «Update document requires atomic operators».
+
+ЛР 32 (lr32_index.js) — индекс. explain("executionStats") показывает план запроса.
+  COLLSCAN — сервер перебрал всю коллекцию, IXSCAN — нашел по индексу.
+  createIndex({ "name": 1 }) создает индекс name_1, индекс _id_ есть всегда.
+  Для замера в коллекцию временно добавлялось 100 000 тестовых документов:
+  без индекса проверено 100 007 документов (51 мс), с индексом 1.
+
+ЛР 33 (Program.cs) — C#, драйвер MongoDB.Driver (dotnet add package MongoDB.Driver).
+  Документ — BsonDocument, вставка InsertOne, поиск Find + Filter.Gt("price", 200),
+  удаление DeleteMany по status = "new". Запуск: dotnet run.
+
+ЛР 34 (main.py) — Python, библиотека pymongo (pip install pymongo).
+  Документ — обычный словарь dict, вставка insert_one,
+  изменение update_one + $set, вывод find(). Запуск: python main.py.
+
