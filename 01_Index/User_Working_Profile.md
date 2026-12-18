@@ -124,6 +124,8 @@ tags:
 - Which agents are in use (e.g. Claude Code, Codex, Cursor) and which one is primary.
 - Cost/token sensitivity: when heavy models are acceptable.
 - Preferred verification style: tests, screenshots, smoke checks.
+- **Для всех заданий — набор скиллов human-craft (решение пользователя, 18.12.2026).** Порядок: маршрутизатор `human-craft` выбирает один создающий инструмент и одну проверку; русский текст пишется сам и вычитывается по `ru-text`; новые сайты — `hallmark` (+ sloplint); промо-ролик — `brag-slim`; экраны и макеты — frontend-design. Набор приходит файлом `human-craft.plugin` (zip): распаковать в отдельную папку scratchpad, читать `skills/human-craft/SKILL.md` и его `references/`. Если файла в сессии нет — попросить загрузить (или чтобы пользователь добавил плагин в claude.ai, тогда он подтягивается сам).
+- Оформление отчётов по лабам остаётся прежним (титул/шапка ПЗ, «квадратики» и «кружочки» запрещены, подписи рисунков и т. п.); правила `ru-text` о неразрывных пробелах в отчётах Word не применяются.
 
 ## Risk Sensitivities
 
