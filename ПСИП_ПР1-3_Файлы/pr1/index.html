@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Общий сбор — корпоративы и тимбилдинги</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{
+  /* палитра 1 + 2 + 1 */
+  --main:#2A1F45;      /* основной: сливовый чернильный */
+  --paper:#FBF8F3;     /* дополнительный 1: тёплая бумага */
+  --gold:#F2C14E;      /* дополнительный 2: золото гирлянд */
+  --accent:#FF6B3D;    /* акцент: только кнопки действия */
+  --ink:#2A1F45;
+  --muted:#5E5670;
+  --line:#E6DFD3;
+  --main-2:#3A2D5C;
+  --r:14px;
+  --shadow:0 18px 40px -18px rgba(42,31,69,.35);
+}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/28px "Manrope",sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:var(--main)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2{font-family:"Unbounded",sans-serif;font-weight:500;color:var(--main);margin:0;letter-spacing:-.01em}
+h1{font-size:50px;line-height:58px}
+h2{font-size:34px;line-height:42px}
+h3{font:700 21px/28px "Manrope",sans-serif;margin:0;color:var(--main)}
+p{margin:0}
+.wrap{width:1200px;margin:0 auto;position:relative}
+.g{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* кнопки */
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:12px;font:700 16px/1 "Manrope";border:0;cursor:pointer;white-space:nowrap}
+.btn-accent{background:var(--accent);color:var(--main);box-shadow:0 10px 24px -12px rgba(255,107,61,.8)}
+.btn-ghost{background:transparent;color:var(--main);box-shadow:inset 0 0 0 1.5px var(--main)}
+.btn-sm{height:44px;padding:0 18px;font-size:15px}
+
+/* шапка */
+header{height:88px;border-bottom:1px solid var(--line);background:var(--paper)}
+header .wrap{height:88px;display:flex;align-items:center}
+.logo{display:flex;align-items:center;gap:12px;font:700 19px/1 "Unbounded";color:var(--main);letter-spacing:-.02em}
+nav.top{display:flex;gap:30px;margin-left:64px;font-weight:600;font-size:16px}
+nav.top a{color:var(--main)}
+nav.top a.on{box-shadow:inset 0 -2px 0 var(--accent);padding-bottom:4px}
+.phone{margin-left:auto;margin-right:24px;display:flex;align-items:center;gap:10px;font-weight:700}
+.phone small{display:block;font-weight:500;font-size:13px;line-height:16px;color:var(--muted)}
+
+/* первый экран */
+.hero{padding:64px 0 96px}
+.hero-text{grid-column:1/8;grid-row:1;padding-top:8px}
+.hero-text p.lead{margin-top:24px;font-size:19px;line-height:30px;color:var(--muted);max-width:60ch}
+.hero-text .facts{display:flex;gap:28px;margin-top:28px;font-size:15px;color:var(--muted)}
+.hero-text .facts b{color:var(--main);font-weight:700}
+.hero-photo{grid-column:1/13;grid-row:2;margin-top:48px;height:470px;border-radius:20px;overflow:hidden;position:relative}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.hero-photo figcaption{position:absolute;left:0;bottom:0;right:0;padding:80px 32px 24px;color:#fff;font-size:14px;line-height:20px;background:linear-gradient(transparent,rgba(20,14,34,.72))}
+.calc{grid-column:8/13;grid-row:1/3;align-self:start;margin-top:4px;z-index:2;background:#fff;border-radius:20px;padding:28px 28px 24px;box-shadow:var(--shadow)}
+.calc h3{font-size:20px}
+.calc .sub{font-size:14px;line-height:20px;color:var(--muted);margin-top:4px}
+.fld{margin-top:18px}
+.fld label{display:block;font-size:13px;line-height:18px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.ctl{height:50px;border:1.5px solid var(--line);border-radius:12px;display:flex;align-items:center;padding:0 14px;gap:10px;font-weight:600;background:#fff}
+.ctl .grow{flex:1}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.step{display:flex;align-items:center;justify-content:space-between;padding:0 6px}
+.step button{width:36px;height:36px;border-radius:9px;border:0;background:var(--paper);color:var(--main);display:grid;place-items:center}
+.est{margin-top:20px;background:var(--gold);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:baseline}
+.est span{font-size:14px;font-weight:600}
+.est b{font:500 22px/1 "Unbounded";color:var(--main)}
+.est-note{font-size:13px;line-height:18px;color:var(--muted);margin-top:8px}
+.calc .btn{width:100%;justify-content:center;margin-top:16px}
+
+/* об организации */
+.about{background:var(--main);color:#EDE8F5;padding:112px 0 104px}
+.about h2{color:#fff}
+.about .pic{grid-column:1/6;border-radius:20px;overflow:hidden;height:640px}
+.about .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.about .txt{grid-column:7/13;padding-top:12px}
+.about .txt>p{margin-top:24px;color:#D9D2E6;max-width:62ch}
+.adv{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;column-gap:32px;row-gap:28px}
+.adv div{border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
+.adv h3{color:#fff;font-size:18px;line-height:26px}
+.adv p{margin-top:8px;font-size:15px;line-height:24px;color:#CFC7DE}
+.about figcaption{font-size:13px;color:#B8AECB;margin-top:12px}
+
+/* форматы */
+.formats{padding:112px 0 96px}
+.sec-head{display:flex;justify-content:space-between;align-items:end}
+.sec-head p{max-width:46ch;color:var(--muted)}
+.cards{margin-top:44px;row-gap:24px}
+.card{grid-column:span 4;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line)}
+.card .ph{height:228px}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card .bd{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.card .bd p{margin-top:8px;font-size:15px;line-height:24px;color:var(--muted)}
+.meta{display:flex;gap:16px;margin-top:16px;font-size:14px;line-height:20px;color:var(--main);font-weight:600}
+.meta span{display:flex;align-items:center;gap:6px}
+.meta svg.i{width:17px;height:17px;color:var(--muted)}
+.card .more{margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;align-items:center}
+.card .more .price{font-weight:700}
+.card .more .price small{display:block;font-weight:500;font-size:13px;line-height:16px;color:var(--muted)}
+
+/* клиенты */
+.clients{padding:72px 0 88px;border-top:1px solid var(--line)}
+.clients .lbl{grid-column:1/4}
+.clients .lbl h2{font-size:28px;line-height:36px}
+.clients .lbl p{margin-top:12px;font-size:15px;line-height:24px;color:var(--muted)}
+.logos{grid-column:4/13;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-left:1px solid var(--line)}
+.logos div{height:104px;display:grid;place-items:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line);color:#6F6880}
+.logos div:nth-child(-n+3){border-top:1px solid var(--line)}
+
+/* контакты */
+.team{padding:104px 0;background:#F3EEE5}
+.people{margin-top:44px}
+.person{grid-column:span 4;display:grid;grid-template-columns:136px 1fr;gap:20px;align-items:start}
+.person img{width:136px;height:168px;object-fit:cover;border-radius:14px;display:block}
+.person .pos{font-size:14px;line-height:20px;color:var(--muted);margin-top:2px}
+.person p.t{font-size:15px;line-height:24px;margin-top:12px}
+.person .ln{display:flex;align-items:center;gap:8px;margin-top:12px;font-weight:700;font-size:15px}
+
+/* заявка */
+.lead-sec{padding:104px 0;background:var(--paper)}
+.lead-box{grid-column:1/13;background:var(--main);border-radius:24px;padding:56px;display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;color:#EDE8F5}
+.lead-box .l{grid-column:1/6}
+.lead-box h2{color:#fff}
+.lead-box .l p{margin-top:20px;color:#D9D2E6}
+.office{margin-top:36px;display:grid;gap:14px;font-size:15px;line-height:22px}
+.office div{display:flex;gap:12px}
+.office svg.i{color:var(--gold)}
+form.f{grid-column:7/13;background:#fff;border-radius:18px;padding:32px;color:var(--ink)}
+form.f .ctl{height:54px;font-weight:500}
+form.f .ctl.ph{color:#8C8599}
+.chk{display:flex;gap:12px;margin-top:20px;font-size:14px;line-height:21px;color:var(--muted)}
+.chk .box{width:22px;height:22px;border-radius:6px;background:var(--main);display:grid;place-items:center;flex:none;margin-top:1px}
+.chk a{color:var(--main);text-decoration:underline;text-underline-offset:3px}
+form.f .btn{width:100%;justify-content:center;margin-top:22px;height:56px}
+form.f .small{font-size:13px;line-height:18px;color:var(--muted);text-align:center;margin-top:12px}
+
+/* подвал */
+footer{background:#1D1530;color:#C9C0D8;padding:72px 0 40px;font-size:15px;line-height:24px}
+footer .logo{color:#fff}
+footer .c1{grid-column:1/4}
+footer .c1 p{margin-top:16px}
+footer .c2{grid-column:5/7}
+footer .c3{grid-column:7/10}
+footer .c4{grid-column:10/13}
+footer h4{font:700 14px/20px "Manrope";color:#fff;margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.soc{display:grid;gap:10px}
+.soc a{display:flex;align-items:center;gap:10px}
+.soc span.ic{width:32px;height:32px;border-radius:9px;background:#2E2445;display:grid;place-items:center;color:var(--gold)}
+.legal{margin-top:56px;padding-top:24px;border-top:1px solid #33294A;display:flex;justify-content:space-between;font-size:13px;color:#9A90AD}
+
+/* оверлей сетки для отчёта */
+.gridov{display:none;position:fixed;inset:0;pointer-events:none;z-index:99}
+body.grid .gridov{display:block}
+.gridov .wrap{height:100%}
+.gridov .g{height:100%}
+.gridov .g i{background:rgba(255,107,61,.12);box-shadow:inset 1px 0 rgba(255,107,61,.5),inset -1px 0 rgba(255,107,61,.5)}
+body.grid .gridov{position:absolute;height:100%}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="tg" viewBox="0 0 24 24"><path d="M21 4L3 11l6 2.2M21 4l-3 16-6.5-5.2M21 4L9 13.2v5.3l2.5-3.8"/></symbol>
+  <symbol id="vb" viewBox="0 0 24 24"><path d="M12 3c5 0 8 2.6 8 7.6S17 18 12 18c-.8 0-1.6 0-2.3-.2L6 21v-4.2C4.6 15.5 4 13.3 4 10.6 4 5.6 7 3 12 3z"/><path d="M10 8.2c.3 1.8 1.7 3.4 3.6 4"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.4 19z"/><path d="M9.5 9c.2 2.2 2.2 4.6 5 5.4"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
+  <symbol id="vk" viewBox="0 0 24 24"><path d="M3 7.5c.2 5.8 3.4 9.5 8.7 9.5h.6v-3.2c2 .2 3.4 1.6 4 3.2H19c-.8-2.6-2.7-4.1-3.9-4.6 1.2-.7 2.9-2.4 3.3-4.9h-2.6c-.6 1.9-2.3 3.7-3.5 3.8V7.5h-2.6v6.6C8.1 13.7 6.3 11.9 6.2 7.5z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+        <circle cx="19" cy="19" r="19" fill="#2A1F45"/>
+        <circle cx="19" cy="9.5" r="3.2" fill="#F2C14E"/>
+        <circle cx="28.5" cy="19" r="3.2" fill="#FF6B3D"/>
+        <circle cx="19" cy="28.5" r="3.2" fill="#F2C14E"/>
+        <circle cx="9.5" cy="19" r="3.2" fill="#FF6B3D"/>
+        <circle cx="19" cy="19" r="4.2" fill="#FBF8F3"/>
+      </svg>
+      Общий сбор
+    </a>
+    <nav class="top">
+      <a href="#formats" class="on">Форматы</a>
+      <a href="#about">Об агентстве</a>
+      <a href="#clients">Клиенты</a>
+      <a href="#team">Команда</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="phone" href="tel:+375293004050"><svg class="i"><use href="#phone"/></svg><span>+375 29 300-40-50<small>пн–пт, 9:00–20:00</small></span></a>
+    <a class="btn btn-accent btn-sm" href="#lead">Оставить заявку</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap g">
+    <div class="hero-text">
+      <h1>Корпоративы и тимбилдинги в Минске и по всей Беларуси</h1>
+      <p class="lead">Найдём площадку, напишем программу, привезём ведущего, кухню и гостей. От вас нужна дата, бюджет и список сотрудников.</p>
+      <div class="facts"><span>С 2014 года</span><span><b>612</b> праздников</span><span>от <b>15</b> до <b>1000</b> гостей</span></div>
+    </div>
+    <form class="calc" aria-label="Расчёт стоимости">
+      <h3>Сколько будет стоить</h3>
+      <p class="sub">Выберите формат и число гостей, цифра обновится сразу</p>
+      <div class="fld"><label>Формат</label>
+        <div class="ctl"><span class="grow">Новогодний корпоратив</span><svg class="i"><use href="#down"/></svg></div></div>
+      <div class="row2">
+        <div class="fld"><label>Гостей</label>
+          <div class="ctl step"><button type="button" aria-label="Меньше"><svg class="i"><use href="#minus"/></svg></button><span>60</span><button type="button" aria-label="Больше"><svg class="i"><use href="#plus"/></svg></button></div></div>
+        <div class="fld"><label>Дата</label>
+          <div class="ctl"><svg class="i" style="color:var(--muted)"><use href="#cal"/></svg><span class="grow">26 декабря</span></div></div>
+      </div>
+      <div class="est"><span>Ориентир по бюджету</span><b>от 5 100 BYN</b></div>
+      <p class="est-note">Площадка, ведущий, диджей и банкет. Точную смету пришлём за один рабочий день.</p>
+      <button class="btn btn-accent" type="button">Получить смету<svg class="i"><use href="#arrow"/></svg></button>
+    </form>
+    <figure class="hero-photo" style="margin-left:0;margin-right:0;margin-bottom:0">
+      <img src="../img/hero.jpg" alt="Сотрудники на новогоднем вечере в лофте">
+      <figcaption>Новогодний вечер IT-компании, 140 гостей, лофт на Октябрьской, декабрь 2025</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap g">
+    <figure class="pic" style="margin:0"><img src="../img/forest.jpg" alt="Команда проходит верёвочный этап в сосновом лесу"></figure>
+    <div class="txt">
+      <h2>Об агентстве</h2>
+      <p>«Общий сбор» придумывает и проводит праздники для компаний с 2014 года. В штате 14 человек: менеджеры проектов, сценаристы, ведущие и технический директор. Площадки, кухню, звук и свет мы берём у подрядчиков, с которыми работаем годами и которых проверяли сами.</p>
+      <p>Большая часть заказчиков возвращается к нам на следующий праздник. Поэтому мы помним, кто у вас не ест мясо и какую песню директор просит каждый год.</p>
+      <div class="adv">
+        <div><h3>Один менеджер на проект</h3><p>Ведёт подготовку от брифа до закрывающих документов и сам приезжает на площадку в день праздника.</p></div>
+        <div><h3>Смета без скрытых строк</h3><p>Площадка, кейтеринг и подрядчики стоят отдельными строками. Если что-то дорожает, предупреждаем до подписания.</p></div>
+        <div><h3>Запасной план на погоду</h3><p>Для выездов на природу заранее держим шатёр или зал, чтобы дождь не отменил праздник.</p></div>
+        <div><h3>Документы для бухгалтерии</h3><p>Договор, акт и ЭСЧФ для юрлиц. Работаем по безналичному расчёту, отсрочка до 10 дней.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="formats" id="formats">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Форматы праздников</h2>
+      <p>Цены указаны за гостя без аренды площадки. Любой формат можно совместить с другим в один день.</p>
+    </div>
+    <div class="g cards">
+      <article class="card"><div class="ph"><img src="../img/newyear.jpg" alt=""></div><div class="bd">
+        <h3>Новогодний корпоратив</h3><p>Банкет, шоу-программа с ведущим и диджеем, фотозона и подарки от Деда Мороза для лучших сотрудников года.</p>
+        <div class="meta"><span><svg class="i"><use href="#users"/></svg>30–400</span><span><svg class="i"><use href="#clock"/></svg>5–6 часов</span></div>
+        <div class="more"><span class="price">от 85 BYN<small>за гостя</small></span><a class="btn btn-ghost btn-sm" href="#">Подробнее<svg class="i"><use href="#arrow"/></svg></a></div></div></article>
+      <article class="card"><div class="ph"><img src="../img/raft.jpg" alt=""></div><div class="bd">
+        <h3>Тимбилдинг на природе</h3><p>Сплав на рафтах, верёвочный курс и командные эстафеты на базах отдыха в часе езды от Минска.</p>
+        <div class="meta"><span><svg class="i"><use href="#users"/></svg>15–150</span><span><svg class="i"><use href="#clock"/></svg>1 день</span></div>
+        <div class="more"><span class="price">от 60 BYN<small>за гостя</small></span><a class="btn btn-ghost btn-sm" href="#">Подробнее<svg class="i"><use href="#arrow"/></svg></a></div></div></article>
+      <article class="card"><div class="ph"><img src="../img/quest.jpg" alt=""></div><div class="bd">
+        <h3>Квест по городу</h3><p>Команды идут по маршруту через старый город и решают задания, в которых спрятаны факты о вашей компании.</p>
+        <div class="meta"><span><svg class="i"><use href="#users"/></svg>10–120</span><span><svg class="i"><use href="#clock"/></svg>3 часа</span></div>
+        <div class="more"><span class="price">от 45 BYN<small>за гостя</small></span><a class="btn btn-ghost btn-sm" href="#">Подробнее<svg class="i"><use href="#arrow"/></svg></a></div></div></article>
+      <article class="card"><div class="ph"><img src="../img/conf.jpg" alt=""></div><div class="bd">
+        <h3>Выездная конференция</h3><p>Зал с техникой, проживание, кофе-брейки и вечерняя программа в загородном комплексе.</p>
+        <div class="meta"><span><svg class="i"><use href="#users"/></svg>20–300</span><span><svg class="i"><use href="#clock"/></svg>1–3 дня</span></div>
+        <div class="more"><span class="price">по смете<small>зависит от отеля</small></span><a class="btn btn-ghost btn-sm" href="#">Подробнее<svg class="i"><use href="#arrow"/></svg></a></div></div></article>
+      <article class="card"><div class="ph"><img src="../img/bday.jpg" alt=""></div><div class="bd">
+        <h3>День рождения компании</h3><p>Юбилейный вечер с коротким фильмом о компании, награждением сотрудников и тортом на выносе.</p>
+        <div class="meta"><span><svg class="i"><use href="#users"/></svg>30–500</span><span><svg class="i"><use href="#clock"/></svg>4–5 часов</span></div>
+        <div class="more"><span class="price">от 70 BYN<small>за гостя</small></span><a class="btn btn-ghost btn-sm" href="#">Подробнее<svg class="i"><use href="#arrow"/></svg></a></div></div></article>
+      <article class="card"><div class="ph"><img src="../img/family.jpg" alt=""></div><div class="bd">
+        <h3>Семейный день</h3><p>Праздник для сотрудников с детьми: аниматоры, мастер-классы, спортивные игры и полевая кухня.</p>
+        <div class="meta"><span><svg class="i"><use href="#users"/></svg>50–1000</span><span><svg class="i"><use href="#clock"/></svg>4 часа</span></div>
+        <div class="more"><span class="price">от 40 BYN<small>за гостя</small></span><a class="btn btn-ghost btn-sm" href="#">Подробнее<svg class="i"><use href="#arrow"/></svg></a></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="clients" id="clients">
+  <div class="wrap g">
+    <div class="lbl"><h2>Для кого работали</h2><p>180 компаний за 12 лет. Логотипы показываем с согласия заказчиков.</p></div>
+    <div class="logos">
+      <div><svg width="150" height="34" viewBox="0 0 150 34"><path d="M4 28L14 6l10 22M8 20h12" stroke="currentColor" stroke-width="3" fill="none"/><text x="32" y="24" font-family="Rubik" font-weight="700" font-size="18" fill="currentColor">ЛесВерфь</text></svg></div>
+      <div><svg width="160" height="34" viewBox="0 0 160 34"><circle cx="16" cy="17" r="11" stroke="currentColor" stroke-width="3" fill="none"/><circle cx="16" cy="17" r="3.5" fill="currentColor"/><text x="36" y="23" font-family="Onest" font-weight="600" font-size="18" fill="currentColor">Квант Софт</text></svg></div>
+      <div><svg width="150" height="34" viewBox="0 0 150 34"><text x="2" y="25" font-family="Unbounded" font-weight="700" font-size="20" letter-spacing="2" fill="currentColor">НОРДЛОГ</text></svg></div>
+      <div><svg width="170" height="34" viewBox="0 0 170 34"><path d="M6 28c0-12 8-20 20-22-2 12-8 20-20 22zM6 28l12-12" stroke="currentColor" stroke-width="2.6" fill="none"/><text x="36" y="23" font-family="Golos Text" font-weight="700" font-size="18" fill="currentColor">АгроРесурс</text></svg></div>
+      <div><svg width="180" height="34" viewBox="0 0 180 34"><text x="2" y="24" font-family="Manrope" font-style="italic" font-weight="800" font-size="20" fill="currentColor">Сладкий берег</text><path d="M4 30q40-6 80 0t80 0" stroke="currentColor" stroke-width="2" fill="none"/></svg></div>
+      <div><svg width="140" height="34" viewBox="0 0 140 34"><rect x="2" y="5" width="24" height="24" rx="5" fill="currentColor"/><path d="M14 11v12M8 17h12" stroke="#FBF8F3" stroke-width="3"/><text x="34" y="24" font-family="Rubik" font-weight="600" font-size="19" fill="currentColor">Полимер</text></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="wrap">
+    <div class="sec-head"><h2>Контакты</h2><p>Пишите сразу тому, кто ведёт нужный формат. Ответим в мессенджере в течение часа.</p></div>
+    <div class="g people">
+      <div class="person"><img src="../img/p_anna.jpg" alt="Анна Ковалёва"><div><h3>Анна Ковалёва</h3><p class="pos">Руководитель проектов</p><p class="t">Ведёт корпоративы на 100+ гостей и выездные конференции. За 9 лет провела больше 200 вечеров.</p><a class="ln" href="#"><svg class="i"><use href="#phone"/></svg>+375 29 300-40-51</a></div></div>
+      <div class="person"><img src="../img/p_dmitry.jpg" alt="Дмитрий Савчук"><div><h3>Дмитрий Савчук</h3><p class="pos">Продюсер тимбилдингов</p><p class="t">Пишет сценарии квестов и выездов. Каждую базу отдыха из нашего списка объехал сам.</p><a class="ln" href="#"><svg class="i"><use href="#tg"/></svg>@savchuk_sbor</a></div></div>
+      <div class="person"><img src="../img/p_olga.jpg" alt="Ольга Миронова"><div><h3>Ольга Миронова</h3><p class="pos">Менеджер по работе с клиентами</p><p class="t">Принимает заявки, готовит первую смету и подбирает три площадки под ваш бюджет.</p><a class="ln" href="#"><svg class="i"><use href="#mail"/></svg>olga@obshchiysbor.by</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="lead-sec" id="lead">
+  <div class="wrap g">
+    <div class="lead-box">
+      <div class="l">
+        <h2>Оставьте заявку</h2>
+        <p>Напишите имя и телефон. Ольга перезвонит в течение рабочего дня, уточнит дату и число гостей и пришлёт подборку площадок.</p>
+        <div class="office" id="contacts">
+          <div><svg class="i"><use href="#pin"/></svg><span>Минск, ул. Кальварийская, 25, офис 410<br>встречи в офисе по записи</span></div>
+          <div><svg class="i"><use href="#phone"/></svg><span>+375 29 300-40-50, пн–пт с 9:00 до 20:00</span></div>
+          <div><svg class="i"><use href="#mail"/></svg><span>hello@obshchiysbor.by</span></div>
+        </div>
+      </div>
+      <form class="f">
+        <div class="fld" style="margin-top:0"><label>Имя</label><div class="ctl">Марина</div></div>
+        <div class="fld"><label>Телефон</label><div class="ctl ph">+375 (__) ___-__-__</div></div>
+        <div class="chk"><span class="box"><svg class="i" style="color:#fff;width:15px;height:15px;stroke-width:2.6"><use href="#check"/></svg></span><span>Я согласен на обработку персональных данных в соответствии с <a href="#">политикой конфиденциальности</a></span></div>
+        <button class="btn btn-accent" type="button">Отправить заявку</button>
+        <p class="small">Не передаём контакты третьим лицам и не делаем рассылок</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap g">
+    <div class="c1">
+      <a class="logo" href="#"><svg width="34" height="34" viewBox="0 0 38 38"><circle cx="19" cy="19" r="19" fill="#3A2D5C"/><circle cx="19" cy="9.5" r="3.2" fill="#F2C14E"/><circle cx="28.5" cy="19" r="3.2" fill="#FF6B3D"/><circle cx="19" cy="28.5" r="3.2" fill="#F2C14E"/><circle cx="9.5" cy="19" r="3.2" fill="#FF6B3D"/><circle cx="19" cy="19" r="4.2" fill="#FBF8F3"/></svg>Общий сбор</a>
+      <p>Корпоративные праздники и тимбилдинги в Минске и по Беларуси с 2014 года.</p>
+    </div>
+    <div class="c2"><h4>Разделы</h4><ul><li><a href="#formats">Форматы</a></li><li><a href="#about">Об агентстве</a></li><li><a href="#clients">Клиенты</a></li><li><a href="#team">Команда</a></li><li><a href="#contacts">Контакты</a></li></ul></div>
+    <div class="c3"><h4>Адрес</h4><p>220004, г. Минск,<br>ул. Кальварийская, 25, офис 410</p><p style="margin-top:12px">+375 29 300-40-50<br>hello@obshchiysbor.by</p></div>
+    <div class="c4"><h4>Мы в мессенджерах</h4>
+      <div class="soc">
+        <a href="#"><span class="ic"><svg class="i"><use href="#tg"/></svg></span>Telegram</a>
+        <a href="#"><span class="ic"><svg class="i"><use href="#vb"/></svg></span>Viber</a>
+        <a href="#"><span class="ic"><svg class="i"><use href="#wa"/></svg></span>WhatsApp</a>
+        <a href="#"><span class="ic"><svg class="i"><use href="#ig"/></svg></span>Instagram</a>
+        <a href="#"><span class="ic"><svg class="i"><use href="#vk"/></svg></span>ВКонтакте</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap legal"><span>ООО «Общий сбор», УНП 192845617. Свидетельство о госрегистрации выдано Мингорисполкомом 14.03.2014</span><span>© 2014–2026 · <a href="#">Политика конфиденциальности</a></span></div>
+</footer>
+
+<div class="gridov"><div class="wrap"><div class="g"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+</body>
+</html>

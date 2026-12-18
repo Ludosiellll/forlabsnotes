@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Грядка — Томаты и перцы</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{
+  --main:#2F6B45;     /* основной: зелень ботвы */
+  --bg:#F3F5EF;       /* дополнительный 1: светлый фон */
+  --soil:#8A5A32;     /* дополнительный 2: почва, теги и метки */
+  --accent:#E4572E;   /* акцент: уведомления и счётчики */
+  --ink:#1F2A22;
+  --muted:#5F6B62;
+  --line:#E2E7DD;
+  --card:#fff;
+  --ok:#2F7D4E; --ok-bg:#E3F2E8;
+  --warn:#9A6200; --warn-bg:#FBEFD3;
+  --pin:#46525F; --pin-bg:#E9EDF1;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg)}
+body{color:var(--ink);font:400 15px/22px "Golos Text",sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#CFE5D5}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+h1,h2,h3{margin:0}
+p{margin:0}
+svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.badge{position:absolute;top:-4px;right:-5px;min-width:18px;height:18px;border-radius:9px;background:var(--accent);color:#fff;font:600 11px/18px "Golos Text";text-align:center;padding:0 5px;box-shadow:0 0 0 2px #fff}
+.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:600 13px/1 "Golos Text";color:#fff;flex:none}
+.av.s{width:26px;height:26px;font-size:11px}
+
+/* верхняя панель */
+.top{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 24px;gap:24px;position:relative}
+.logo{width:200px;display:flex;align-items:center;gap:10px;font:700 20px/1 "Rubik";color:var(--main)}
+.search{flex:1;max-width:640px;height:42px;border-radius:10px;background:var(--bg);display:flex;align-items:center;gap:10px;padding:0 14px;color:var(--muted)}
+.search span{flex:1}
+.kbd{font:500 12px/1 "JetBrains Mono";border:1px solid #CBD3C6;border-radius:5px;padding:3px 6px;color:var(--muted);background:#fff}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.ib{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#3B463E;position:relative}
+.ib.on{background:var(--bg)}
+.me{display:flex;align-items:center;gap:10px;margin-left:10px;padding-left:16px;border-left:1px solid var(--line);font-weight:600}
+.me small{display:block;font-weight:400;font-size:12px;line-height:16px;color:var(--muted)}
+
+/* раскладка */
+.layout{display:grid;grid-template-columns:224px minmax(0,1fr) 312px;gap:24px;padding:24px;align-items:start}
+
+/* левый сайдбар */
+.side nav{display:grid;gap:2px}
+.side nav a{display:flex;align-items:center;gap:12px;height:42px;padding:0 12px;border-radius:10px;font-weight:500;color:#2B362E}
+.side nav a.on{background:#fff;color:var(--main);font-weight:600;box-shadow:0 1px 2px rgba(31,42,34,.08)}
+.side nav a .cnt{margin-left:auto;font-size:12px;font-weight:600;color:var(--muted)}
+.side nav a .cnt.hot{background:var(--accent);color:#fff;border-radius:9px;padding:0 7px;line-height:18px}
+.side h4{font:600 12px/16px "Golos Text";color:var(--muted);margin:24px 12px 8px;text-transform:none}
+.side .sub a{height:36px;font-weight:400;font-size:14px}
+.side .sub a.cur{color:var(--main);font-weight:600;background:#E6EFE6}
+.side .sub a i{width:8px;height:8px;border-radius:50%;flex:none}
+.newbtn{margin-top:20px;width:100%;height:44px;border:0;border-radius:10px;background:var(--main);color:#fff;font:600 15px/1 "Golos Text";display:flex;align-items:center;justify-content:center;gap:8px}
+
+/* центр */
+.crumbs{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.crumbs svg.i{width:14px;height:14px}
+.crumbs b{color:var(--ink);font-weight:500}
+.head{display:flex;align-items:flex-end;justify-content:space-between;margin-top:10px}
+.head h1{font:600 28px/34px "Rubik";letter-spacing:-.01em}
+.head p{color:var(--muted);margin-top:4px;font-size:14px}
+.head .stat{display:flex;gap:16px;font-size:13px;color:var(--muted)}
+.head .stat b{color:var(--ink);font-weight:600}
+.bar{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+.tabs{display:flex;gap:4px;background:#E7ECE3;padding:4px;border-radius:10px}
+.tabs a{height:32px;padding:0 14px;border-radius:7px;display:flex;align-items:center;font-size:14px;font-weight:500;color:#3B463E}
+.tabs a.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(31,42,34,.1)}
+.sort{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted)}
+.sort b{color:var(--ink);font-weight:500}
+.tagf{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.tag{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:13px;background:#F1E9E1;color:#6B4424;font-size:13px;font-weight:500}
+.tag svg{width:12px;height:12px}
+.tag.sel{background:var(--soil);color:#fff}
+.tagf .tag{height:30px;padding:0 12px;border-radius:15px}
+
+.list{margin-top:16px;background:var(--card);border-radius:14px;box-shadow:0 1px 2px rgba(31,42,34,.06),0 0 0 1px var(--line)}
+.th{display:grid;grid-template-columns:36px minmax(0,1fr) 56px 70px 128px;column-gap:16px;row-gap:0;padding:18px 20px;border-top:1px solid var(--line);align-items:start}
+.th:first-child{border-top:0}
+.th.pinned{background:#FAFBF8;border-radius:14px 14px 0 0}
+.th .t{font-weight:600;font-size:16px;line-height:22px}
+.th .t a:hover{color:var(--main)}
+.th .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.st{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:600}
+.st svg.i{width:13px;height:13px;stroke-width:2.2}
+.st.pin{background:var(--pin-bg);color:var(--pin)}
+.st.ok{background:var(--ok-bg);color:var(--ok)}
+.st.warn{background:var(--warn-bg);color:var(--warn)}
+.st.new{background:#FDE6DF;color:#B53A17}
+.by{font-size:13px;color:var(--muted)}
+.by b{color:#2B362E;font-weight:500}
+.num{text-align:right;font-size:14px;font-weight:600;line-height:20px}
+.num small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.last{display:flex;gap:8px;font-size:12px;line-height:16px;color:var(--muted)}
+.last b{display:block;color:#2B362E;font-weight:500;font-size:13px}
+.wide{grid-column:2/-1}
+.gal{display:flex;gap:8px;margin-top:12px}
+.gal img,.gal .more{flex:1;min-width:0}
+.gal img,.gal .more{height:104px;border-radius:8px;object-fit:cover;display:block}
+.gal .more{background:#2B362E;color:#fff;display:grid;place-items:center;font-size:13px;font-weight:600;text-align:center;line-height:18px;position:relative;overflow:hidden}
+.gal .more img{position:absolute;inset:0;opacity:.35;width:100%;height:100%}
+.gal .more span{position:relative}
+.excerpt{font-size:14px;line-height:21px;color:#3D4840;margin-top:8px;max-width:70ch}
+.solved{margin-top:12px;display:flex;gap:12px;padding:12px;background:#F5FAF6;border-radius:10px;font-size:14px;line-height:21px}
+.solved img{width:84px;height:84px;border-radius:8px;object-fit:cover;flex:none}
+.solved b{color:var(--ok);font-weight:600;font-size:13px;display:flex;align-items:center;gap:4px}
+
+/* быстрый ответ */
+.reply{margin-top:20px;background:#fff;border-radius:14px;box-shadow:0 0 0 1px var(--line);padding:18px 20px}
+.reply .h{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.reply .h b{font-weight:600}
+.reply .h span{color:var(--muted);font-size:13px}
+.ed{margin-top:12px;border:1.5px solid var(--main);border-radius:10px;box-shadow:0 0 0 3px rgba(47,107,69,.12)}
+.ed .tb{display:flex;gap:2px;padding:6px;border-bottom:1px solid var(--line)}
+.ed .tb span{width:32px;height:30px;border-radius:6px;display:grid;place-items:center;color:#46524A}
+.ed .tb span svg.i{width:17px;height:17px}
+.ed .tb .sep{width:1px;background:var(--line);margin:4px 6px;height:auto}
+.ed .tx{padding:12px 14px;min-height:76px;font-size:15px;line-height:23px}
+.ed .tx .cur{display:inline-block;width:1.5px;height:18px;background:var(--ink);vertical-align:-3px;margin-left:1px}
+.att{display:flex;gap:10px;padding:0 14px 12px}
+.att div{display:flex;align-items:center;gap:10px;padding:6px 10px 6px 6px;border-radius:8px;background:var(--bg);font-size:13px}
+.att img{width:36px;height:36px;border-radius:6px;object-fit:cover}
+.att small{display:block;color:var(--muted);font-size:12px;line-height:14px}
+.prog{display:block;width:120px;height:4px;border-radius:2px;background:#DCE3D7;margin-top:4px;overflow:hidden}
+.prog i{display:block;width:72%;height:100%;background:var(--main)}
+.reply .ft{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.reply .ft label{display:flex;align-items:center;gap:8px;font-size:14px;color:#3D4840}
+.cb{width:18px;height:18px;border-radius:5px;border:1.5px solid #AEB8AA;background:#fff}
+.send{height:40px;padding:0 18px;border:0;border-radius:10px;background:var(--main);color:#fff;font:600 14px/1 "Golos Text";display:flex;align-items:center;gap:8px}
+.ghost{height:40px;padding:0 14px;border:0;border-radius:10px;background:transparent;color:#3D4840;font:500 14px/1 "Golos Text"}
+
+/* правый сайдбар */
+.box{background:#fff;border-radius:14px;box-shadow:0 0 0 1px var(--line);padding:18px}
+.box+.box{margin-top:16px}
+.box h3{font:600 15px/20px "Golos Text";display:flex;justify-content:space-between;align-items:center}
+.box h3 a{font-size:13px;font-weight:500;color:var(--main)}
+.moon-now{display:flex;gap:14px;align-items:center;margin-top:14px;padding:12px;border-radius:12px;background:#22302A;color:#E9EFE7}
+.moon-now .big{flex:none}
+.moon-now b{display:block;font-weight:600;font-size:15px;color:#fff}
+.moon-now span{font-size:13px;line-height:19px;color:#BFCDC2}
+.cal{margin-top:14px}
+.cal .mh{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600}
+.cal .mh span{display:flex;gap:4px}
+.cal .mh span i{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;color:var(--muted);font-style:normal}
+.cal table{width:100%;border-collapse:collapse;margin-top:8px;table-layout:fixed}
+.cal th{font:500 11px/16px "Golos Text";color:var(--muted);padding:2px 0}
+.cal td{text-align:center;padding:2px 0;vertical-align:top}
+.cal td div{height:44px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;font-weight:500;position:relative}
+.cal td.good div{background:#E3F2E8;color:#1F5A36}
+.cal td.bad div{color:#9AA39C}
+.cal td.today div{background:var(--main);color:#fff}
+.cal td.today.good div{background:var(--main)}
+.legend{display:flex;gap:14px;margin-top:10px;font-size:12px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:3px}
+.tip{margin-top:12px;font-size:13px;line-height:19px;color:#3D4840;padding-top:12px;border-top:1px solid var(--line)}
+.tip b{font-weight:600}
+.pop{margin-top:10px;display:grid}
+.pop a{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;line-height:20px;font-weight:500}
+.pop a:first-child{border-top:0}
+.pop a small{grid-column:1;font-size:12px;color:var(--muted);font-weight:400}
+.pop a em{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;font-size:12px;font-weight:600;color:var(--soil);background:#F6EFE8;border-radius:6px;padding:2px 7px}
+.online{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.online div{display:flex;align-items:center;gap:10px;font-size:14px}
+.online div .av{position:relative}
+.online div .av:after{content:"";position:absolute;right:-1px;bottom:-1px;width:10px;height:10px;border-radius:50%;background:#3BAA5F;box-shadow:0 0 0 2px #fff}
+.online small{display:block;font-size:12px;line-height:16px;color:var(--muted)}
+.online b{font-weight:500}
+.online .more{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-.5 9-6 14-14 14z"/><path d="M5 19l8-8"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+  <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="msg" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3.5V17A2.5 2.5 0 0 1 4 14.5z"/></symbol>
+  <symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></symbol>
+  <symbol id="feed" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6" rx="2"/><rect x="4" y="14" width="16" height="6" rx="2"/></symbol>
+  <symbol id="friends" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol>
+  <symbol id="topics" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h10"/></symbol>
+  <symbol id="bookmark" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-3.5L7 20z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M9 4h6l-1 6 3 3H7l3-3zM12 13v7"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.5v.4M12 17h.01"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="img" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M20 16l-5-5-8 8"/></symbol>
+  <symbol id="bold" viewBox="0 0 24 24"><path d="M7 5h6a3.5 3.5 0 0 1 0 7H7zM7 12h7a3.5 3.5 0 0 1 0 7H7z"/></symbol>
+  <symbol id="ital" viewBox="0 0 24 24"><path d="M14 5h-4M14 19h-4M13 5l-2 14"/></symbol>
+  <symbol id="quote" viewBox="0 0 24 24"><path d="M5 8h5v5c0 3-2 4-4 4.5M14 8h5v5c0 3-2 4-4 4.5"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
+  <symbol id="hash" viewBox="0 0 24 24"><path d="M9 4L7 20M17 4l-2 16M4.5 9h16M3.5 15h16"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/></symbol>
+  <symbol id="sprout" viewBox="0 0 24 24"><path d="M12 20v-8M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 12c0-3 2-5.5 6.5-5.5 0 3.5-2.5 5.5-6.5 5.5z"/></symbol>
+</svg>
+
+<header class="top">
+  <a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="8" fill="#2F6B45"/><path d="M8 21h14M10 21c0-5 2-8 5-9M15 12c0-3 2-5 5.5-5-.2 3.5-2.4 5-5.5 5zM15 12c-.5-2.6-2.5-4-5.5-4 .3 2.8 2.5 4 5.5 4z" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Грядка</a>
+  <div class="search"><svg class="i"><use href="#search"/></svg><span>Поиск по темам, сортам и участникам</span><kbd class="kbd">/</kbd></div>
+  <div class="tools">
+    <a class="ib on" href="#" aria-label="Уведомления"><svg class="i"><use href="#bell"/></svg><span class="badge">3</span></a>
+    <a class="ib" href="#" aria-label="Сообщения"><svg class="i"><use href="#msg"/></svg><span class="badge">2</span></a>
+    <a class="ib" href="#" aria-label="Настройки"><svg class="i"><use href="#gear"/></svg></a>
+    <div class="me"><span class="av" style="background:#8A5A32">НГ</span><span>Николай Гуревич<small>участок под Бобруйском</small></span><svg class="i" style="color:#5F6B62;width:16px;height:16px"><use href="#down"/></svg></div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="side">
+    <nav>
+      <a href="#"><svg class="i"><use href="#feed"/></svg>Лента</a>
+      <a href="#"><svg class="i"><use href="#msg"/></svg>Сообщения<span class="cnt hot">2</span></a>
+      <a href="#"><svg class="i"><use href="#friends"/></svg>Друзья<span class="cnt">48</span></a>
+      <a href="#" class="on"><svg class="i"><use href="#topics"/></svg>Разделы и темы</a>
+      <a href="#"><svg class="i"><use href="#bookmark"/></svg>Закладки<span class="cnt">17</span></a>
+    </nav>
+    <h4>Разделы форума</h4>
+    <nav class="sub">
+      <a href="#" class="cur"><i style="background:#C8402A"></i>Томаты и перцы</a>
+      <a href="#"><i style="background:#4E9A52"></i>Огурцы и кабачки</a>
+      <a href="#"><i style="background:#D9A21B"></i>Картофель и корнеплоды</a>
+      <a href="#"><i style="background:#B0344E"></i>Клубника и ягодники</a>
+      <a href="#"><i style="background:#7A8F2E"></i>Плодовый сад</a>
+      <a href="#"><i style="background:#8B6FB8"></i>Цветник</a>
+      <a href="#"><i style="background:#5B7F95"></i>Теплицы и парники</a>
+      <a href="#"><i style="background:#8A5A32"></i>Удобрения и защита</a>
+    </nav>
+    <button class="newbtn" type="button"><svg class="i" style="width:18px;height:18px"><use href="#plus"/></svg>Новая тема</button>
+  </aside>
+
+  <main>
+    <div class="crumbs"><a href="#">Форум</a><svg class="i"><use href="#chev"/></svg><a href="#">Овощи</a><svg class="i"><use href="#chev"/></svg><b>Томаты и перцы</b></div>
+    <div class="head">
+      <div><h1>Томаты и перцы</h1><p>Сорта, рассада, болезни и урожай. Модератор раздела Галина Тарасевич</p></div>
+      <div class="stat"><span><b>1 284</b> темы</span><span><b>31 906</b> ответов</span></div>
+    </div>
+    <div class="bar">
+      <div class="tabs"><a href="#" class="on">Новые ответы</a><a href="#">Популярные</a><a href="#">Без ответа</a><a href="#">Решённые</a></div>
+      <div class="sort">Сначала<b>свежие</b><svg class="i" style="width:16px;height:16px"><use href="#down"/></svg></div>
+    </div>
+    <div class="tagf">
+      <span class="tag sel"><svg class="i"><use href="#sprout"/></svg>томат</span>
+      <span class="tag"><svg class="i"><use href="#sprout"/></svg>перец</span>
+      <span class="tag"><svg class="i"><use href="#sprout"/></svg>рассада</span>
+      <span class="tag"><svg class="i"><use href="#sprout"/></svg>теплица</span>
+      <span class="tag"><svg class="i"><use href="#sprout"/></svg>фитофтора</span>
+      <span class="tag"><svg class="i"><use href="#sprout"/></svg>подкормки</span>
+      <span class="tag"><svg class="i"><use href="#sprout"/></svg>семена 2027</span>
+    </div>
+
+    <div class="list">
+      <div class="th pinned">
+        <span class="av" style="background:#46525F">ГТ</span>
+        <div><div class="t"><a href="#">Правила раздела и как задать вопрос про болезнь томатов</a></div>
+          <div class="row"><span class="st pin"><svg class="i"><use href="#pin"/></svg>Закреплено</span><span class="by"><b>Галина Тарасевич</b>, модератор · 12 марта 2024</span></div></div>
+        <div class="num">48<small>ответов</small></div><div class="num">9 410<small>просмотров</small></div>
+        <div class="last"><span class="av s" style="background:#5B7F95">ВК</span><span><b>Вера К.</b>вчера, 21:40</span></div>
+      </div>
+
+      <div class="th">
+        <span class="av" style="background:#4E7A5A">СЛ</span>
+        <div><div class="t"><a href="#">Фитофтора на томатах в теплице: что помогло в этом сезоне</a></div>
+          <div class="row"><span class="st ok"><svg class="i"><use href="#check"/></svg>Решено</span><span class="tag">томат</span><span class="tag">теплица</span><span class="tag">фитофтора</span><span class="by"><b>Сергей Лукашевич</b> · 2 авг.</span></div>
+          </div>
+        <div class="num">86<small>ответов</small></div><div class="num">3 127<small>просмотров</small></div>
+        <div class="last"><span class="av s" style="background:#B0344E">ИК</span><span><b>Ирина Костюк</b>12 мин назад</span></div>
+        <div class="wide"><div class="solved"><img src="../img/g_blight.jpg" alt="Лист томата с пятнами фитофторы"><div><b><svg class="i" style="width:14px;height:14px;stroke-width:2.4"><use href="#check"/></svg>Лучший ответ, Ирина Костюк</b>Убрала нижние листья до первой кисти, проветривала теплицу с утра и обработала кусты фитоспорином дважды с интервалом 10 дней. На новых листьях пятен больше не было.</div></div></div>
+      </div>
+
+      <div class="th">
+        <span class="av" style="background:#8A5A32">НГ</span>
+        <div><div class="t"><a href="#">Фотоотчёт: урожай сезона-2026 под Бобруйском</a></div>
+          <div class="row"><span class="st new">Новые фото</span><span class="tag">томат</span><span class="tag">тыква</span><span class="tag">огурец</span><span class="by"><b>Николай Гуревич</b> · 14 сент.</span></div>
+          </div>
+        <div class="num">132<small>ответа</small></div><div class="num">5 880<small>просмотров</small></div>
+        <div class="last"><span class="av s" style="background:#7A8F2E">АВ</span><span><b>Андрей В.</b>40 мин назад</span></div>
+        <div class="wide"><div class="gal"><img src="../img/g_tomato.jpg" alt="Корзина томатов"><img src="../img/g_greenhouse.jpg" alt="Томаты в теплице"><img src="../img/g_cucumber.jpg" alt="Огурцы на подносе"><img src="../img/g_pumpkin.jpg" alt="Тыквы на грядке"><div class="more"><img src="../img/g_tomato.jpg" alt=""><span>ещё<br>14 фото</span></div></div></div>
+      </div>
+
+      <div class="th">
+        <span class="av" style="background:#B0344E">ОР</span>
+        <div><div class="t"><a href="#">Перец на рассаду: сеять в конце января или ждать февраля?</a></div>
+          <div class="row"><span class="st warn"><svg class="i"><use href="#q"/></svg>Нужен совет</span><span class="tag">перец</span><span class="tag">рассада</span><span class="by"><b>Ольга Рябцева</b> · сегодня, 08:15</span></div>
+          </div>
+        <div class="num">23<small>ответа</small></div><div class="num">740<small>просмотров</small></div>
+        <div class="last"><span class="av s" style="background:#4E7A5A">СЛ</span><span><b>Сергей Л.</b>1 ч назад</span></div>
+        <div class="wide"><p class="excerpt">Сорт «Калифорнийское чудо», теплица без отопления. В прошлом году посеяла 10 февраля, и перцы покраснели только к сентябрю.</p></div>
+      </div>
+
+      <div class="th">
+        <span class="av" style="background:#5B7F95">АВ</span>
+        <div><div class="t"><a href="#">«Бычье сердце» трескается после полива. Это сорт или я что-то делаю не так?</a></div>
+          <div class="row"><span class="st ok"><svg class="i"><use href="#check"/></svg>Решено</span><span class="tag">томат</span><span class="tag">полив</span><span class="by"><b>Андрей Вашкевич</b> · 21 июля</span></div></div>
+        <div class="num">41<small>ответ</small></div><div class="num">1 962<small>просмотра</small></div>
+        <div class="last"><span class="av s" style="background:#8B6FB8">ТМ</span><span><b>Татьяна М.</b>3 ч назад</span></div>
+      </div>
+
+      <div class="th">
+        <span class="av" style="background:#8B6FB8">ТМ</span>
+        <div><div class="t"><a href="#">Досвечивание рассады: какие фитолампы берёте и на сколько часов</a></div>
+          <div class="row"><span class="tag">рассада</span><span class="tag">теплица</span><span class="by"><b>Татьяна Михалёнок</b> · 9 дек.</span></div></div>
+        <div class="num">57<small>ответов</small></div><div class="num">2 310<small>просмотров</small></div>
+        <div class="last"><span class="av s" style="background:#D9A21B">ПС</span><span><b>Павел С.</b>5 ч назад</span></div>
+      </div>
+    </div>
+
+    <section class="reply">
+      <div class="h"><b>Быстрый ответ в тему «Перец на рассаду: сеять в конце января…»</b><span>Черновик сохранён в 10:42</span></div>
+      <div class="ed">
+        <div class="tb"><span><svg class="i"><use href="#bold"/></svg></span><span><svg class="i"><use href="#ital"/></svg></span><span><svg class="i"><use href="#quote"/></svg></span><span><svg class="i"><use href="#list"/></svg></span><i class="sep"></i><span><svg class="i"><use href="#img"/></svg></span><span><svg class="i"><use href="#hash"/></svg></span></div>
+        <div class="tx">Ольга, у меня теплица тоже без отопления. Сею перец в последних числах января на растущую Луну, до марта держу под лампой по 12 часов. В июле уже первые красные плоды, фото рассады прикладываю<span class="cur"></span></div>
+        <div class="att"><div><img src="../img/g_greenhouse.jpg" alt=""><span>rassada_mart.jpg<small>1,8 МБ · загружено 72%</small><span class="prog"><i></i></span></span></div></div>
+      </div>
+      <div class="ft"><label><span class="cb"></span>Подписаться на ответы в теме</label><div style="display:flex;gap:8px"><button class="ghost" type="button">Предпросмотр</button><button class="send" type="button"><svg class="i" style="width:16px;height:16px"><use href="#send"/></svg>Отправить</button></div></div>
+    </section>
+  </main>
+
+  <aside>
+    <section class="box">
+      <h3>Лунный календарь<a href="#">весь год</a></h3>
+      <div class="moon-now"><span class="big" id="moonBig"></span><div><b>Растущая Луна, 9-й лунный день</b><span>18 декабря. Полнолуние 24 декабря</span></div></div>
+      <div class="cal">
+        <div class="mh">Декабрь 2026<span><i><svg class="i" style="width:16px;height:16px"><use href="#left"/></svg></i><i><svg class="i" style="width:16px;height:16px"><use href="#chev"/></svg></i></span></div>
+        <table id="cal"><thead><tr><th>Пн</th><th>Вт</th><th>Ср</th><th>Чт</th><th>Пт</th><th>Сб</th><th>Вс</th></tr></thead><tbody></tbody></table>
+        <div class="legend"><span><i style="background:#E3F2E8;box-shadow:inset 0 0 0 1px #B8DCC3"></i>для посева</span><span><i style="background:#fff;box-shadow:inset 0 0 0 1px #CBD3C6"></i>лучше не сеять</span></div>
+        <p class="tip"><b>Сегодня по календарю:</b> посев зелени на подоконник и замачивание семян перца. Пересадку лучше отложить до 20 декабря.</p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h3>Популярное за неделю</h3>
+      <div class="pop">
+        <a href="#">Какие сорта томатов заказываете на 2027 год<small>Томаты и перцы</small><em>214</em></a>
+        <a href="#">Хранение тыквы зимой в квартире<small>Картофель и корнеплоды</small><em>96</em></a>
+        <a href="#">Обрезка яблони в декабре: можно или рано<small>Плодовый сад</small><em>71</em></a>
+        <a href="#">Укрыли клубнику агроволокном, а снега нет<small>Клубника и ягодники</small><em>58</em></a>
+      </div>
+    </section>
+
+    <section class="box">
+      <h3>Сейчас на форуме<a href="#">312 онлайн</a></h3>
+      <div class="online">
+        <div><span class="av" style="background:#B0344E">ИК</span><span><b>Ирина Костюк</b><small>пишет в теме про фитофтору</small></span></div>
+        <div><span class="av" style="background:#4E7A5A">СЛ</span><span><b>Сергей Лукашевич</b><small>2 418 сообщений · Гомель</small></span></div>
+        <div><span class="av" style="background:#8B6FB8">ТМ</span><span><b>Татьяна Михалёнок</b><small>читает «Цветник»</small></span></div>
+        <div><span class="av" style="background:#D9A21B">ПС</span><span><b>Павел Сиваков</b><small>новичок, с ноября</small></span></div>
+        <span class="more">и ещё 21 участник из ваших друзей</span>
+      </div>
+    </section>
+  </aside>
+</div>
+
+<script>
+// Фазы Луны: новолуние 9.67 декабря 2026 (UTC), синодический месяц 29.53 сут.
+const NEW = 9.67, SYN = 29.53;
+function moon(age, r, dark, lit){
+  const k = (1 - Math.cos(2*Math.PI*age/SYN))/2, wax = age < SYN/2;
+  const rx = Math.abs(1-2*k)*r, c=r, top=`${c},${c-r}`, bot=`${c},${c+r}`;
+  let d;
+  if (wax) d = `M${top} A${r} ${r} 0 0 1 ${bot} A${rx} ${r} 0 0 ${k<.5?0:1} ${top}`;
+  else     d = `M${top} A${r} ${r} 0 0 0 ${bot} A${rx} ${r} 0 0 ${k<.5?1:0} ${top}`;
+  return `<svg width="${2*r}" height="${2*r}" viewBox="0 0 ${2*r} ${2*r}"><circle cx="${c}" cy="${c}" r="${r-.5}" fill="${dark}"/>${k>.02?`<path d="${d}" fill="${lit}"/>`:''}</svg>`;
+}
+const tb = document.querySelector('#cal tbody');
+let html = '<tr>' + '<td></td>';           // 1 декабря 2026 — вторник
+let dow = 1;
+for (let day=1; day<=31; day++){
+  let age = ((day + .5 - NEW) % SYN + SYN) % SYN;
+  const nearNew = Math.min(age, SYN-age) < 1.6, nearFull = Math.abs(age - SYN/2) < 1.6;
+  let cls = (age > 1.6 && age < SYN/2 - 1.6) ? 'good' : (nearNew || nearFull ? 'bad' : '');
+  if (day===18) cls += ' today';
+  const isToday = day===18;
+  html += `<td class="${cls}"><div>${moon(age, 7, isToday?'#1E4630':'#6F7C72', isToday?'#FFF1C2':'#F2DF9A')}${day}</div></td>`;
+  dow++; if (dow===7 && day<31){ html += '</tr><tr>'; dow=0; }
+}
+while (dow<7){ html+='<td></td>'; dow++; }
+tb.innerHTML = html + '</tr>';
+document.getElementById('moonBig').innerHTML = moon((18.5-NEW), 22, '#3A4A40', '#FFF1C2');
+</script>
+</body>
+</html>

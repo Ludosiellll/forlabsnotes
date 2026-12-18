@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>Палитра и типографика</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+body{margin:0;background:#fff;color:#2A1F45;font:400 16px/24px "Manrope",sans-serif;width:1200px;padding:48px}
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sw{border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #E6DFD3}
+.sw .c{height:120px}
+.sw .t{padding:14px 16px}
+.sw b{display:block;font-weight:700}
+.sw span{font-size:14px;color:#5E5670}
+.sw code{font:500 14px "JetBrains Mono";color:#2A1F45}
+.type{margin-top:40px;display:grid;gap:22px}
+.type div{display:grid;grid-template-columns:200px 1fr;align-items:baseline;border-top:1px solid #E6DFD3;padding-top:18px}
+.type small{font-size:14px;line-height:20px;color:#5E5670}
+.h1{font:500 50px/58px "Unbounded";letter-spacing:-.01em}
+.h2{font:500 34px/42px "Unbounded";letter-spacing:-.01em}
+.h3{font:700 21px/28px "Manrope"}
+.p{font:400 17px/28px "Manrope";max-width:62ch}
+.btn{display:inline-flex;align-items:center;height:52px;padding:0 24px;border-radius:12px;font:700 16px/1 "Manrope";background:#FF6B3D;color:#2A1F45}
+</style></head><body>
+<div class="row">
+  <div class="sw"><div class="c" style="background:#2A1F45"></div><div class="t"><b>Основной</b><code>#2A1F45</code><br><span>заголовки, тёмные секции, подвал</span></div></div>
+  <div class="sw"><div class="c" style="background:#FBF8F3"></div><div class="t"><b>Дополнительный 1</b><code>#FBF8F3</code><br><span>фон страницы и карточек</span></div></div>
+  <div class="sw"><div class="c" style="background:#F2C14E"></div><div class="t"><b>Дополнительный 2</b><code>#F2C14E</code><br><span>расчёт бюджета, иконки, фокус</span></div></div>
+  <div class="sw"><div class="c" style="background:#FF6B3D"></div><div class="t"><b>Акцентный</b><code>#FF6B3D</code><br><span>только кнопки действия</span></div></div>
+</div>
+<div class="type">
+  <div><small>H1 · Unbounded 500<br>50 / 58 px</small><span class="h1">Корпоративы и тимбилдинги</span></div>
+  <div><small>H2 · Unbounded 500<br>34 / 42 px</small><span class="h2">Форматы праздников</span></div>
+  <div><small>H3 · Manrope 700<br>21 / 28 px</small><span class="h3">Тимбилдинг на природе</span></div>
+  <div><small>Текст · Manrope 400<br>17 / 28 px</small><span class="p">Сплав на рафтах, верёвочный курс и командные эстафеты на базах отдыха в часе езды от Минска.</span></div>
+  <div><small>Кнопка · Manrope 700<br>16 px, фон акцента</small><span><span class="btn">Оставить заявку</span></span></div>
+</div>
+</body></html>
