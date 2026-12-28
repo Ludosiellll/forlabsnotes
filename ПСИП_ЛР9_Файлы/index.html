@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Расчёт стоимости поездки</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="header"></header>
+
+  <main>
+    <h1>Расчёт стоимости поездки</h1>
+
+    <form id="trip" novalidate>
+      <div class="field">
+        <label for="distance">Расстояние, км</label>
+        <input id="distance" inputmode="decimal"
+               autocomplete="off"
+               aria-describedby="distance-error">
+        <p class="error" id="distance-error"></p>
+      </div>
+      <div class="field">
+        <label for="rate">Расход, л/100 км</label>
+        <input id="rate" inputmode="decimal"
+               autocomplete="off"
+               aria-describedby="rate-error">
+        <p class="error" id="rate-error"></p>
+      </div>
+      <div class="field">
+        <label for="price">Цена литра, BYN</label>
+        <input id="price" inputmode="decimal"
+               autocomplete="off"
+               aria-describedby="price-error">
+        <p class="error" id="price-error"></p>
+      </div>
+      <div class="buttons">
+        <button type="submit">Рассчитать</button>
+        <button type="button" id="restart">
+          Сбросить / Повторить
+        </button>
+      </div>
+    </form>
+
+    <section id="result" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    Сейчас <time id="clock"></time>
+  </footer>
+</body>
+</html>

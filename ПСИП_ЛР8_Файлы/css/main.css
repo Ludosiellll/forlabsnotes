@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1c2521;
+  font: 16px / 1.5 "IBM Plex Sans", Arial, sans-serif;
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+.page h1 {
+  margin: 16px 0 0;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.count {
+  margin: 8px 0 24px;
+  color: #5a665f;
+}
+
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.breadcrumbs ol li {
+  color: #5a665f;
+}
+.breadcrumbs ol li::after {
+  content: "/";
+  margin: 0 8px;
+}
+.breadcrumbs ol li:last-child::after {
+  content: none;
+}
+.breadcrumbs a:focus-visible {
+  outline: 2px solid #0a6650;
+  outline-offset: 2px;
+}
+.breadcrumbs a {
+  color: #0a6650;
+}
+.breadcrumbs a:hover {
+  text-decoration: none;
+}
+
+.catalog {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.catalog li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 24px;
+  padding: 16px 0;
+  border-top: 1px solid #d5dcd8;
+}
+.catalog li:last-child {
+  border-bottom: 1px solid #d5dcd8;
+}
+.catalog h2,
+.catalog p {
+  margin: 0;
+  font-size: 16px;
+}
+.catalog p {
+  grid-row: 2;
+  color: #5a665f;
+}
+
+.pagination {
+  margin-top: 32px;
+}
+.pagination ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  justify-content: center;
+}
+.pagination a,
+.pagination span {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  color: #1c2521;
+  text-decoration: none;
+}
+.pagination a:focus-visible {
+  outline: 2px solid #0a6650;
+  outline-offset: 2px;
+}
+.pagination a:hover {
+  background: rgb(90.3921568627%, 94%, 93.137254902%);
+}
+.pagination a.is-active {
+  background: #0a6650;
+  color: #ffffff;
+  font-weight: 600;
+}
+.pagination a.is-disabled {
+  background: transparent;
+  color: #5a665f;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .catalog li {
+    grid-template-columns: 1fr;
+  }
+  .catalog li p {
+    grid-row: auto;
+  }
+  .pagination ul {
+    gap: 0;
+  }
+}

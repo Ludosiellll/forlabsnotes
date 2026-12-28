@@ -1,0 +1,26 @@
+@use 'variables' as *;
+
+// Список без маркеров, пункты стоят в строку
+@mixin row-list($gap) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $gap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+// Цвета пункта пагинации
+@mixin cell-colors($bg, $text) {
+  background: $bg;
+  color: $text;
+}
+
+// Рамка при переходе клавишей Tab
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: 2px;
+  }
+}

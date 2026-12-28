@@ -1,0 +1,141 @@
+@use 'sass:color';
+@use 'variables' as *;
+@use 'mixins' as *;
+
+body {
+  margin: 0;
+  background: $color-page;
+  color: $color-text;
+  font: #{$font-size}/1.5 $font-main;
+}
+
+.page {
+  max-width: $page-width;
+  margin: 0 auto;
+  padding: $space * 4 $space * 3;
+
+  h1 {
+    margin: $space * 2 0 0;
+    font-size: $font-size-title;
+    line-height: 1.2;
+  }
+}
+
+.count {
+  margin: $space 0 $space * 3;
+  color: $color-muted;
+}
+
+.breadcrumbs {
+  ol {
+    @include row-list(0);
+
+    li {
+      color: $color-muted;
+
+      // Разделитель ставится после каждого пункта
+      &::after {
+        content: '/';
+        margin: 0 $space;
+      }
+
+      // После последнего пункта он не нужен
+      &:last-child::after {
+        content: none;
+      }
+    }
+  }
+
+  a {
+    @include focus-ring;
+    color: $color-accent;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+}
+
+.catalog {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 $space * 3;
+    padding: $space * 2 0;
+    border-top: 1px solid $color-line;
+
+    &:last-child {
+      border-bottom: 1px solid $color-line;
+    }
+  }
+
+  h2,
+  p {
+    margin: 0;
+    font-size: $font-size;
+  }
+
+  p {
+    grid-row: 2;
+    color: $color-muted;
+  }
+}
+
+.pagination {
+  margin-top: $space * 4;
+
+  ul {
+    @include row-list($space * 0.5);
+    justify-content: center;
+  }
+
+  a,
+  span {
+    display: grid;
+    place-items: center;
+    min-width: $cell;
+    height: $cell;
+    border-radius: $radius;
+    color: $color-text;
+    text-decoration: none;
+  }
+
+  a {
+    @include focus-ring;
+
+    &:hover {
+      background: color.mix($color-accent, $color-page, 10%);
+    }
+
+    // Текущая страница
+    &.is-active {
+      @include cell-colors($color-accent, $color-page);
+      font-weight: 600;
+    }
+
+    // Переход недоступен
+    &.is-disabled {
+      @include cell-colors(transparent, $color-muted);
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .catalog li {
+    grid-template-columns: 1fr;
+
+    p {
+      grid-row: auto;
+    }
+  }
+
+  .pagination ul {
+    gap: 0;
+  }
+}
