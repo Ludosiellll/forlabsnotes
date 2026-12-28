@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="01157e96-7971-4b1e-9026-b18a49843068">
+		<Name>СистемныеАдминистраторы</Name>
+		<Code>000000001</Code>
+		<Description>Системные администраторы</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="94a7987d-bec1-4f46-a921-aa2dcf650d39">
+		<Name>ОтделСопровождения</Name>
+		<Code>000000002</Code>
+		<Description>Отдел сопровождения программ</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="f7907105-cd6c-4d95-a820-f49a8881085b">
+		<Name>СетевыеИнженеры</Name>
+		<Code>000000003</Code>
+		<Description>Сетевые инженеры</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="02cd6a2f-d1ec-40c4-9dd3-0513c93710df">
+		<Name>СлужбаПоддержки</Name>
+		<Code>000000004</Code>
+		<Description>Служба поддержки пользователей</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>
